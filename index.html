@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#dedede,#3a3a3a);--soft:light-dark(#f4f3f1,#242424);
---c0:light-dark(#257de0,#338ced);--c1:light-dark(#f47230,#e76624);--c2:light-dark(#00b894,#00a888);--c3:light-dark(#f2a600,#d28e05);--c4:light-dark(#ee7fac,#e24d8b);--c5:light-dark(#008a17,#0aac23);--c6:light-dark(#6a4ce2,#9887ef);--c7:light-dark(#ec4647,#eb6263);--c8:light-dark(#333,#efefef)}
+--c0:light-dark(#257de0,#338ced);--c1:light-dark(#f47230,#e76624);--c2:light-dark(#00b894,#00a888);--c3:light-dark(#f2a600,#d28e05);--c4:light-dark(#ee7fac,#e24d8b);--c5:light-dark(#008a17,#0aac23);--c6:light-dark(#6a4ce2,#9887ef);--c7:light-dark(#333,#efefef)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
@@ -61,11 +61,10 @@ const {civs,lists,patches,added}=DATA,dlc=DATA.dlc.map(x=>[x.d,x.l,x.u]);
 const short={HRE:'HRE',Del:'Delhi',Abb:'Abbasid',JD:'JD',OD:'OOTD',ZX:'Zhu Xi',KT:'Templar',Lan:'Lancaster',GH:'Golden Horde',Mac:'Macedonian',Sen:'Sengoku',Tug:'Tughlaq',Jin:'Jin'};
 const col={Eng:'#a81f24',Fr:'#1668b0',HRE:'#e9bd32',Rus:'#b8372c',Chi:'#b2401c',Del:'#0d6b3c',Abb:'#1c1c1c',Mon:'#0c6fa6',Ott:'#1d6336',Mal:'#a8174f',Byz:'#4b2280',Jap:'#e8d9a0',Ayy:'#ecc51c',JD:'#ead9a4',OD:'#f0cd10',ZX:'#0c6f6b',KT:'#262626',Lan:'#1f4f96',GH:'#a32a33',Mac:'#a93030',Sen:'#b53a42',Tug:'#5d5865',Jin:'#17702a',Vik:'#201616',Sco:'#2c57a8'};
 const dark=new Set(['HRE','Jap','Ayy','JD','OD']);
-const main=['Beastyqt','VortiX','Valdy','Marinelord','Aussie_Drongo','Corvinus1','GKS','HunterHaydut','Jeando'];
+const main=['Beastyqt','VortiX','Valdy','Marinelord','Aussie_Drongo','Corvinus1','GKS','Jeando'];
 const shape=[r=>`M${-r},0a${r},${r} 0 1,0 ${2*r},0a${r},${r} 0 1,0 ${-2*r},0`,r=>`M${-r},${-r}h${2*r}v${2*r}h${-2*r}z`,r=>`M0,${-r*1.25}L${r*1.2},${r*.9}H${-r*1.2}z`,r=>`M0,${-r*1.35}L${r*1.35},0L0,${r*1.35}L${-r*1.35},0z`,r=>`M${-r*1.2},${-r*.9}H${r*1.2}L0,${r*1.25}z`,
  r=>'M'+[...Array(10)].map((_,k)=>{const a=k*Math.PI/5-Math.PI/2,q=r*(k%2?.65:1.5);return (q*Math.cos(a)).toFixed(2)+','+(q*Math.sin(a)).toFixed(2)}).join('L')+'z',
  r=>{const a=r*.45,b=r*1.25;return `M${-a},${-b}H${a}V${-a}H${b}V${a}H${a}V${b}H${-a}V${a}H${-b}V${-a}H${-a}z`},
- r=>'M'+[0,1,2,3,4,5].map(k=>{const a=k*Math.PI/3;return (r*1.25*Math.cos(a)).toFixed(2)+','+(r*1.25*Math.sin(a)).toFixed(2)}).join('L')+'z',
  r=>{const a=r*.55,b=r*1.2;return `M0,${-a}L${b-a},${-b}L${b},${a-b}L${a},0L${b},${b-a}L${b-a},${b}L0,${a}L${a-b},${b}L${-b},${b-a}L${-a},0L${-b},${a-b}L${a-b},${-b}z`}];
 const odd={'Lancaster':-.38,'TRUÑAM':4.5,'KT TIER':.5,'Needs a change':.5,'B-/C+':2.5};
 const pos=t=>t in odd?odd[t]:'SABCDEF'.indexOf(t[0])+(t[1]=='+'?-.38:t[1]=='-'?.38:0);
