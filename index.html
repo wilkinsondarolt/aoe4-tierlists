@@ -28,6 +28,7 @@ h1{font-size:clamp(32px,5vw,50px)}#hero p{margin:6px 0 0;font-size:17px;max-widt
 #ctl button{min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:22px;display:flex;align-items:center;gap:7px}
 #lines [aria-pressed=false],#who [aria-pressed=false]{opacity:.45;text-decoration:line-through}#zoom [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 
+#ctl [hidden]{display:none}
 #ctl svg{width:14px;height:14px;flex:none}
 #plot svg{display:block;min-width:700px;width:100%;height:540px}
 svg text{font:13px "Alegreya Sans",system-ui,sans-serif;fill:var(--mute)}svg .k{fill:var(--ink);font-weight:700}
@@ -70,7 +71,7 @@ const fmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00
 const T=d=>+new Date(d+'T12:00');
 
 const zooms=[['All','all'],['Since addition','add'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
-let civ='Eng',zoom='all',all=false;const off=new Set(),show={dlc:true,patch:true};
+let civ='Eng',zoom='add',all=false;const off=new Set(),show={dlc:true,patch:true};
 const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
 const chg=v=>{let s='',cur=[];const shut=k=>{while(cur.length>k){s+='</ul></li>';cur.pop()}};for(const [up,t] of v){let k=0;while(k<cur.length&&cur[k]==up[k])k++;shut(k);for(const u of up.slice(k)){s+=`<li>${esc(u)}<ul>`;cur.push(u)}s+=`<li>${esc(t)}</li>`}shut(0);return s};
 const at=p=>p.u+(p.a?.[civ]||'');
@@ -81,13 +82,14 @@ function tip(e,h){const b=$('tip');b.innerHTML=h;b.style.pointerEvents=pin?'auto
 const hide=()=>{pin=false;$('tip').style.visibility='hidden'},soft=()=>{if(!pin)hide()};
 const go=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 function chart(){
+ const first=added[civ].slice(0,4);if(zoom<first)zoom='add';
+ for(const b of $('zoom').children){b.hidden=b.dataset.z<first;b.setAttribute('aria-pressed',b.dataset.z==zoom)}
  const from=zoom=='all'?'2021-10-01':zoom=='add'?added[civ]:zoom+'-01-01',to=zoom=='all'||zoom=='add'?END:(+zoom+1)+'-01-01',span=(T(to)-T(from))/2.63e9,step=span<16?1:span<30?3:12;
  const W=Math.max(700,$('plot').clientWidth),L=34,R=14,top=98,rh=46,bot=top+rh*7,sy=bot+62,H=540;
  const x=d=>L+(T(d)-T(from))/(T(to)-T(from))*(W-L-R),y=p=>top+rh*(p+.5),rs=rated(civ).filter(r=>!off.has(r.creator));
  let s='';
  'SABCDEF'.split('').forEach((t,i)=>{s+=`<rect x="${L}" y="${top+rh*i}" width="${W-L-R}" height="${rh}" fill="${i%2?'none':'var(--soft)'}"/><text class="k" x="${L-12}" y="${y(i)+5}" text-anchor="middle" style="font-size:18px">${t}</text>`});
  for(let Y=2021;Y<2027;Y++)for(let m=1;m<13;m+=step){const d=`${Y}-${String(m).padStart(2,'0')}-01`;if(d>=from&&d<to)s+=`<path d="M${x(d)},${bot}v6" stroke="var(--mute)"/><text x="${x(d)+3}" y="${bot+17}">${m==1?Y:fmt(d,{month:'short'})}</text>`}
- if(added[civ]>=to)s+=`<text class="k" x="${W/2}" y="${top+rh*3.5+5}" text-anchor="middle">Not in the game yet</text>`;
  const ends=[-1e9,-1e9,-1e9,-1e9];
  dlc.forEach(([d,n,u])=>{if(!show.dlc||d<from||d>=to)return;const X=x(d),w=n.length*6.6+10,right=X+w>W-R;const a=right?X-w:X;let r=[3,2,1,0].find(k=>ends[k]<a-4)??0;ends[r]=a+w;const Y=16+r*17;const mine=added[civ]==d;
   s+=`<path d="M${X},${Y-10}V${bot}" stroke="var(--ink)" stroke-width="${mine?2.5:1}" ${mine?'':'stroke-dasharray="3 3"'} opacity="${mine?1:.55}"/><text class="${mine?'k':''}" x="${right?X-5:X+5}" y="${Y}" text-anchor="${right?'end':'start'}" style="paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink)"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></text>`});
@@ -127,7 +129,7 @@ $('who').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.d
 $('lines').innerHTML=[['dlc','DLCs','stroke-dasharray="3 2"'],['patch','Patches','']].map(([k,n,a])=>`<button data-k="${k}" aria-pressed="true"><svg viewBox="-8 -8 16 16" aria-hidden="true"><path d="M0,-7V7" stroke="currentColor" stroke-width="2" ${a}/></svg>${n}</button>`).join('');
 $('lines').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;show[k]=!show[k];b.setAttribute('aria-pressed',show[k]);hide();chart()};
 $('zoom').innerHTML=zooms.map(z=>`<button data-z="${z[1]}" aria-pressed="${z[1]==zoom}">${z[0]}</button>`).join('');
-$('zoom').onclick=e=>{const b=e.target.closest('button');if(!b)return;zoom=b.dataset.z;hide();for(const o of $('zoom').children)o.setAttribute('aria-pressed',o==b);chart()};
+$('zoom').onclick=e=>{const b=e.target.closest('button');if(!b)return;zoom=b.dataset.z;hide();chart()};
 $('more').onclick=()=>{all=!all;draw()};
 addEventListener('hashchange',route);addEventListener('click',e=>{if(!$('tip').contains(e.target))hide()});addEventListener('keydown',e=>{if(e.key=='Escape')hide()});addEventListener('scroll',hide,{passive:true});
 route();let pw=0;new ResizeObserver(()=>{const w=$('plot').clientWidth;if(w!=pw){pw=w;chart()}}).observe($('plot'));
