@@ -26,7 +26,6 @@ const lists = await fetch("https://wilkinsondarolt.github.io/aoe4-tierlists/data
   "date": "2021-12-03",
   "creator": "Name",
   "video": "https://www.youtube.com/watch?v=...",
-  "note": null,
   "tiers": [{ "tier": "S", "civs": ["Mongols", "Rus"] }]
 }
 ```

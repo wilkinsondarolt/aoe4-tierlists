@@ -1,9 +1,88 @@
 [
   {
+    "date": "2021-11-05",
+    "creator": "Marinelord",
+    "video": "https://www.youtube.com/watch?v=eWz3OnMki7c",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Abbasid Dynasty",
+          "French"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Rus",
+          "English",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Chinese"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Delhi Sultanate"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2021-11-20",
+    "creator": "Marinelord",
+    "video": "https://www.youtube.com/watch?v=CMCOxp7uXyo",
+    "tiers": [
+      {
+        "tier": "S+",
+        "civs": [
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "S",
+        "civs": [
+          "French",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "English"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Rus",
+          "Delhi Sultanate"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Holy Roman Empire",
+          "Chinese"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2021-12-07",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=4pXSas8gQ8U",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -44,7 +123,6 @@
     "date": "2021-12-08",
     "creator": "Aussie_Drongo",
     "video": "https://www.youtube.com/watch?v=qqDvF63UgWo",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -80,7 +158,6 @@
     "date": "2021-12-31",
     "creator": "Aussie_Drongo",
     "video": "https://www.youtube.com/watch?v=dvRtBA1CaXc",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -121,7 +198,6 @@
     "date": "2022-01-25",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=3zhOwQDS2bU",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -154,10 +230,49 @@
     ]
   },
   {
+    "date": "2022-04-21",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=wNHF1lpE2JE",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "English",
+          "Mongols",
+          "French"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Delhi Sultanate",
+          "Rus"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "XD",
+        "civs": [
+          "Chinese"
+        ]
+      },
+      {
+        "tier": "OMEGALUL",
+        "civs": [
+          "Holy Roman Empire"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2022-06-06",
     "creator": "Aussie_Drongo",
     "video": "https://www.youtube.com/watch?v=FNz6K1h60dg",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -198,7 +313,6 @@
     "date": "2022-07-19",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=ty6DHQvg5Mw",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -236,10 +350,123 @@
     ]
   },
   {
+    "date": "2022-08-02",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=K3-whntkEJA",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "French"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Rus",
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Chinese",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Delhi Sultanate",
+          "English"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Mongols"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2022-09-20",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=Qo49j5ZxU80",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Rus"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Malians",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Ottomans",
+          "French",
+          "Chinese",
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Mongols",
+          "Delhi Sultanate",
+          "English"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2022-11-03",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=7X1uQJUIfFE",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Chinese"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Holy Roman Empire",
+          "Delhi Sultanate",
+          "Ottomans",
+          "Mongols",
+          "Abbasid Dynasty",
+          "English"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "French",
+          "Rus"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Malians"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2022-12-08",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=Oi1kjvmncIM",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -282,7 +509,6 @@
     "date": "2023-02-07",
     "creator": "Aussie_Drongo",
     "video": "https://www.youtube.com/watch?v=SNwJU9II60M",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -320,7 +546,6 @@
     "date": "2023-03-06",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=ujd04KopS9g",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -360,10 +585,135 @@
     ]
   },
   {
+    "date": "2023-04-10",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=OaEgkdTxdVA",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "English",
+          "Malians",
+          "Delhi Sultanate"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Ottomans",
+          "Rus",
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Mongols",
+          "Chinese"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "French"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2023-04-25",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=L_kgI3qeXGM",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Malians"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "English",
+          "Ottomans",
+          "Rus",
+          "Chinese",
+          "Holy Roman Empire",
+          "Delhi Sultanate"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "French"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Mongols"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2023-05-26",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=gKHo2IijKrY",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Malians"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Rus",
+          "Chinese",
+          "French"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "English",
+          "Holy Roman Empire",
+          "Delhi Sultanate"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Mongols",
+          "Ottomans"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Abbasid Dynasty"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2023-06-06",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=3jNuhNRJigk",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -406,7 +756,6 @@
     "date": "2023-06-27",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=rMzoRWjf3FQ",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -444,7 +793,6 @@
     "date": "2023-07-05",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=-9AUrI9deqs",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -482,7 +830,6 @@
     "date": "2023-07-16",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=ZvQPM18Ss5E",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -522,10 +869,51 @@
     ]
   },
   {
+    "date": "2023-07-23",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=jYaMzW6OOOY",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Rus",
+          "French"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Chinese",
+          "Abbasid Dynasty",
+          "Holy Roman Empire",
+          "Malians"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "English",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Ottomans"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Delhi Sultanate"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2023-08-26",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=FvocLFwdWlM",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -563,7 +951,6 @@
     "date": "2023-08-30",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=WF5Q9lUCcFA",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -601,7 +988,6 @@
     "date": "2023-09-13",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=N2hBD2SbhD0",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -634,7 +1020,6 @@
     "date": "2023-10-02",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=oLf-0oWbjNA",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -677,7 +1062,6 @@
     "date": "2023-10-03",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=GTmL34dgvMk",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -720,7 +1104,6 @@
     "date": "2023-11-14",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=ZSdtfNUDukk",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -769,7 +1152,6 @@
     "date": "2023-11-14",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=SrKtdur1_m0",
-    "note": "Only the six new civs were ranked",
     "tiers": [
       {
         "tier": "S",
@@ -803,7 +1185,6 @@
     "date": "2023-12-18",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=5O6i3qXcaEI",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -852,7 +1233,6 @@
     "date": "2023-12-31",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=TQ9f_P92kuM",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -901,7 +1281,6 @@
     "date": "2024-01-21",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=4m0tIW-qfsE",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -955,7 +1334,6 @@
     "date": "2024-02-03",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=3oog-3PJ7Ek",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1004,7 +1382,6 @@
     "date": "2024-02-07",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=oIKkmx0zOXg",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -1063,7 +1440,6 @@
     "date": "2024-02-29",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=72iPT7jAHZM",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1112,7 +1488,6 @@
     "date": "2024-03-19",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=W_MGSdxPKrw",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1153,10 +1528,57 @@
     ]
   },
   {
+    "date": "2024-03-31",
+    "creator": "Marinelord",
+    "video": "https://www.youtube.com/watch?v=h-AME3Ibc7g",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Rus",
+          "Chinese",
+          "Byzantines"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Jeanne d'Arc",
+          "Malians",
+          "Mongols",
+          "Delhi Sultanate",
+          "Abbasid Dynasty",
+          "Ottomans",
+          "English",
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Japanese",
+          "French"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Zhu Xi's Legacy",
+          "Order of the Dragon"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2024-04-12",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=nZmlckDIbl0",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -1205,7 +1627,6 @@
     "date": "2024-04-16",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=DLwVuiGniQA",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1254,7 +1675,6 @@
     "date": "2024-05-15",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=ARtzsKxclbs",
-    "note": "Jeanne d'Arc had a row of its own, \"JxD\", below D",
     "tiers": [
       {
         "tier": "S",
@@ -1308,7 +1728,6 @@
     "date": "2024-05-18",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=UBMXq3XiyXg",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1357,7 +1776,6 @@
     "date": "2024-06-28",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=D_LT1xw-pBA",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1406,7 +1824,6 @@
     "date": "2024-06-28",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=noTgA-IEjFE",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1455,7 +1872,6 @@
     "date": "2024-07-01",
     "creator": "Marinelord",
     "video": "https://www.youtube.com/watch?v=yBpzLWpC1aI",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1499,7 +1915,6 @@
     "date": "2024-07-28",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=Ugdl6-vDe-c",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1548,7 +1963,6 @@
     "date": "2024-09-30",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=xpb_BrJ-Of8",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1604,10 +2018,62 @@
     ]
   },
   {
+    "date": "2024-10-11",
+    "creator": "Marinelord",
+    "video": "https://www.youtube.com/watch?v=GKrg53dExvs",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Byzantines",
+          "Delhi Sultanate",
+          "English"
+        ]
+      },
+      {
+        "tier": "A-",
+        "civs": [
+          "Chinese",
+          "Abbasid Dynasty",
+          "Malians"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Rus",
+          "Mongols",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "French",
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Order of the Dragon",
+          "Ottomans",
+          "Jeanne d'Arc",
+          "Japanese"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2024-11-01",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=eusd2_SnQB8",
-    "note": "Abbasid Dynasty had a row of its own above S; Japanese were left in an \"IDK\" row, so unrated",
     "tiers": [
       {
         "tier": "Abbasid",
@@ -1676,7 +2142,6 @@
     "date": "2024-11-04",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=5i9QPQHUWTA",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1725,7 +2190,6 @@
     "date": "2024-11-20",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=FUB9c0YFu6Q",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1774,7 +2238,6 @@
     "date": "2024-11-30",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=cVryluwC5Bg",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1828,7 +2291,6 @@
     "date": "2024-12-21",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=Y9HLKek7N64",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1887,7 +2349,6 @@
     "date": "2024-12-29",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=byyn63ZAb_0",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1936,7 +2397,6 @@
     "date": "2025-01-17",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=fKDd5CGb6Q0",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -1985,7 +2445,6 @@
     "date": "2025-02-08",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=ECai6wK7BCI",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2034,7 +2493,6 @@
     "date": "2025-02-11",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=bQW9CjODjuw",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2083,7 +2541,6 @@
     "date": "2025-03-21",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=72yxkhh9CtE",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2132,7 +2589,6 @@
     "date": "2025-03-27",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=vobqCM01eJE",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2186,7 +2642,6 @@
     "date": "2025-04-10",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=xaEFQppTgII",
-    "note": "House of Lancaster had a row of its own, \"Lancaster\", above S",
     "tiers": [
       {
         "tier": "Lancaster",
@@ -2239,10 +2694,54 @@
     ]
   },
   {
+    "date": "2025-04-18",
+    "creator": "Marinelord",
+    "video": "https://www.youtube.com/watch?v=etkFC6jO_MY",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "House of Lancaster",
+          "Holy Roman Empire",
+          "Chinese",
+          "Zhu Xi's Legacy",
+          "Delhi Sultanate",
+          "Rus"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Byzantines",
+          "Malians",
+          "French",
+          "Knights Templar",
+          "Ottomans",
+          "Jeanne d'Arc",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Mongols",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Japanese",
+          "English",
+          "Order of the Dragon"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2025-04-22",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=5TzDVZ6x94w",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2293,7 +2792,6 @@
     "date": "2025-05-15",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=lvpM_KDUWX8",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2344,7 +2842,6 @@
     "date": "2025-05-20",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=nyFwYdgDPbA",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2397,10 +2894,69 @@
     ]
   },
   {
+    "date": "2025-05-20",
+    "creator": "Marinelord",
+    "video": "https://www.youtube.com/watch?v=Jls66--jGYg",
+    "tiers": [
+      {
+        "tier": "S+",
+        "civs": [
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "S",
+        "civs": [
+          "Rus",
+          "Chinese",
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "A+",
+        "civs": [
+          "Japanese",
+          "Byzantines",
+          "Malians",
+          "House of Lancaster",
+          "French"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Jeanne d'Arc",
+          "Ottomans",
+          "Delhi Sultanate",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Order of the Dragon",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Knights Templar",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "English"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2025-06-07",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=gRxqONWU18g",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2451,7 +3007,6 @@
     "date": "2025-07-04",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=onSe7dmejWo",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2502,7 +3057,6 @@
     "date": "2025-08-03",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=gCAANC_g-MA",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -2553,7 +3107,6 @@
     "date": "2025-08-04",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=X80fb8oMd3Y",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2609,7 +3162,6 @@
     "date": "2025-09-09",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=2VXccRMII9M",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2660,7 +3212,6 @@
     "date": "2025-09-16",
     "creator": "Valdy",
     "video": "https://www.youtube.com/watch?v=0U418OxcQpo",
-    "note": "Knights Templar had a row of its own, \"KT TIER\", between S and A",
     "tiers": [
       {
         "tier": "S",
@@ -2716,7 +3267,6 @@
     "date": "2025-10-01",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=4oLukXryWrQ",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2767,7 +3317,6 @@
     "date": "2025-10-27",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=CBu0GV16ob0",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -2828,7 +3377,6 @@
     "date": "2025-11-06",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=oHmBSzbZ0LU",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -2883,7 +3431,6 @@
     "date": "2025-11-22",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=dprVv7R12_Q",
-    "note": "Tughlaq had a row of its own, \"TRUÑAM\", below D",
     "tiers": [
       {
         "tier": "S",
@@ -2943,7 +3490,6 @@
     "date": "2025-11-26",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=T9txUaAsgds",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3008,7 +3554,6 @@
     "date": "2025-12-11",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=U3WGJanc5eE",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -3083,7 +3628,6 @@
     "date": "2025-12-14",
     "creator": "Corvinus1",
     "video": "https://www.youtube.com/watch?v=ootuR5D81P0",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3138,7 +3682,6 @@
     "date": "2025-12-15",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=0KZgh4c13m8",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3193,7 +3736,6 @@
     "date": "2026-01-15",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=ZFSI5igh5vM",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3248,7 +3790,6 @@
     "date": "2026-01-19",
     "creator": "Marinelord",
     "video": "https://www.youtube.com/watch?v=V7aowWQXVas",
-    "note": "Nothing placed in S",
     "tiers": [
       {
         "tier": "A",
@@ -3298,7 +3839,6 @@
     "date": "2026-02-06",
     "creator": "GKS",
     "video": "https://www.youtube.com/watch?v=onBIndZ-U_Q",
-    "note": "Top row was labelled \"Vai ficar broken\" (will be broken) and bottom row \"Derrota\" (defeat); shown as S+ and D",
     "tiers": [
       {
         "tier": "S+",
@@ -3373,7 +3913,6 @@
     "date": "2026-02-14",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=HC5P_-xwlZo",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3428,7 +3967,6 @@
     "date": "2026-02-18",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=a-OW9kD-EA8",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3488,7 +4026,6 @@
     "date": "2026-03-16",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=SMZXcozOttI",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3543,7 +4080,6 @@
     "date": "2026-04-16",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=-fVWjIOuVjY",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3598,7 +4134,6 @@
     "date": "2026-05-09",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=-kiypfiSgLI",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3659,7 +4194,6 @@
     "date": "2026-05-27",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=2Sa3rnwzr4o",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3715,7 +4249,6 @@
     "date": "2026-06-01",
     "creator": "Valdy",
     "video": "https://www.youtube.com/watch?v=aTmT53_-pew",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3781,7 +4314,6 @@
     "date": "2026-06-11",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=Tbsxi0pf86Q",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3837,7 +4369,6 @@
     "date": "2026-07-01",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=TaToDIrMiZI",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3903,7 +4434,6 @@
     "date": "2026-07-12",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=_-2P_ZeSO3A",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -3959,7 +4489,6 @@
     "date": "2026-08-02",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=ixJU9RvUSXE",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -4015,7 +4544,6 @@
     "date": "2026-09-01",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=Kzbrd_8J1dg",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -4073,10 +4601,64 @@
     ]
   },
   {
+    "date": "2026-09-22",
+    "creator": "Valdy",
+    "video": "https://www.youtube.com/watch?v=1e_hbSdVApI",
+    "tiers": [
+      {
+        "tier": "Broken",
+        "civs": [
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Chinese",
+          "Ottomans",
+          "Malians",
+          "Golden Horde",
+          "French",
+          "Byzantines",
+          "Knights Templar",
+          "Rus"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Delhi Sultanate",
+          "Ayyubids",
+          "Macedonian Dynasty",
+          "House of Lancaster"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Holy Roman Empire",
+          "Japanese",
+          "Sengoku Daimyo",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Jeanne d'Arc",
+          "Order of the Dragon",
+          "English",
+          "Jin Dynasty",
+          "Mongols",
+          "Tughlaq Dynasty"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-10-01",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=sVlcWyeSeX4",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -4137,7 +4719,6 @@
     "date": "2026-10-16",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=Gxqv0sjqjfU",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -4198,7 +4779,6 @@
     "date": "2026-11-01",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=UugZvO3psD4",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -4256,7 +4836,6 @@
     "date": "2026-11-04",
     "creator": "Marinelord",
     "video": "https://www.youtube.com/watch?v=xblyefbA-9s",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -4314,7 +4893,6 @@
     "date": "2026-11-06",
     "creator": "Jeando",
     "video": "https://www.youtube.com/watch?v=cLkM_LH61Dg",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -4377,7 +4955,6 @@
     "date": "2026-11-26",
     "creator": "Beastyqt",
     "video": "https://www.youtube.com/watch?v=6mXcYHkaMm0",
-    "note": null,
     "tiers": [
       {
         "tier": "S",
@@ -4445,7 +5022,6 @@
     "date": "2026-11-29",
     "creator": "Valdy",
     "video": "https://www.youtube.com/watch?v=n2xZbQMv1UI",
-    "note": "Vikings had a row of their own, \"Needs a change\", between S and A",
     "tiers": [
       {
         "tier": "S",
@@ -4513,7 +5089,6 @@
     "date": "2026-12-01",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=zLFhwdGenbc",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
@@ -4576,7 +5151,6 @@
     "date": "2026-12-15",
     "creator": "HunterHaydut",
     "video": "https://www.youtube.com/watch?v=PbPj1cwJu18",
-    "note": null,
     "tiers": [
       {
         "tier": "S+",
