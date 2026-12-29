@@ -56,7 +56,7 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 <section class="s"><div class="w"><h2>Every patch and DLC</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Release</th><th>Type</th><th>Entries</th></tr></thead><tbody id="pl"></tbody></table></div></div></section>
 <footer class="w note" style="padding-block:20px"><a href="https://github.com/wilkinsondarolt/aoe4-tierlists" target="_blank" rel="noopener">GitHub</a> · Flags © Microsoft</footer>
 </main><div id="tip" role="status"></div>
-<script src="data.js?v=385706f122"></script>
+<script src="data.js?v=7388a09c7f"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const {civs,patches,added}=DATA,dlc=DATA.dlc.map(x=>[x.d,x.l,x.u]);
@@ -65,14 +65,14 @@ const col={Eng:'#a81f24',Fr:'#1668b0',HRE:'#e9bd32',Rus:'#b8372c',Chi:'#b2401c',
 const dark=new Set(['HRE','Jap','Ayy','JD','OD']);
 const main=['Beastyqt','VortiX','Valdy','Marinelord'],lists=DATA.lists.filter(l=>main.includes(l.creator));
 const shape=[r=>`M${-r},0a${r},${r} 0 1,0 ${2*r},0a${r},${r} 0 1,0 ${-2*r},0`,r=>`M${-r},${-r}h${2*r}v${2*r}h${-2*r}z`,r=>`M0,${-r*1.25}L${r*1.2},${r*.9}H${-r*1.2}z`,r=>`M0,${-r*1.35}L${r*1.35},0L0,${r*1.35}L${-r*1.35},0z`];
-const odd={'Lancaster':-.38,'TRUÑAM':4.5,'KT TIER':.5,'Needs a change':.5,'B-/C+':2.5};
+const odd={'Lancaster':-.38,'Abbasid':-.38,'JxD':4.5,'TRUÑAM':4.5,'KT TIER':.5,'Needs a change':.5,'B-/C+':2.5};
 const pos=t=>t in odd?odd[t]:'SABCDEF'.indexOf(t[0])+(t[1]=='+'?-.38:t[1]=='-'?.38:0);
 const fmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00').toLocaleDateString('en-GB',o),my=d=>fmt(d,{month:'long',year:'numeric'});
 const T=d=>+new Date(d+'T12:00');
 
 const zooms=[['All','all'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
 let civ='Eng',zoom='all',all=false;const off=new Set(),show={dlc:true,patch:true};
-const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
+const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(t!='IDK'&&l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
 const chg=v=>{let s='',cur=[];const shut=k=>{while(cur.length>k){s+='</ul></li>';cur.pop()}};for(const [up,t] of v){let k=0;while(k<cur.length&&cur[k]==up[k])k++;shut(k);for(const u of up.slice(k)){s+=`<li>${esc(u)}<ul>`;cur.push(u)}s+=`<li>${esc(t)}</li>`}shut(0);return s};
 const at=p=>p.u+(p.a?.[civ]||'');
 const slot=c=>main.indexOf(c);

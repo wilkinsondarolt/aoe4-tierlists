@@ -522,6 +522,44 @@
     ]
   },
   {
+    "date": "2023-08-26",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=FvocLFwdWlM",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Rus"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "French",
+          "Abbasid Dynasty",
+          "Malians",
+          "Chinese"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Holy Roman Empire",
+          "English",
+          "Delhi Sultanate",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Ottomans"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2023-08-30",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=WF5Q9lUCcFA",
@@ -555,6 +593,39 @@
           "Delhi Sultanate",
           "English",
           "Ottomans"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2023-09-13",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=N2hBD2SbhD0",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Rus"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Chinese",
+          "Abbasid Dynasty",
+          "Mongols",
+          "Malians",
+          "Delhi Sultanate"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "English",
+          "Ottomans",
+          "French",
+          "Holy Roman Empire"
         ]
       }
     ]
@@ -598,6 +669,49 @@
         "tier": "D",
         "civs": [
           "French"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2023-10-03",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=GTmL34dgvMk",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Rus",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Abbasid Dynasty",
+          "Delhi Sultanate",
+          "Ottomans",
+          "Chinese"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Malians"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "French"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "English",
+          "Holy Roman Empire"
         ]
       }
     ]
@@ -652,6 +766,40 @@
     ]
   },
   {
+    "date": "2023-11-14",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=SrKtdur1_m0",
+    "note": "Only the six new civs were ranked",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Jeanne d'Arc"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Byzantines",
+          "Ayyubids",
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Japanese"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Order of the Dragon"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2023-12-18",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=5O6i3qXcaEI",
@@ -696,6 +844,55 @@
         "civs": [
           "Byzantines",
           "Order of the Dragon"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2023-12-31",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=TQ9f_P92kuM",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Delhi Sultanate",
+          "Mongols",
+          "Jeanne d'Arc",
+          "Malians",
+          "Ottomans",
+          "Rus"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Order of the Dragon",
+          "Japanese",
+          "Chinese",
+          "English",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Holy Roman Empire",
+          "French"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Abbasid Dynasty",
+          "Byzantines"
         ]
       }
     ]
@@ -799,6 +996,65 @@
         "tier": "D",
         "civs": [
           "French"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2024-02-07",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=oIKkmx0zOXg",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S+",
+        "civs": [
+          "Ottomans"
+        ]
+      },
+      {
+        "tier": "S",
+        "civs": [
+          "Rus",
+          "Delhi Sultanate"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Mongols",
+          "Byzantines",
+          "Malians",
+          "English",
+          "Chinese"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Jeanne d'Arc",
+          "Zhu Xi's Legacy",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "C+",
+        "civs": [
+          "Holy Roman Empire",
+          "Order of the Dragon"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Japanese",
+          "French"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Abbasid Dynasty"
         ]
       }
     ]
@@ -995,6 +1251,60 @@
     ]
   },
   {
+    "date": "2024-05-15",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=ARtzsKxclbs",
+    "note": "Jeanne d'Arc had a row of its own, \"JxD\", below D",
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Rus",
+          "Byzantines",
+          "Ayyubids",
+          "English"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Holy Roman Empire",
+          "Chinese",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Delhi Sultanate",
+          "Malians",
+          "Japanese"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "French",
+          "Ottomans",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Order of the Dragon",
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "JxD",
+        "civs": [
+          "Jeanne d'Arc"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2024-05-18",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=UBMXq3XiyXg",
@@ -1093,6 +1403,55 @@
     ]
   },
   {
+    "date": "2024-06-28",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=noTgA-IEjFE",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "English",
+          "Rus",
+          "Byzantines",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Delhi Sultanate",
+          "Abbasid Dynasty",
+          "Holy Roman Empire",
+          "Malians"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Mongols",
+          "Chinese",
+          "Japanese"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Jeanne d'Arc",
+          "Ottomans",
+          "Zhu Xi's Legacy",
+          "French"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Order of the Dragon"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2024-07-01",
     "creator": "Marinelord",
     "video": "https://www.youtube.com/watch?v=yBpzLWpC1aI",
@@ -1181,6 +1540,134 @@
         "tier": "D",
         "civs": [
           "Order of the Dragon"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2024-09-30",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=xpb_BrJ-Of8",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Abbasid Dynasty",
+          "English",
+          "Holy Roman Empire",
+          "Byzantines"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Chinese",
+          "Delhi Sultanate",
+          "Ayyubids",
+          "Malians"
+        ]
+      },
+      {
+        "tier": "B+",
+        "civs": [
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Rus",
+          "French",
+          "Jeanne d'Arc"
+        ]
+      },
+      {
+        "tier": "C+",
+        "civs": [
+          "Zhu Xi's Legacy",
+          "Order of the Dragon"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Ottomans"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Japanese"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2024-11-01",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=eusd2_SnQB8",
+    "note": "Abbasid Dynasty had a row of its own above S; Japanese were left in an \"IDK\" row, so unrated",
+    "tiers": [
+      {
+        "tier": "Abbasid",
+        "civs": [
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "S",
+        "civs": [
+          "English",
+          "Holy Roman Empire",
+          "Byzantines",
+          "Delhi Sultanate"
+        ]
+      },
+      {
+        "tier": "A+",
+        "civs": [
+          "Malians"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Rus",
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "B+",
+        "civs": [
+          "Chinese",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "French",
+          "Jeanne d'Arc",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Ottomans"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Order of the Dragon"
+        ]
+      },
+      {
+        "tier": "IDK",
+        "civs": [
+          "Japanese"
         ]
       }
     ]
@@ -1312,6 +1799,65 @@
           "Malians",
           "Rus",
           "Chinese"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "French",
+          "Jeanne d'Arc",
+          "Japanese"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Ottomans",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Order of the Dragon"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2024-12-21",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=Y9HLKek7N64",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Holy Roman Empire",
+          "Delhi Sultanate",
+          "Byzantines",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "S-",
+        "civs": [
+          "Chinese",
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "A+",
+        "civs": [
+          "Rus",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Malians",
+          "English"
         ]
       },
       {
@@ -1583,6 +2129,60 @@
     ]
   },
   {
+    "date": "2025-03-27",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=vobqCM01eJE",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Rus",
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "S-",
+        "civs": [
+          "Zhu Xi's Legacy",
+          "Chinese"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "French",
+          "Jeanne d'Arc",
+          "Byzantines",
+          "Delhi Sultanate",
+          "Malians"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Order of the Dragon"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Ayyubids",
+          "English",
+          "Mongols",
+          "Ottomans"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Japanese",
+          "Abbasid Dynasty"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2025-04-10",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=xaEFQppTgII",
@@ -1634,6 +2234,57 @@
         "civs": [
           "Order of the Dragon",
           "Mongols"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2025-04-22",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=5TzDVZ6x94w",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "House of Lancaster",
+          "Holy Roman Empire",
+          "Rus",
+          "Chinese",
+          "Zhu Xi's Legacy",
+          "Knights Templar"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Delhi Sultanate",
+          "Byzantines",
+          "French",
+          "Jeanne d'Arc",
+          "Malians"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Abbasid Dynasty",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Ottomans",
+          "Japanese",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Order of the Dragon",
+          "English"
         ]
       }
     ]
@@ -2113,6 +2764,67 @@
     ]
   },
   {
+    "date": "2025-10-27",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=CBu0GV16ob0",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S+",
+        "civs": [
+          "Chinese",
+          "House of Lancaster"
+        ]
+      },
+      {
+        "tier": "S",
+        "civs": [
+          "Zhu Xi's Legacy",
+          "Japanese",
+          "Byzantines",
+          "Malians"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Rus",
+          "French",
+          "Holy Roman Empire",
+          "Delhi Sultanate"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Ayyubids",
+          "Ottomans"
+        ]
+      },
+      {
+        "tier": "B-",
+        "civs": [
+          "Jeanne d'Arc",
+          "Mongols"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Knights Templar",
+          "Order of the Dragon",
+          "English"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2025-11-06",
     "creator": "VortiX",
     "video": "https://www.youtube.com/watch?v=oHmBSzbZ0LU",
@@ -2288,6 +3000,81 @@
           "Abbasid Dynasty",
           "Order of the Dragon",
           "Knights Templar"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2025-12-11",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=U3WGJanc5eE",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S+",
+        "civs": [
+          "Japanese",
+          "House of Lancaster"
+        ]
+      },
+      {
+        "tier": "S",
+        "civs": [
+          "Chinese",
+          "Malians",
+          "Byzantines",
+          "Ottomans"
+        ]
+      },
+      {
+        "tier": "A+",
+        "civs": [
+          "Sengoku Daimyo"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "Delhi Sultanate",
+          "Ayyubids",
+          "French",
+          "Rus"
+        ]
+      },
+      {
+        "tier": "A-",
+        "civs": [
+          "Zhu Xi's Legacy"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Holy Roman Empire",
+          "Mongols",
+          "Macedonian Dynasty"
+        ]
+      },
+      {
+        "tier": "C+",
+        "civs": [
+          "Knights Templar",
+          "Tughlaq Dynasty"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Jeanne d'Arc",
+          "Golden Horde",
+          "Abbasid Dynasty"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Order of the Dragon",
+          "English"
         ]
       }
     ]
@@ -3342,6 +4129,67 @@
         "civs": [
           "Mongols",
           "Jin Dynasty"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "creator": "Beastyqt",
+    "video": "https://www.youtube.com/watch?v=Gxqv0sjqjfU",
+    "note": null,
+    "tiers": [
+      {
+        "tier": "S",
+        "civs": [
+          "Zhu Xi's Legacy",
+          "Chinese",
+          "Byzantines",
+          "Ottomans",
+          "Malians"
+        ]
+      },
+      {
+        "tier": "A",
+        "civs": [
+          "House of Lancaster",
+          "Rus",
+          "Golden Horde",
+          "French",
+          "Tughlaq Dynasty",
+          "Knights Templar"
+        ]
+      },
+      {
+        "tier": "B+",
+        "civs": [
+          "Macedonian Dynasty"
+        ]
+      },
+      {
+        "tier": "B",
+        "civs": [
+          "Sengoku Daimyo",
+          "Delhi Sultanate",
+          "Jeanne d'Arc",
+          "Ayyubids"
+        ]
+      },
+      {
+        "tier": "C",
+        "civs": [
+          "Abbasid Dynasty",
+          "Holy Roman Empire"
+        ]
+      },
+      {
+        "tier": "D",
+        "civs": [
+          "Mongols",
+          "Jin Dynasty",
+          "English",
+          "Japanese",
+          "Order of the Dragon"
         ]
       }
     ]
