@@ -8,7 +8,7 @@ How well-known creators have rated each Age of Empires IV civ over time, with pa
 
 | File | Contents |
 |---|---|
-| [data/tier-lists.json](data/tier-lists.json) | Every tier list: date, creator, video link, and tiers from best to worst |
+| [data/tier-lists.json](data/tier-lists.json) | Every tier list: date, creator, video link, timestamps, and tiers from best to worst |
 | [data/civs.json](data/civs.json) | Civs with release date, flag image and official page |
 | [data/patches.json](data/patches.json) | Patches with date, official notes link, and per civ a link to its section, the number of listed changes and the first three |
 | [data/releases.json](data/releases.json) | Launch and expansion dates with links |
@@ -26,10 +26,11 @@ const lists = await fetch("https://wilkinsondarolt.github.io/aoe4-tierlists/data
   "date": "2021-12-03",
   "creator": "Name",
   "video": "https://www.youtube.com/watch?v=...",
+  "timestamps": { "Mongols": 95, "Rus": 312 },
   "tiers": [{ "tier": "S", "civs": ["Mongols", "Rus"] }]
 }
 ```
 
-Dates are upload dates. Only general 1v1 lists are included. The site shows Beastyqt, VortiX, Valdy and Marinelord; the data also has Aussie_Drongo, Corvinus1, GKS, HunterHaydut and Jeando. `data.js` holds the same data in the compact form the page loads.
+`timestamps` holds the second at which the video starts discussing each civ; it is empty for creators the site does not show. Dates are upload dates. Only general 1v1 lists are included. The site shows Beastyqt, VortiX, Valdy and Marinelord; the data also has Aussie_Drongo, Corvinus1, GKS, HunterHaydut and Jeando. `data.js` holds the same data in the compact form the page loads.
 
 Unofficial fan project. Age of Empires IV and its flags are © Microsoft.

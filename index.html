@@ -56,7 +56,7 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 <section class="s"><div class="w"><h2>Every patch and DLC</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Release</th><th>Type</th><th>Entries</th></tr></thead><tbody id="pl"></tbody></table></div></div></section>
 <footer class="w note" style="padding-block:20px"><a href="https://github.com/wilkinsondarolt/aoe4-tierlists" target="_blank" rel="noopener">GitHub</a> · Flags © Microsoft</footer>
 </main><div id="tip" role="status"></div>
-<script src="data.js?v=da4237582b"></script>
+<script src="data.js?v=78e6240f95"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const {civs,patches,added}=DATA,dlc=DATA.dlc.map(x=>[x.d,x.l,x.u]);
@@ -65,14 +65,15 @@ const col={Eng:'#a81f24',Fr:'#1668b0',HRE:'#e9bd32',Rus:'#b8372c',Chi:'#b2401c',
 const dark=new Set(['HRE','Jap','Ayy','JD','OD']);
 const main=['Beastyqt','VortiX','Valdy','Marinelord'],lists=DATA.lists.filter(l=>main.includes(l.creator));
 const shape=[r=>`M${-r},0a${r},${r} 0 1,0 ${2*r},0a${r},${r} 0 1,0 ${-2*r},0`,r=>`M${-r},${-r}h${2*r}v${2*r}h${-2*r}z`,r=>`M0,${-r*1.25}L${r*1.2},${r*.9}H${-r*1.2}z`,r=>`M0,${-r*1.35}L${r*1.35},0L0,${r*1.35}L${-r*1.35},0z`];
-const odd={'Lancaster':-.38,'Abbasid':-.38,'JxD':4.5,'Broken':0,'XD':3,'OMEGALUL':4,'TRUÑAM':4.5,'KT TIER':.5,'Needs a change':.5,'B-/C+':2.5};
+const odd={'Lancaster':-.38,'Abbasid':-.38,'JxD':4.5,'Broken':0,'hybrid':2.5,'XD':3,'OMEGALUL':4,'TRUÑAM':4.5,'KT TIER':.5,'Needs a change':.5,'B-/C+':2.5};
 const pos=t=>t in odd?odd[t]:'SABCDEF'.indexOf(t[0])+(t[1]=='+'?-.38:t[1]=='-'?.38:0);
 const fmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00').toLocaleDateString('en-GB',o),my=d=>fmt(d,{month:'long',year:'numeric'});
 const T=d=>+new Date(d+'T12:00');
 
 const zooms=[['All','all'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
 let civ='Eng',zoom='all',all=false;const off=new Set(),show={dlc:true,patch:true};
-const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(t!='IDK'&&l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
+const yt=r=>`https://www.youtube.com/watch?v=${r.video}${r.at?.[civ]?`&t=${r.at[civ]}s`:''}`;
+const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(t!='IDK'&&t!='unsure'&&l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
 const chg=v=>{let s='',cur=[];const shut=k=>{while(cur.length>k){s+='</ul></li>';cur.pop()}};for(const [up,t] of v){let k=0;while(k<cur.length&&cur[k]==up[k])k++;shut(k);for(const u of up.slice(k)){s+=`<li>${esc(u)}<ul>`;cur.push(u)}s+=`<li>${esc(t)}</li>`}shut(0);return s};
 const at=p=>p.u+(p.a?.[civ]||'');
 const slot=c=>main.indexOf(c);
@@ -105,7 +106,7 @@ function chart(){
  rs.sort((a,b)=>slot(a.creator)-slot(b.creator)).forEach(r=>{if(r.date<from||r.date>=to)return;const i=slot(r.creator);const [X,Y]=P(r);
   s+=`<g class="pt" data-n="${r.n}" tabindex="0" role="img" aria-label="${esc(r.creator)}: ${esc(r.t)}, ${fmt(r.date)}" transform="translate(${X},${Y})"><circle r="13" fill="transparent"/><path d="${shape[i](5.5)}" fill="var(--c${i})" stroke="var(--bg)" stroke-width="2" paint-order="stroke"/></g>`});
  $('plot').innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMin" role="group" aria-label="Tier ratings of ${esc(civs[civ])} over time"><clipPath id="cp"><rect x="${L}" y="0" width="${W-L-R}" height="${H}"/></clipPath>${s}</svg>`;
- for(const g of $('plot').querySelectorAll('.pt')){const show=e=>{if(g.dataset.p){const p=patches[g.dataset.p],m=p.m[civ];tip(e,`<b>${esc(p.l)}</b>${fmt(p.d)}${p.s?' · Season '+p.s+' starts':''}<i>${m?`${m[0]} listed for ${esc(civs[civ])}: ${esc([...m[1][0],m[1][1]].join(': '))}`:'No section for this civ in the notes'}</i>${go(at(p),'Open the official patch notes')}`)}else{const r=rs.find(r=>r.n==g.dataset.n);tip(e,`<b>${esc(r.creator)}: ${esc(r.t)}</b>${fmt(r.date)}<i>${go('https://www.youtube.com/watch?v='+r.video,'Watch the video')}</i>`)}};
+ for(const g of $('plot').querySelectorAll('.pt')){const show=e=>{if(g.dataset.p){const p=patches[g.dataset.p],m=p.m[civ];tip(e,`<b>${esc(p.l)}</b>${fmt(p.d)}${p.s?' · Season '+p.s+' starts':''}<i>${m?`${m[0]} listed for ${esc(civs[civ])}: ${esc([...m[1][0],m[1][1]].join(': '))}`:'No section for this civ in the notes'}</i>${go(at(p),'Open the official patch notes')}`)}else{const r=rs.find(r=>r.n==g.dataset.n);tip(e,`<b>${esc(r.creator)}: ${esc(r.t)}</b>${fmt(r.date)}<i>${go(yt(r),'Watch the video')}</i>`)}};
   g.onpointerenter=g.onfocus=e=>{if(!pin)show(e)};g.onpointerleave=g.onblur=soft;g.onclick=e=>{e.stopPropagation();pin=true;show(e)};g.onkeydown=e=>{if(e.key=='Enter'){pin=true;show(e);$('tip').querySelector('a').focus()}}}
 }
 function draw(){
@@ -118,7 +119,7 @@ function draw(){
  $('pat').innerHTML=(all?ps:ps.slice(0,6)).map(p=>`<article><h3><a href="${esc(at(p))}" target="_blank" rel="noopener">${esc(p.l)}</a>, ${fmt(p.d)}</h3><ul>${chg(p.m[civ].slice(1))}</ul>${p.m[civ][0]>3?`<span class="note">and ${p.m[civ][0]-3} more</span>`:''}</article>`).join('')||'<p>No patch notes list this civ yet.</p>';
  $('more').hidden=ps.length<7;$('more').textContent=all?'Show fewer':`Show all ${ps.length} patches`;
  $('pl').innerHTML=[...patches.map(p=>[p.d,p.l,at(p),p.s?'Season '+p.s+' starts':'',p.m[civ]?.[0]||'']),...dlc.slice(0).map(([d,l,u])=>[d,l,u,l=='Launch'?'':'DLC',''])].map(a=>a[1]=='Anniversary'?[a[0],a[1],a[2],'Free civs','']:a).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,l,u,s,n])=>`<tr><td>${fmt(d)}</td><td>${go(u,esc(l))}</td><td>${s}</td><td>${n}</td></tr>`).join('');
- $('tb').innerHTML=q.reverse().map(r=>`<tr><td>${fmt(r.date)}</td><td>${esc(r.creator)}</td><td>${esc(r.t)}</td><td><a href="https://www.youtube.com/watch?v=${esc(r.video)}" target="_blank" rel="noopener">Watch</a></td></tr>`).join('');
+ $('tb').innerHTML=q.reverse().map(r=>`<tr><td>${fmt(r.date)}</td><td>${esc(r.creator)}</td><td>${esc(r.t)}</td><td><a href="${yt(r)}" target="_blank" rel="noopener">Watch</a></td></tr>`).join('');
 }
 const id=c=>civs[c].toLowerCase().replace(/[^a-z]+/g,'-');
 const route=()=>{civ=Object.keys(civs).find(c=>'#'+id(c)==location.hash)||'Eng';hide();draw()};
