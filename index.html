@@ -70,8 +70,8 @@ const pos=t=>t in odd?odd[t]:'SABCDEF'.indexOf(t[0])+(t[1]=='+'?-.38:t[1]=='-'?.
 const fmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00').toLocaleDateString('en-GB',o),my=d=>fmt(d,{month:'long',year:'numeric'});
 const T=d=>+new Date(d+'T12:00');
 
-const zooms=[['All','all'],['Since addition','add'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
-let civ='Eng',zoom='add',all=false;const off=new Set(),show={dlc:true,patch:true};
+const zooms=[['All','all'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
+let civ='Eng',zoom='all',all=false;const off=new Set(),show={dlc:true,patch:true};
 const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
 const chg=v=>{let s='',cur=[];const shut=k=>{while(cur.length>k){s+='</ul></li>';cur.pop()}};for(const [up,t] of v){let k=0;while(k<cur.length&&cur[k]==up[k])k++;shut(k);for(const u of up.slice(k)){s+=`<li>${esc(u)}<ul>`;cur.push(u)}s+=`<li>${esc(t)}</li>`}shut(0);return s};
 const at=p=>p.u+(p.a?.[civ]||'');
@@ -82,9 +82,9 @@ function tip(e,h){const b=$('tip');b.innerHTML=h;b.style.pointerEvents=pin?'auto
 const hide=()=>{pin=false;$('tip').style.visibility='hidden'},soft=()=>{if(!pin)hide()};
 const go=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 function chart(){
- const first=added[civ].slice(0,4);if(zoom<first)zoom='add';
+ const first=added[civ].slice(0,4);if(zoom<first)zoom='all';
  for(const b of $('zoom').children){b.hidden=b.dataset.z<first;b.setAttribute('aria-pressed',b.dataset.z==zoom)}
- const from=zoom=='all'?'2021-10-01':zoom=='add'?added[civ]:zoom+'-01-01',to=zoom=='all'||zoom=='add'?END:(+zoom+1)+'-01-01',span=(T(to)-T(from))/2.63e9,step=span<16?1:span<30?3:12;
+ const from=zoom=='all'?added[civ]:zoom+'-01-01',to=zoom=='all'?END:(+zoom+1)+'-01-01',span=(T(to)-T(from))/2.63e9,step=span<16?1:span<30?3:12;
  const W=Math.max(700,$('plot').clientWidth),L=34,R=14,top=98,rh=46,bot=top+rh*7,sy=bot+62,H=540;
  const x=d=>L+(T(d)-T(from))/(T(to)-T(from))*(W-L-R),y=p=>top+rh*(p+.5),rs=rated(civ).filter(r=>!off.has(r.creator));
  let s='';
