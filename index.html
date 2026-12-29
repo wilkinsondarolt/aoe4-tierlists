@@ -7,7 +7,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#dedede,#3a3a3a);--soft:light-dark(#f4f3f1,#242424);
 --c0:light-dark(#257de0,#338ced);--c1:light-dark(#f47230,#e76624);--c2:light-dark(#00b894,#00a888);--c3:light-dark(#f2a600,#d28e05)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
 .w{max-width:1240px;margin:auto;padding-inline:16px}
 h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.05;margin:0}h2{font-size:28px;margin-bottom:6px}
@@ -30,7 +30,7 @@ h1{font-size:clamp(32px,5vw,50px)}#hero p{margin:6px 0 0;font-size:17px;max-widt
 
 #ctl [hidden]{display:none}
 #ctl svg{width:14px;height:14px;flex:none}
-#plot svg{display:block;min-width:700px;width:100%;height:540px}
+#plot{display:flex}#plot svg{display:block;flex:none}#plot .ax{position:sticky;left:0;z-index:1;margin-right:-32px;overflow:visible;pointer-events:none}.pt.sel path:last-child{stroke:var(--ink)}
 svg text{font:13px "Alegreya Sans",system-ui,sans-serif;fill:var(--mute)}svg .k{fill:var(--ink);font-weight:700}
 .scroll{overflow-x:auto}.pt{cursor:pointer}
 #tip{position:fixed;z-index:9;pointer-events:none;max-width:320px;background:var(--ink);color:var(--bg);padding:9px 12px;border-radius:6px;font-size:14px;line-height:1.35;visibility:hidden}
@@ -42,7 +42,19 @@ section{padding-block:32px}section.s{background:var(--soft)}
 .more{min-height:44px;padding:4px 18px;border:1px solid var(--ink)!important;border-radius:22px;margin-top:18px}
 table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line)}#tb td{vertical-align:top;padding-right:16px}#tb td:first-child{white-space:nowrap}#tb td:nth-child(3){font-weight:700}
 @media(max-width:900px){#pick{display:flex;overflow-x:auto}#pick button{flex:0 0 auto;min-width:74px}}
-@media(max-width:600px){#hero img{width:84px}#hero .w{gap:14px;align-items:flex-start}table{font-size:14px}}
+.fold{display:none}
+@media(hover:none){.pt:focus{outline:none}}
+@media(max-width:700px){
+#hero img{width:64px}#hero .w{gap:14px;padding-block:10px}h1{font-size:30px}h2{font-size:25px}section{padding-block:24px}
+#pick{margin-inline:-16px;padding:8px 16px;gap:2px;scrollbar-width:none}#pick button{min-width:66px;padding-inline:4px}#pick img{max-width:54px}
+#ctl{flex-direction:column;flex-wrap:nowrap;padding-block:8px 0;gap:6px}#ctl div{flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:none}#ctl button{flex:1 0 auto;justify-content:center;padding:4px 7px;font-size:15px;gap:5px}#ctl svg{width:12px;height:12px}
+#plot{margin-inline:-16px;overscroll-behavior-x:contain}
+#tip{left:8px!important;right:8px;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom));max-width:none;padding:12px 16px;font-size:16px;box-shadow:0 4px 20px #0006}#tip b{font-size:18px}#tip a{padding-block:10px 6px}
+#rt thead{display:none}#rt tr{display:grid;grid-template:"t c w" "t d w" "n n n"/44px 1fr auto;padding-block:10px;border-bottom:1px solid var(--line)}#rt td{border:0;padding:0}
+#rt td:nth-child(1){grid-area:d;color:var(--mute);font-size:14px}#rt td:nth-child(2){grid-area:c;font-weight:700}#rt td:nth-child(3){grid-area:t;align-self:center;font-size:20px;overflow-wrap:anywhere;padding-right:6px}#rt td:nth-child(4){grid-area:n;padding-top:4px}#rt td:nth-child(4):empty{display:none}#rt td:nth-child(5){grid-area:w}#rt td a{display:flex;align-items:center;min-height:44px;padding-left:16px}
+#pt{font-size:15px}#pt td{padding-block:10px}#pt td:first-child{white-space:nowrap}
+.fold{display:block}tbody:not(.all) tr:nth-child(n+11){display:none!important}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <header id="hero"><div class="w"><img id="hf" alt=""><div><h1 id="hn">AoE4 Tierlist Timeline</h1></div></div></header>
@@ -52,8 +64,8 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 <div class="scroll" id="plot"></div>
 </div>
 <section class="s" style="margin-top:24px"><div class="w"><h2 id="ph"></h2><div id="pat"></div><button class="more" id="more">Show all patches</button></div></section>
-<section><div class="w"><h2>Every rating</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Creator</th><th>Tier</th><th>Why</th><th>Video</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
-<section class="s"><div class="w"><h2>Every patch and DLC</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Release</th><th>Type</th><th>Entries</th></tr></thead><tbody id="pl"></tbody></table></div></div></section>
+<section><div class="w"><h2>Every rating</h2><div class="scroll"><table id="rt"><thead><tr><th>Date</th><th>Creator</th><th>Tier</th><th>Why</th><th>Video</th></tr></thead><tbody id="tb"></tbody></table></div><button class="more fold" data-t="tb" data-l="ratings"></button></div></section>
+<section class="s"><div class="w"><h2>Every patch and DLC</h2><div class="scroll"><table id="pt"><thead><tr><th>Date</th><th>Release</th><th>Type</th><th>Entries</th></tr></thead><tbody id="pl"></tbody></table></div><button class="more fold" data-t="pl" data-l="releases"></button></div></section>
 <footer class="w note" style="padding-block:20px"><a href="https://github.com/wilkinsondarolt/aoe4-tierlists" target="_blank" rel="noopener">GitHub</a> · Flags © Microsoft</footer>
 </main><div id="tip" role="status"></div>
 <script src="data.js?v=de76e212f0"></script>
@@ -78,24 +90,24 @@ const chg=v=>{let s='',cur=[];const shut=k=>{while(cur.length>k){s+='</ul></li>'
 const at=p=>p.u+(p.a?.[civ]||'');
 const slot=c=>main.indexOf(c);
 const icon=i=>`<svg viewBox="-8 -8 16 16" aria-hidden="true"><path d="${shape[i](5)}" fill="var(--c${i})"/></svg>`;
-let pin=false;
+let pin=false,view='';const phone=matchMedia('(max-width:700px)');
 function tip(e,h){const b=$('tip');b.innerHTML=h;b.style.pointerEvents=pin?'auto':'none';b.style.visibility='visible';const g=e.currentTarget,mid=k=>{const q=k.getBoundingClientRect();return Math.abs(q.top+q.height/2-e.clientY)},hit=[...g.querySelectorAll('.hit')],r=((e.clientY?hit.sort((a,c)=>mid(a)-mid(c))[0]:hit.at(-1))||g).getBoundingClientRect(),w=b.offsetWidth,H=b.offsetHeight;b.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+'px';b.style.top=(r.top-H-10>0?r.top-H-10:Math.min(innerHeight-H-8,r.bottom+10))+'px'}
-const hide=()=>{pin=false;$('tip').style.visibility='hidden'},soft=()=>{if(!pin)hide()};
+const hide=()=>{pin=false;$('tip').style.visibility='hidden';$('tip').style.pointerEvents='none';document.querySelector('.pt.sel')?.classList.remove('sel')},soft=()=>{if(!pin)hide()};
 const go=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 function chart(){
  const first=added[civ].slice(0,4);if(zoom<first)zoom='all';
  for(const b of $('zoom').children){b.hidden=b.dataset.z<first;b.setAttribute('aria-pressed',b.dataset.z==zoom)}
- const from=zoom=='all'?[added[civ],...rated(civ).map(r=>r.date)].sort()[0]:zoom+'-01-01',to=zoom=='all'?END:(+zoom+1)+'-01-01',span=(T(to)-T(from))/2.63e9,step=span<16?1:span<30?3:12;
- const W=Math.max(700,$('plot').clientWidth),L=34,R=14,top=98,rh=46,bot=top+rh*7,sy=bot+62,H=540;
+ const from=zoom=='all'?[added[civ],...rated(civ).map(r=>r.date)].sort()[0]:zoom+'-01-01',to=zoom=='all'?END:(+zoom+1)+'-01-01',span=(T(to)-T(from))/2.63e9,cw=$('plot').clientWidth,W=cw>=700?cw:Math.max(cw,zoom=='all'?Math.round(span*14):0),ppm=(W-48)/span,step=cw>=700?(span<16?1:span<30?3:12):ppm>=26?1:ppm>=12?3:12;
+ const L=34,R=14,top=98,rh=phone.matches?40:46,bot=top+rh*7,sy=bot+62,H=sy+58;
  const x=d=>L+(T(d)-T(from))/(T(to)-T(from))*(W-L-R),y=p=>top+rh*(p+.5),rs=rated(civ).filter(r=>!off.has(r.creator));
- let s='';
- 'SABCDEF'.split('').forEach((t,i)=>{s+=`<rect x="${L}" y="${top+rh*i}" width="${W-L-R}" height="${rh}" fill="${i%2?'none':'var(--soft)'}"/><text class="k" x="${L-12}" y="${y(i)+5}" text-anchor="middle" style="font-size:18px">${t}</text>`});
+ let s='',ax='';
+ 'SABCDEF'.split('').forEach((t,i)=>{s+=`<rect x="${L}" y="${top+rh*i}" width="${W-L-R}" height="${rh}" fill="${i%2?'none':'var(--soft)'}"/>`;ax+=`<text class="k" x="${L-14}" y="${y(i)+5}" text-anchor="middle" style="font-size:18px">${t}</text>`});
  for(let Y=2021;Y<2027;Y++)for(let m=1;m<13;m+=step){const d=`${Y}-${String(m).padStart(2,'0')}-01`;if(d>=from&&d<to)s+=`<path d="M${x(d)},${bot}v6" stroke="var(--mute)"/><text x="${x(d)+3}" y="${bot+17}">${m==1?Y:fmt(d,{month:'short'})}</text>`}
  const ends=[-1e9,-1e9,-1e9,-1e9];
  dlc.forEach(([d,n,u])=>{if(!show.dlc||d<from||d>=to)return;const X=x(d),w=n.length*6.6+10,right=X+w>W-R;const a=right?X-w:X;let r=[3,2,1,0].find(k=>ends[k]<a-4)??0;ends[r]=a+w;const Y=16+r*17;const mine=added[civ]==d;
   s+=`<path d="M${X},${Y-10}V${bot}" stroke="var(--ink)" stroke-width="${mine?2.5:1}" ${mine?'':'stroke-dasharray="3 3"'} opacity="${mine?1:.55}"/><text class="${mine?'k':''}" x="${right?X-5:X+5}" y="${Y}" text-anchor="${right?'end':'start'}" style="paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink)"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></text>`});
  const mx=Math.max(1,...patches.map(p=>p.m[civ]?.[0]||0));
- s+=`<path d="M${L},${sy+34}H${W-R}" stroke="var(--line)"/><text x="${L}" y="${bot+36}">Patches</text>`;
+ s+=`<path d="M${L},${sy+34}H${W-R}" stroke="var(--line)"/>`;ax+=`<text x="${L}" y="${bot+36}">Patches</text>`;
  let last=-99;const ver=p=>p.s==1?'S1':p.l.replace(/^\w+ /,'').split('.').slice(0,2).join('.'),named=new Set(),spots=[];
  patches.map((p,i)=>i).filter(i=>show.patch&&patches[i].d>=from&&patches[i].d<to).sort((a,b)=>!!patches[b].m[civ]-!!patches[a].m[civ]||patches[b].s-patches[a].s).forEach(i=>{const X=x(patches[i].d),w=ver(patches[i]).length*3.4+4;if(X-w>L-20&&X+w<W&&spots.every(([a,b])=>Math.abs(X-a)>w+b)){named.add(i);spots.push([X,w])}});
  patches.forEach((p,i)=>{if(p.d<from||p.d>=to)return;const n=p.m[civ]?.[0]||0,h=n?6+32*Math.sqrt(n/mx):3,X=x(p.d),nb=q=>q?(x(q.d)+X)/2:NaN,lo=Math.max(X-6,nb(patches[i-1])||X-6),hi=Math.min(X+6,nb(patches[i+1])||X+6);
@@ -105,9 +117,11 @@ function chart(){
  main.forEach((c,i)=>{const q=rs.filter(r=>r.creator==c),k=q.filter((r,j)=>(r.date>=from||q[j+1]?.date>=from)&&(r.date<to||q[j-1]?.date<to));if(k.length>1)s+=`<path clip-path="url(#cp)" d="M${k.map(r=>P(r).join()).join('L')}" fill="none" stroke="var(--c${i})" stroke-width="2" stroke-linejoin="round"/>`});
  rs.sort((a,b)=>slot(a.creator)-slot(b.creator)).forEach(r=>{if(r.date<from||r.date>=to)return;const i=slot(r.creator);const [X,Y]=P(r);
   s+=`<g class="pt" data-n="${r.n}" tabindex="0" role="img" aria-label="${esc(r.creator)}: ${esc(r.t)}, ${fmt(r.date)}" transform="translate(${X},${Y})"><circle r="13" fill="transparent"/><path d="${shape[i](5.5)}" fill="var(--c${i})" stroke="var(--bg)" stroke-width="2" paint-order="stroke"/></g>`});
- $('plot').innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMin" role="group" aria-label="Tier ratings of ${esc(civs[civ])} over time"><clipPath id="cp"><rect x="${L}" y="0" width="${W-L-R}" height="${H}"/></clipPath>${s}</svg>`;
+ $('plot').innerHTML=`<svg class="ax" width="32" height="${H}"><rect width="32" height="${H}" fill="var(--bg)"/>${ax}</svg><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="group" aria-label="Tier ratings of ${esc(civs[civ])} over time"><clipPath id="cp"><rect x="${L}" y="0" width="${W-L-R}" height="${H}"/></clipPath>${s}</svg>`;
+ const v=[civ,zoom,cw].join();if(v!=view){view=v;$('plot').scrollLeft=1e6}
+ const dots=[...$('plot').querySelectorAll('[data-n]')],far=(k,e)=>{const q=k.firstChild.getBoundingClientRect();return Math.hypot(q.left+q.width/2-e.clientX,q.top+q.height/2-e.clientY)};
  for(const g of $('plot').querySelectorAll('.pt')){const show=e=>{if(g.dataset.p){const p=patches[g.dataset.p],m=p.m[civ];tip(e,`<b>${esc(p.l)}</b>${fmt(p.d)}${p.s?' · Season '+p.s+' starts':''}<i>${m?`${m[0]} listed for ${esc(civs[civ])}: ${esc([...m[1][0],m[1][1]].join(': '))}`:'No section for this civ in the notes'}</i>${go(at(p),'Open the official patch notes')}`)}else{const r=rs.find(r=>r.n==g.dataset.n);tip(e,`<b>${esc(r.creator)}: ${esc(r.t)}</b>${fmt(r.date)}${r.why?.[civ]?`<i>${esc(r.why[civ])}</i>`:''}<i>${go(yt(r),'Watch the video')}</i>`)}};
-  g.onpointerenter=g.onfocus=e=>{if(!pin)show(e)};g.onpointerleave=g.onblur=soft;g.onclick=e=>{e.stopPropagation();pin=true;show(e)};g.onkeydown=e=>{if(e.key=='Enter'){pin=true;show(e);$('tip').querySelector('a').focus()}}}
+  g.open=()=>{hide();pin=true;g.classList.add('sel');show({currentTarget:g})};g.onpointerenter=g.onfocus=e=>{if(!pin&&e.pointerType!='touch')show(e)};g.onpointerleave=g.onblur=soft;g.onclick=e=>{e.stopPropagation();if(g.dataset.n)dots.reduce((a,b)=>far(b,e)<far(a,e)?b:a,g).open();else{hide();pin=true;show(e)}};g.onkeydown=e=>{if(e.key=='Enter'){pin=true;show(e);$('tip').querySelector('a').focus()}}}
 }
 function draw(){
  const n=civs[civ],q=rated(civ),b=q.filter(r=>r.creator=='Beastyqt'),f=b[0],l=b.at(-1),hero=$('hero').style;
@@ -120,7 +134,9 @@ function draw(){
  $('more').hidden=ps.length<7;$('more').textContent=all?'Show fewer':`Show all ${ps.length} patches`;
  $('pl').innerHTML=[...patches.map(p=>[p.d,p.l,at(p),p.s?'Season '+p.s+' starts':'',p.m[civ]?.[0]||'']),...dlc.slice(0).map(([d,l,u])=>[d,l,u,l=='Launch'?'':'DLC',''])].map(a=>a[1]=='Anniversary'?[a[0],a[1],a[2],'Free civs','']:a).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,l,u,s,n])=>`<tr><td>${fmt(d)}</td><td>${go(u,esc(l))}</td><td>${s}</td><td>${n}</td></tr>`).join('');
  $('tb').innerHTML=q.reverse().map(r=>`<tr><td>${fmt(r.date)}</td><td>${esc(r.creator)}</td><td>${esc(r.t)}</td><td>${esc(r.why?.[civ]||'')}</td><td><a href="${yt(r)}" target="_blank" rel="noopener">Watch</a></td></tr>`).join('');
+ folds();
 }
+const folds=()=>{for(const b of document.querySelectorAll('.fold')){const t=$(b.dataset.t),n=t.rows.length;b.style.display=n<11?'none':'';b.textContent=t.classList.contains('all')?'Show fewer':`Show all ${n} ${b.dataset.l}`}};
 const id=c=>civs[c].toLowerCase().replace(/[^a-z]+/g,'-');
 const route=()=>{civ=Object.keys(civs).find(c=>'#'+id(c)==location.hash)||'Eng';hide();draw()};
 $('pick').innerHTML=Object.keys(civs).map(c=>`<button data-c="${c}" title="${esc(civs[c])}"><img src="flags/${c}.jpg" alt="">${esc(short[c]||civs[c])}</button>`).join('');
@@ -131,7 +147,8 @@ $('lines').innerHTML=[['dlc','DLCs','stroke-dasharray="3 2"'],['patch','Patches'
 $('lines').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;show[k]=!show[k];b.setAttribute('aria-pressed',show[k]);hide();chart()};
 $('zoom').innerHTML=zooms.map(z=>`<button data-z="${z[1]}" aria-pressed="${z[1]==zoom}">${z[0]}</button>`).join('');
 $('zoom').onclick=e=>{const b=e.target.closest('button');if(!b)return;zoom=b.dataset.z;hide();chart()};
+for(const b of document.querySelectorAll('.fold'))b.onclick=()=>{const t=$(b.dataset.t);if(!t.classList.toggle('all'))t.closest('section').scrollIntoView();folds()};
 $('more').onclick=()=>{all=!all;draw()};
-addEventListener('hashchange',route);addEventListener('click',e=>{if(!$('tip').contains(e.target))hide()});addEventListener('keydown',e=>{if(e.key=='Escape')hide()});addEventListener('scroll',hide,{passive:true});
+addEventListener('hashchange',route);addEventListener('click',e=>{if(!$('tip').contains(e.target))hide()});let px=0,py=0;addEventListener('pointerdown',e=>{px=e.clientX;py=e.clientY});addEventListener('pointerup',e=>{if(e.pointerType=='touch'&&Math.hypot(e.clientX-px,e.clientY-py)<10&&!e.target.closest('#tip,.pt'))hide()});addEventListener('keydown',e=>{if(e.key=='Escape')hide()});addEventListener('scroll',()=>{const q=$('plot').getBoundingClientRect();if(!phone.matches||q.bottom<0||q.top>innerHeight)hide()},{passive:true});
 route();let pw=0;new ResizeObserver(()=>{const w=$('plot').clientWidth;if(w!=pw){pw=w;chart()}}).observe($('plot'));
 }</script></body></html>
