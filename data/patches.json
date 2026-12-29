@@ -14,6 +14,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-winter2021-update/#:~:text=Abbasid%20Dynasty,-Phalanx%20technology%20moved%20from",
         "count": 15,
         "first_changes": [
           "Phalanx technology moved from the House of Wisdom to the Barracks",
@@ -23,6 +24,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-winter2021-update/#:~:text=Chinese,-Official%E2%80%99s%20Tax%20Collection%20ability",
         "count": 20,
         "first_changes": [
           "Official’s Tax Collection ability cooldown reduced from 30 to 15 seconds",
@@ -32,6 +34,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-winter2021-update/#:~:text=Delhi%20Sultanate,-Sanctity%20technology%20Age%20requirement",
         "count": 11,
         "first_changes": [
           "Sanctity technology Age requirement increased from Dark to Feudal",
@@ -41,6 +44,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-winter2021-update/#:~:text=English,-Longbowman%E2%80%99s%20Setup%20Camp%20ability",
         "count": 4,
         "first_changes": [
           "Longbowman’s Setup Camp ability will now deactivate if the Longbowman enter combat",
@@ -50,6 +54,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-winter2021-update/#:~:text=French,-Reduced%20armor%20of%20French",
         "count": 6,
         "first_changes": [
           "Reduced armor of French Hulk from 6 to 2",
@@ -59,6 +64,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-winter2021-update/#:~:text=Holy%20Roman%20Empire,-Emergency%20Repair%20influence%20ability",
         "count": 13,
         "first_changes": [
           "Emergency Repair influence ability cooldown increased from 45 to 60 seconds",
@@ -68,6 +74,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-winter2021-update/#:~:text=Mongols,-Landmarks%20are%20now%20able",
         "count": 16,
         "first_changes": [
           "Landmarks are now able to Pack and Unpack while at maximum population",
@@ -77,6 +84,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-winter2021-update/#:~:text=Rus,-Boyars%20Fortitude%20technology%20moved",
         "count": 13,
         "first_changes": [
           "Boyars Fortitude technology moved from the Stables to the Blacksmith",
@@ -101,6 +109,7 @@
     "civ_changes": [
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/aoe-iv-patch-10257/#:~:text=HRE,-Spearmen%20now%20activate%20the",
         "count": 2,
         "first_changes": [
           "Spearmen now activate the spearwall ability correctly.",
@@ -109,6 +118,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/aoe-iv-patch-10257/#:~:text=Rus,-Horse%20Archers%20now%20attack",
         "count": 3,
         "first_changes": [
           "Horse Archers now attack slower, fire rate changed from 2.0 to 2.5 (Updated to clarify previous wording)",
@@ -118,6 +128,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/aoe-iv-patch-10257/#:~:text=Mongols,-Starting%20wood%20decreased%20by",
         "count": 4,
         "first_changes": [
           "Starting wood decreased by 50 (Updated to clarify previous wording)",
@@ -127,6 +138,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/aoe-iv-patch-10257/#:~:text=Delhi%20Sultanate,-Spearmen%20now%20activate%20the",
         "count": 9,
         "first_changes": [
           "Spearmen now activate the spearwall ability correctly.",
@@ -136,6 +148,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/aoe-iv-patch-10257/#:~:text=Chinese,-Fire%20Lancer",
         "count": 11,
         "first_changes": [
           "Cost increased from 80F/20W/20G to 120F/20W/20G",
@@ -153,6 +166,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11009/#Civ-Specific-Changes_Abbasid-Dynasty",
         "count": 2,
         "first_changes": [
           "Abbasid Dynasty & Delhi Sultanate (Shared Changes)",
@@ -161,6 +175,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11009/#Civ-Specific-Changes_Rus",
         "count": 9,
         "first_changes": [
           "Open the Microsoft Store.",
@@ -170,6 +185,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11009/#Civ-Specific-Changes_Chinese",
         "count": 5,
         "first_changes": [
           "Chinese Clocktower bombard health reduced from 720 to 600",
@@ -179,6 +195,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11009/#Civ-Specific-Changes_HRE",
         "count": 2,
         "first_changes": [
           "Increased Prelate base move speed from 1.0 to 1.12",
@@ -187,6 +204,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11009/#Civ-Specific-Changes_Mongols",
         "count": 7,
         "first_changes": [
           "Several changes made to adjust Raid",
@@ -204,6 +222,7 @@
     "civ_changes": [
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-one-update-release-notes/#Balance---Civilization-Specific_Rus",
         "count": 25,
         "first_changes": [
           "General Changes",
@@ -213,6 +232,7 @@
       },
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-one-update-release-notes/#Balance---Civilization-Specific_Abbasid-Dynasty",
         "count": 34,
         "first_changes": [
           "Orchard bonus reduced from +250 to +100 food",
@@ -222,6 +242,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-one-update-release-notes/#Balance---Civilization-Specific_Chinese",
         "count": 19,
         "first_changes": [
           "Ancient Techniques cost increased from 150 Wood, 350 Gold to 200 Wood, 500 Gold",
@@ -231,6 +252,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-one-update-release-notes/#Balance---Civilization-Specific_Delhi-Sultanate",
         "count": 12,
         "first_changes": [
           "Delhi Sanctity Gold bonus reduced from +100% to +50%",
@@ -240,6 +262,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-one-update-release-notes/#Balance---Civilization-Specific_English",
         "count": 7,
         "first_changes": [
           "Man-at-Arms train time reduced from 22 to 15 seconds",
@@ -249,6 +272,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-one-update-release-notes/#Balance---Civilization-Specific_French",
         "count": 5,
         "first_changes": [
           "Red Palace now has visual weapon emplacements for boiling oil",
@@ -258,6 +282,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-one-update-release-notes/#Balance---Civilization-Specific_HRE",
         "count": 17,
         "first_changes": [
           "Regnitz Cathedral Relic capacity reduced from 3 to 2",
@@ -267,6 +292,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-one-update-release-notes/#Balance---Civilization-Specific_Mongols",
         "count": 11,
         "first_changes": [
           "Textiles (Improved) has been added to the Town Center, available in the Castle Age",
@@ -284,6 +310,7 @@
     "civ_changes": [
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11963/#Civilization-Specific-Changes_Mongols",
         "count": 12,
         "first_changes": [
           "Open the Microsoft Store.",
@@ -293,6 +320,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11963/#Civilization-Specific-Changes_Chinese",
         "count": 10,
         "first_changes": [
           "Fixed a bug where the Nest of Bees would stop firing once its initial target died",
@@ -302,6 +330,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11963/#Civilization-Specific-Changes_Delhi-Sultanate",
         "count": 3,
         "first_changes": [
           "Delhi Sultanate Infantry stone wall gate build time increased from 30 seconds to 60 seconds",
@@ -319,6 +348,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-server-side-patch-14681/#Balance_Abbasid-Dynasty-",
         "count": 1,
         "first_changes": [
           "Reduced research time for House of Wisdom first tier techs (Fresh Foodstuffs, Boot Camp, Preservation of Knowledge, and Grand Bazaar)…"
@@ -326,6 +356,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-server-side-patch-14681/#Balance_Holy-Roman-Empire-HRE--",
         "count": 2,
         "first_changes": [
           "HRE will now start the game with a prelate and 100 gold less than they did previously.",
@@ -334,6 +365,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-server-side-patch-14681/#Balance_Mongols--",
         "count": 2,
         "first_changes": [
           "Mongol Outposts Yam speed aura now only applies to units within the radius and no longer lingers for 10 seconds.",
@@ -357,6 +389,7 @@
     "civ_changes": [
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/#Civilization-Balance-_Rus",
         "count": 26,
         "first_changes": [
           "Ongoing Investigation",
@@ -366,6 +399,7 @@
       },
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/#Civilization-Balance-_Abbasid-Dynasty",
         "count": 9,
         "first_changes": [
           "Mill influence range increased +1 tile to allow for easy connections to the House of Wisdom’s influence.",
@@ -375,6 +409,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/#Civilization-Balance-_Chinese",
         "count": 21,
         "first_changes": [
           "Fire Lancer move speed increased from 6 to 6.5",
@@ -384,6 +419,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/#Civilization-Balance-_Delhi-Sultanate",
         "count": 18,
         "first_changes": [
           "Delhi Sultanate Imperial Age tech time multiplier reduced from 15x to 12x",
@@ -393,6 +429,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/#Civilization-Balance-_English",
         "count": 9,
         "first_changes": [
           "English Naval civilization bonus and Unique technology swapped.",
@@ -402,6 +439,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/#Civilization-Balance-_French",
         "count": 6,
         "first_changes": [
           "Royal Institute discount increased from 20% to 30%.",
@@ -411,6 +449,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/#Civilization-Balance-_Holy-Roman-Empire",
         "count": 6,
         "first_changes": [
           "The Regnitz Cathedral Landmark now provides +100% Gold from all captured Relics instead of +200% Gold from 2 Relics garrisoned within.…",
@@ -420,6 +459,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/#Civilization-Balance-_Mongols",
         "count": 10,
         "first_changes": [
           "Mangudai time between attacks reduced from 1.38 to 1.25",
@@ -437,6 +477,7 @@
     "civ_changes": [
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-20249/#Balance-_Mongols",
         "count": 14,
         "first_changes": [
           "What’s on the Horizon",
@@ -446,6 +487,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-20249/#Balance-_Delhi-Sultanate",
         "count": 3,
         "first_changes": [
           "Tower War Elephant",
@@ -455,6 +497,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-20249/#Balance-_French",
         "count": 3,
         "first_changes": [
           "Town Center production rate bonus set to:",
@@ -464,6 +507,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-20249/#Balance-_Holy-Roman-Empire",
         "count": 2,
         "first_changes": [
           "HRE Emergency Repairs cooldown increased from 60 to 75.",
@@ -480,6 +524,7 @@
     "civ_changes": [
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-23349/#Civilization-Improvements_Mongols",
         "count": 13,
         "first_changes": [
           "What’s on the Horizon",
@@ -489,6 +534,7 @@
       },
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-23349/#Civilization-Improvements_Abbasid-Dynasty",
         "count": 1,
         "first_changes": [
           "Abbasid Dynasty Camel Riders’ weapon tooltip corrected to specify that it has bonus damage vs. siege engines."
@@ -496,6 +542,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-23349/#Civilization-Improvements_Chinese",
         "count": 1,
         "first_changes": [
           "Fixed an issue where Barbican of the Sun did not display springald and cannon windows when upgraded with those emplacements."
@@ -503,6 +550,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-23349/#Civilization-Improvements_Delhi-Sultanate",
         "count": 2,
         "first_changes": [
           "Fixed an issue where Delhi Sultanate Elite Archer research time was being increased by 15x instead of the intended 12x.",
@@ -511,6 +559,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-23349/#Civilization-Improvements_French",
         "count": 1,
         "first_changes": [
           "Fixed an issue where Royal Bloodlines would not apply to newly created units if the university that researched the technology was destroyed."
@@ -518,6 +567,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-23349/#Civilization-Improvements_Holy-Roman-Empire",
         "count": 1,
         "first_changes": [
           "Fixed an issue where the Regnitz Cathedral was unable to use Emergency Repairs when built within a Town Center’s Influence."
@@ -533,6 +583,7 @@
     "civ_changes": [
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#civilizationspecificchanges_Rus",
         "count": 16,
         "first_changes": [
           "Malian & Ottoman Civilizations - PUP Feedback",
@@ -542,6 +593,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#Malian--Ottoman-Civilizations---PUP-Feedback_Ottomans",
         "count": 37,
         "first_changes": [
           "Naval Map Rework",
@@ -551,6 +603,7 @@
       },
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#civilizationspecificchanges_Abbasid-Dynasty",
         "count": 8,
         "first_changes": [
           "Reduced visual scale of the Hall of Uqba to better line up with other Wonders.",
@@ -560,6 +613,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#civilizationspecificchanges_Chinese",
         "count": 19,
         "first_changes": [
           "Fixed an issue where Grenadiers would not display proper visual effects when in shallow waters.",
@@ -569,6 +623,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#civilizationspecificchanges_Delhi-Sultanate",
         "count": 12,
         "first_changes": [
           "Tower of Victory now buffs all infantry produced from buildings in influence, instead of units who move near the landmark.",
@@ -578,6 +633,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#civilizationspecificchanges_English",
         "count": 8,
         "first_changes": [
           "Berkshire Palace Landmark placement rules now work like other keeps – it can be placed directly on the coast.",
@@ -587,6 +643,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#civilizationspecificchanges_French",
         "count": 7,
         "first_changes": [
           "Fixed an issue where the economic technology discount was not applying to fishing technologies.",
@@ -596,6 +653,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#civilizationspecificchanges_Holy-Roman-Empire",
         "count": 11,
         "first_changes": [
           "Fixed an issue where arrows from the Palace of Swabia Landmark would spawn in the incorrect position.",
@@ -605,6 +663,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#civilizationspecificchanges_Mongols",
         "count": 17,
         "first_changes": [
           "Fixed an issue where incorrect team colors would display on Mongol Ovoos.",
@@ -614,6 +673,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/#Malian--Ottoman-Civilizations---PUP-Feedback_Malians",
         "count": 16,
         "first_changes": [
           "Naval Skirmishers (Malians):",
@@ -631,6 +691,7 @@
     "civ_changes": [
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-51148/#Balance_Rus",
         "count": 14,
         "first_changes": [
           "What’s on the Horizon",
@@ -640,6 +701,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-51148/#Balance_Malians",
         "count": 9,
         "first_changes": [
           "Cost reduced from 100 to 75 Gold.",
@@ -649,6 +711,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-51148/#Balance_Ottomans",
         "count": 4,
         "first_changes": [
           "Mehter unit will no longer incorrectly apply multiple buffs in certain conditions.",
@@ -666,6 +729,7 @@
     "civ_changes": [
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-server-side-patch-5-1-148-1/#Civilization-Specific-Changes_Mongols",
         "count": 14,
         "first_changes": [
           "What’s on the Horizon",
@@ -675,6 +739,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-server-side-patch-5-1-148-1/#Civilization-Specific-Changes_Chinese",
         "count": 7,
         "first_changes": [
           "Fixed an issue where fortifications were not properly built 50% faster.",
@@ -684,6 +749,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-server-side-patch-5-1-148-1/#Civilization-Specific-Changes_Malians",
         "count": 1,
         "first_changes": [
           "Cattle cost increased from 75 gold to 90 gold."
@@ -706,6 +772,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_abb_blank-6913f478",
         "count": 17,
         "first_changes": [
           "House of Wisdom Landmark",
@@ -715,6 +782,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_chi_blank-4bd7690b",
         "count": 5,
         "first_changes": [
           "Astronomical Clocktower Landmark",
@@ -724,6 +792,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_del_blank-c7b82b98",
         "count": 44,
         "first_changes": [
           "Compound of the Defender Landmark",
@@ -733,6 +802,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_eng_blank-fe9faf16",
         "count": 45,
         "first_changes": [
           "Abbey of Kings Landmark",
@@ -742,6 +812,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_fre_blank-0ef116ff",
         "count": 12,
         "first_changes": [
           "Chamber of Commerce Landmark",
@@ -751,6 +822,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_hre_blank-e3fdc703",
         "count": 8,
         "first_changes": [
           "Meinwerk Palace Landmark",
@@ -760,6 +832,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_mal_blank-d5c2abb8",
         "count": 37,
         "first_changes": [
           "Mansa Quarry Landmark no longer displays as a Resource Production unit.",
@@ -769,6 +842,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_mon_blank-acf15ed2",
         "count": 35,
         "first_changes": [
           "Kurultai Landmark",
@@ -778,6 +852,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_ott_blank-368cc5d8",
         "count": 19,
         "first_changes": [
           "Fixed the Twin Minaret Medrese Landmark sometimes trapping units in the generated berry bushes.",
@@ -787,6 +862,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/ageiv_seasonfour_update_60878/#Civ_Banners_rus_blank-626d6c75",
         "count": 41,
         "first_changes": [
           "Kremlin Landmark",
@@ -804,6 +880,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-four-patch-6-1-130/#Civ_Banners_abb_blank-6913f478",
         "count": 5,
         "first_changes": [
           "House of Wisdom Landmark",
@@ -813,6 +890,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-four-patch-6-1-130/#Civ_Banners_chi_blank-4bd7690b",
         "count": 1,
         "first_changes": [
           "Fixed a bug where Chinese Palisade Walls were not being built 50% faster than other Civilizations."
@@ -820,6 +898,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-four-patch-6-1-130/#Civ_Banners_del_blank-c7b82b98",
         "count": 4,
         "first_changes": [
           "Fishing Ships are no longer selected with Military selection hotkeys.",
@@ -829,6 +908,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-four-patch-6-1-130/#Civ_Banners_eng_blank-fe9faf16",
         "count": 2,
         "first_changes": [
           "Network of Citadels Technology cost increased from 75 stone 200 gold to 150 stone 350 gold.",
@@ -837,6 +917,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-four-patch-6-1-130/#Civ_Banners_fre_blank-0ef116ff",
         "count": 3,
         "first_changes": [
           "Civilization Bonus",
@@ -846,6 +927,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-four-patch-6-1-130/#Civ_Banners_mal_blank-d5c2abb8",
         "count": 2,
         "first_changes": [
           "Sofa train time reduced from 30 to 26 seconds.",
@@ -854,6 +936,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-four-patch-6-1-130/#Civ_Banners_mon_blank-acf15ed2",
         "count": 3,
         "first_changes": [
           "Civilization Bonus",
@@ -863,6 +946,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-four-patch-6-1-130/#Civ_Banners_ott_blank-368cc5d8",
         "count": 6,
         "first_changes": [
           "Civilization Bonus",
@@ -880,6 +964,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_abb_blank-6913f478",
         "count": 28,
         "first_changes": [
           "Man-at-Arm unit renamed to Ghulam.",
@@ -889,6 +974,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_chi_blank-4bd7690b",
         "count": 14,
         "first_changes": [
           "Reusable Barrels reworked into Additional Barrels.",
@@ -898,6 +984,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_del_blank-c7b82b98",
         "count": 25,
         "first_changes": [
           "Horseman renamed Ghazi Raider",
@@ -907,6 +994,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_eng_blank-fe9faf16",
         "count": 15,
         "first_changes": [
           "Campfire ability:",
@@ -916,6 +1004,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_fre_blank-0ef116ff",
         "count": 18,
         "first_changes": [
           "Hulk renamed to War Cog.",
@@ -925,6 +1014,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_hre_blank-e3fdc703",
         "count": 5,
         "first_changes": [
           "Devoutness and Benediction technologies:",
@@ -934,6 +1024,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_mal_blank-d5c2abb8",
         "count": 29,
         "first_changes": [
           "Fort of the Huntress Landmark:",
@@ -943,6 +1034,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_mon_blank-acf15ed2",
         "count": 45,
         "first_changes": [
           "Mongol Lancer renamed to Keshik.",
@@ -952,6 +1044,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_ott_blank-368cc5d8",
         "count": 25,
         "first_changes": [
           "Twin Minaret Madrasa Landmark:",
@@ -961,6 +1054,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/#Civ_Banners_rus_blank-626d6c75",
         "count": 25,
         "first_changes": [
           "Hunting Cabins:",
@@ -978,6 +1072,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-1-113/#Civ_Banners_abb_blank-6913f478",
         "count": 1,
         "first_changes": [
           "Fresh Foodstuffs Technology cost reduced from 50 food/125 gold to 50 food/75 gold."
@@ -985,6 +1080,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-1-113/#Civ_Banners_chi_blank-4bd7690b",
         "count": 5,
         "first_changes": [
           "Great Wall Landmark",
@@ -994,6 +1090,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-1-113/#Civ_Banners_del_blank-c7b82b98",
         "count": 7,
         "first_changes": [
           "Dome of Faith Landmark",
@@ -1003,6 +1100,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-1-113/#Civ_Banners_mal_blank-d5c2abb8",
         "count": 4,
         "first_changes": [
           "Griot Bara Landmark",
@@ -1012,6 +1110,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-1-113/#Civ_Banners_ott_blank-368cc5d8",
         "count": 2,
         "first_changes": [
           "Sipahi train speed increased from 24 to 28 seconds.",
@@ -1020,6 +1119,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-1-113/#Civ_Banners_rus_blank-626d6c75",
         "count": 5,
         "first_changes": [
           "Kremlin Landmark",
@@ -1037,6 +1137,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-8-1-185/#Civ_Banners_abb_blank-6913f478",
         "count": 1,
         "first_changes": [
           "Camel Archer frame delay when firing is reduced to match other ranged units."
@@ -1059,6 +1160,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_abb_blank-6913f478",
         "count": 1,
         "first_changes": [
           "Corrected issue where Composite Bows was giving larger than intended attack speed bonus. Time between attacks increased from 1.12 to 1.25."
@@ -1066,6 +1168,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_chi_blank-4bd7690b",
         "count": 1,
         "first_changes": [
           "Supervising a building with multiple Imperial Officials no longer stacks the bonuses. It is currently still possible to have multiple…"
@@ -1073,6 +1176,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_del_blank-c7b82b98",
         "count": 1,
         "first_changes": [
           "The first Madrasa built each game now grants 3 free Scholars upon completion. This includes the Hisar Academy landmark which acts as a…"
@@ -1080,6 +1184,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_fre_blank-0ef116ff",
         "count": 1,
         "first_changes": [
           "Red Palace Landmark Arbalests granted to Town Centers and Keeps range reduced from 10 to 9.5."
@@ -1087,6 +1192,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_hre_blank-e3fdc703",
         "count": 4,
         "first_changes": [
           "Meinwerk Palace (II) Landmark",
@@ -1096,6 +1202,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_mal_blank-d5c2abb8",
         "count": 3,
         "first_changes": [
           "Musofadi Stealth duration increased from 20 to 30 seconds.",
@@ -1105,6 +1212,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_mon_blank-acf15ed2",
         "count": 6,
         "first_changes": [
           "New technology: Pax Mongolica",
@@ -1114,6 +1222,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_ott_blank-368cc5d8",
         "count": 7,
         "first_changes": [
           "Istanbul Observatory Landmark production speed bonus increased from 60% to 100%.",
@@ -1123,6 +1232,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-8-2-218/#Civ_Banners_rus_blank-626d6c75",
         "count": 4,
         "first_changes": [
           "Rus Scouts’ line of sight reduced by 1 tile to be normalized with all other civilizations.",
@@ -1140,6 +1250,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 2,
         "first_changes": [
           "Fixed an issue where the Composite Bows technology was giving less attack speed than intended for basic Archers (Veteran and Elite…",
@@ -1148,6 +1259,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/#Blog_Banner_Chinese_New-ccb00787",
         "count": 2,
         "first_changes": [
           "Added buff indicators to the UI for the Tang, Yuan, and Ming Dynasty bonuses.",
@@ -1156,6 +1268,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 3,
         "first_changes": [
           "Hisar Academy Landmark",
@@ -1165,6 +1278,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/#Blog_Banner_English_New-6ceb6279",
         "count": 1,
         "first_changes": [
           "The King can no longer be converted."
@@ -1172,6 +1286,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/#Blog_Banner_Malians_New-d65dedd6",
         "count": 1,
         "first_changes": [
           "Malian Traders that pass an Outpost that is too close to generate tax will now display +0g as they pass the building."
@@ -1179,6 +1294,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 4,
         "first_changes": [
           "Researching Pax Mongolica no longer causes Outposts to be displayed as cubes while on Xbox One consoles or on PCs with older graphics cards.",
@@ -1188,6 +1304,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/#Blog_Banner_Rus_New-1ce86321",
         "count": 5,
         "first_changes": [
           "Kremlin Landmark",
@@ -1205,6 +1322,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 2,
         "first_changes": [
           "House of Wisdom",
@@ -1213,6 +1331,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 14,
         "first_changes": [
           "Starting Stone increased from 50 to 100.",
@@ -1222,6 +1341,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_French_New-632b9f24",
         "count": 1,
         "first_changes": [
           "Guild Hall Landmark’s Stone generation rate reduced by 50%."
@@ -1229,6 +1349,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_Japanese_New-b396a465",
         "count": 32,
         "first_changes": [
           "Koka Township Landmark – Shinobi",
@@ -1238,6 +1359,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_Malians_New-d65dedd6",
         "count": 1,
         "first_changes": [
           "Malian Cattle food per minute generation in Ranches reduced from 28 to 25."
@@ -1245,6 +1367,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 1,
         "first_changes": [
           "Great Bombard population increased from 3 to 4."
@@ -1252,6 +1375,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 23,
         "first_changes": [
           "House of Wisdom",
@@ -1261,6 +1385,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 9,
         "first_changes": [
           "Jeanne experience gained from killing Boar reduced from 50 to 25.",
@@ -1270,6 +1395,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 3,
         "first_changes": [
           "Starting Wood increased from 150 to 200.",
@@ -1279,6 +1405,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-1-370/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 11,
         "first_changes": [
           "Shaolin Monastery Landmark – Shaolin Monks",
@@ -1296,6 +1423,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 1,
         "first_changes": [
           "Golden Age tier 3: Corrected an issue where Villagers were receiving +30% gather rate instead of +20%."
@@ -1303,6 +1431,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 7,
         "first_changes": [
           "Culture Wing: Advancement: Feudal – Age up time reduced from 40% to 20%.",
@@ -1312,6 +1441,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 25,
         "first_changes": [
           "Cost reduced from 250 Wood, 100 Gold to 200 Wood, 100 Gold.",
@@ -1321,6 +1451,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Chinese_New-ccb00787",
         "count": 4,
         "first_changes": [
           "Imperial Academy: Now produces Imperial Officials with a 30% discount.",
@@ -1330,6 +1461,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 2,
         "first_changes": [
           "When researching Manuscript Trade, Scholars that are already garrisoned in Docks will be properly counted as active Scholars. This fixes…",
@@ -1338,6 +1470,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_English_New-6ceb6279",
         "count": 1,
         "first_changes": [
           "Wynguard Rangers are now selected with Select All Ranged Infantry hotkey."
@@ -1345,6 +1478,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_French_New-632b9f24",
         "count": 2,
         "first_changes": [
           "French Trade ships now correctly generate 20% more resources instead of 33% more.",
@@ -1353,6 +1487,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_HRE_New-a6e748f8",
         "count": 1,
         "first_changes": [
           "Corrected issue where Holy Inspiration would be cast on enemy naval units, breaking its animations."
@@ -1360,6 +1495,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Japanese_New-b396a465",
         "count": 28,
         "first_changes": [
           "The Shinto Shrine and Buddhist Temple now each contain 3 new technologies which replace Herbal Medicine, Piety, and Tithe Barns.",
@@ -1369,6 +1505,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 30,
         "first_changes": [
           "Changes to hero Jeanne d’Arc",
@@ -1378,6 +1515,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 1,
         "first_changes": [
           "Improved Wheelbarrow: Maximum number of resources carried increased from +7 to +9."
@@ -1385,6 +1523,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 8,
         "first_changes": [
           "Dragon Villager gather rate bonus increased from +25% to +28%.",
@@ -1394,6 +1533,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 5,
         "first_changes": [
           "Sultanhani Trade Network",
@@ -1403,6 +1543,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_Rus_New-1ce86321",
         "count": 1,
         "first_changes": [
           "Wandering Town Ram damage increase reduced from 50% to 25%."
@@ -1410,6 +1551,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 16,
         "first_changes": [
           "Song Dynasty building wood discount reduced from 40% to 30%.",
@@ -1427,6 +1569,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 4,
         "first_changes": [
           "Fresh Foodstuffs moved from the Town Center to the Mill.",
@@ -1436,6 +1579,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 6,
         "first_changes": [
           "Tower of the Sultan:",
@@ -1445,6 +1589,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 10,
         "first_changes": [
           "Chierosiphon cost reduced from 200 Wood 100 Gold to 200 Wood 60 Gold.",
@@ -1454,6 +1599,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Chinese_New-ccb00787",
         "count": 1,
         "first_changes": [
           "Barbican of the Sun now accepts your tax donations."
@@ -1461,6 +1607,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 2,
         "first_changes": [
           "Ghazi Raiders are no longer missing bonus damage versus siege engines.",
@@ -1469,6 +1616,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_English_New-6ceb6279",
         "count": 1,
         "first_changes": [
           "Berkshire Palace weapons are no longer duplicated on their UI. Corrected an issue where one garrison arrow was normal instead of incendiary."
@@ -1476,6 +1624,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_French_New-632b9f24",
         "count": 2,
         "first_changes": [
           "French Keeps now cost 10% less stone to build.",
@@ -1484,6 +1633,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_HRE_New-a6e748f8",
         "count": 4,
         "first_changes": [
           "Marching Drills is now a civilization bonus and is granted for free at the start of the game, it no longer affects Prelates.",
@@ -1493,6 +1643,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Japanese_New-b396a465",
         "count": 3,
         "first_changes": [
           "Castle of the Crow issue corrected where projectiles would be blocked when attacked from certain angles.",
@@ -1502,6 +1653,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 1,
         "first_changes": [
           "Consecrate help-text now updates after researching Ordinance Company."
@@ -1509,6 +1661,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 9,
         "first_changes": [
           "Ovoo Stone income in the Dark Age reduced from 80 to 70 per minute.",
@@ -1518,6 +1671,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 6,
         "first_changes": [
           "Aachen Chapel bonus increased from 10% to 15%.",
@@ -1527,6 +1681,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 4,
         "first_changes": [
           "Great Bombard health reduced from 350 to 300.",
@@ -1536,6 +1691,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/#Blog_Banner_Rus_New-1ce86321",
         "count": 3,
         "first_changes": [
           "Hunting Cabin build time increased from 25 to 35 seconds.",
@@ -1553,6 +1709,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 1,
         "first_changes": [
           "Culture Wing – Medical Centers now applies a healing aura to Town Centers as well as Keeps."
@@ -1560,6 +1717,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 1,
         "first_changes": [
           "Corrected an issue where Tower of the Sultan would lose Blacksmith upgrades after researching incendiary arrows."
@@ -1567,6 +1725,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 2,
         "first_changes": [
           "Increased the Mercenary Contract research time from 0 to 10 seconds to allow for adjustment in case of a mis-click.",
@@ -1575,6 +1734,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_English_New-6ceb6279",
         "count": 8,
         "first_changes": [
           "Campfire has been removed from the Man-at-Arms and can now be found on the Scout.",
@@ -1584,6 +1744,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_French_New-632b9f24",
         "count": 1,
         "first_changes": [
           "War Cog Food cost reduced from 85 to 75."
@@ -1591,6 +1752,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 1,
         "first_changes": [
           "Smithy’s Grace, the French Civilization bonus that provides free Blacksmith Upgrades, is no longer granted to Jeanne d’Arc."
@@ -1598,6 +1760,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 2,
         "first_changes": [
           "Battering Ram build time reduced from 70 seconds to 45 seconds.",
@@ -1606,6 +1769,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 1,
         "first_changes": [
           "Grand Galley Food cost reduced from 150 to 135."
@@ -1613,6 +1777,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-10-1-48/#Blog_Banner_Rus_New-1ce86321",
         "count": 1,
         "first_changes": [
           "Kremlin’s default arrow and garrison arrow weapon range reduced from 8 to 7 tiles."
@@ -1628,6 +1793,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 1,
         "first_changes": [
           "Corrected a bug where Medical Centers would persist on destroyed Landmark/Capital Town Centers."
@@ -1635,6 +1801,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 5,
         "first_changes": [
           "Olive Grove cost increased from 60 to 70 wood.",
@@ -1644,6 +1811,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Chinese_New-ccb00787",
         "count": 3,
         "first_changes": [
           "Increased the radius of the Imperial Palace spy ability from 1.25 tiles to 3 tiles.",
@@ -1653,6 +1821,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 9,
         "first_changes": [
           "Upgrades now count towards the Technology Score, based on the upgrade’s base time cost.",
@@ -1662,6 +1831,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_English_New-6ceb6279",
         "count": 2,
         "first_changes": [
           "King train time increased from 35 to 50 seconds.",
@@ -1670,6 +1840,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_French_New-632b9f24",
         "count": 8,
         "first_changes": [
           "Town Centers work 10/15/20/25% faster per Age changed to 15/15/20/25%.",
@@ -1679,6 +1850,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_HRE_New-a6e748f8",
         "count": 1,
         "first_changes": [
           "Marching Drills move speed bonus decreased to 5% in the Dark Age and 10% from the Feudal Age onward."
@@ -1686,6 +1858,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Japanese_New-b396a465",
         "count": 8,
         "first_changes": [
           "Shinobi blink cast time reduced from 0.85 to 0.4",
@@ -1695,6 +1868,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 9,
         "first_changes": [
           "Removed Rally Point command from Mongol Ger since they do not produce units.",
@@ -1704,6 +1878,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Malians_New-d65dedd6",
         "count": 1,
         "first_changes": [
           "Fishing Boats drop off 10% of their Food as Gold."
@@ -1711,6 +1886,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 4,
         "first_changes": [
           "Military School train time multiplier reduced from 5x to 4.75x.",
@@ -1720,6 +1896,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Rus_New-1ce86321",
         "count": 1,
         "first_changes": [
           "Lodya fishing boat train time increased to 46 seconds."
@@ -1727,6 +1904,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 8,
         "first_changes": [
           "Corrected an issue where Ayyubid Villagers could not force construct Stone Wall Bastion segments.",
@@ -1736,6 +1914,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 6,
         "first_changes": [
           "Artillery Shot has been reworked:",
@@ -1745,6 +1924,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 1,
         "first_changes": [
           "Corrected an issue with Temple of the Sun where the building had 7500 health instead of 5000 health."
@@ -1760,6 +1940,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 9,
         "first_changes": [
           "Fertile Crescent discount increased from 30% to 35%.",
@@ -1769,6 +1950,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 5,
         "first_changes": [
           "Imperial Hippodrome: Triumph generation speed increased from 30 to 25 seconds.",
@@ -1778,6 +1960,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Chinese_New-ccb00787",
         "count": 7,
         "first_changes": [
           "Ming Dynasty health bonus increased from 10% to 15%.",
@@ -1787,6 +1970,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 12,
         "first_changes": [
           "Dome of the Faith: Scholar discount improved from 50 (39%) to 65 (50%).",
@@ -1796,6 +1980,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_English_New-6ceb6279",
         "count": 1,
         "first_changes": [
           "Fixed an issue where researching Network of Citadels disabled the Network of Castles ability on Landmarks."
@@ -1803,6 +1988,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_French_New-632b9f24",
         "count": 4,
         "first_changes": [
           "Fixed an issue where the Artillery Shot Ability could target the player’s own buildings.",
@@ -1812,6 +1998,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_HRE_New-a6e748f8",
         "count": 3,
         "first_changes": [
           "Increased the duration of Inspire for villagers from 30 to 35s.",
@@ -1821,6 +2008,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Japanese_New-b396a465",
         "count": 11,
         "first_changes": [
           "Tatara cost reduced from 25s/75g to 25s/50g.",
@@ -1830,6 +2018,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Malians_New-d65dedd6",
         "count": 11,
         "first_changes": [
           "Farima Leadership:",
@@ -1839,6 +2028,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 14,
         "first_changes": [
           "Pasture sheep train time reduced from 116 seconds to 112 seconds.",
@@ -1848,6 +2038,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 2,
         "first_changes": [
           "Istanbul Imperial Palace: Vizier Points unlocked from 2 to 3.",
@@ -1856,6 +2047,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Rus_New-1ce86321",
         "count": 9,
         "first_changes": [
           "Kremlin: Militia updated to no longer have a 65 second life time.",
@@ -1865,6 +2057,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 15,
         "first_changes": [
           "Fixed an exploit in which moving an Atabeg at the moment of garrison could duplicate the Atabeg.",
@@ -1874,6 +2067,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 3,
         "first_changes": [
           "Economic technologies discount bonus increased from 30 to 35%.",
@@ -1883,6 +2077,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 2,
         "first_changes": [
           "Villager train time reduced from 24s to 23s.",
@@ -1891,6 +2086,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 5,
         "first_changes": [
           "Fixed an issue where Yuan Dynasty wouldn’t affect Siege Workshop Rams.",
@@ -1908,6 +2104,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 3,
         "first_changes": [
           "Field constructed Springalds starting health increased from 1 → 25.",
@@ -1917,6 +2114,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 3,
         "first_changes": [
           "Fixed an issue where Mercenary Horse Archers and Mercenary Musofadi Warriors didn’t have a production sound.",
@@ -1926,6 +2124,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Chinese_New-ccb00787",
         "count": 6,
         "first_changes": [
           "Imperial Officials no longer override player commands which are issued on exactly the first frame after the Official automatically…",
@@ -1935,6 +2134,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 2,
         "first_changes": [
           "New Naval technology: Salvaged Materials (240 seconds).",
@@ -1943,6 +2143,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_English_New-6ceb6279",
         "count": 4,
         "first_changes": [
           "Wynguard Ranger battalion cost increased from 450 wood 250 gold → 450 wood 300 gold.",
@@ -1952,6 +2153,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_French_New-632b9f24",
         "count": 1,
         "first_changes": [
           "Docks provide +10 population space."
@@ -1959,6 +2161,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_HRE_New-a6e748f8",
         "count": 8,
         "first_changes": [
           "Meinwerk Palace:",
@@ -1968,6 +2171,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Japanese_New-b396a465",
         "count": 3,
         "first_changes": [
           "Each tier of the Daimyo Manor’s farm gather rate aura reduced from 25% → 20%.",
@@ -1977,6 +2181,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Malians_New-d65dedd6",
         "count": 15,
         "first_changes": [
           "Farimba Garrison:",
@@ -1986,6 +2191,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 3,
         "first_changes": [
           "Fixed an issue where Khan’s Hunters would be briefly disabled when unpacking the Deer Stones.",
@@ -1995,6 +2201,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 19,
         "first_changes": [
           "Fixed many units experience values to normalize around 1 experience per 40 resources.",
@@ -2004,6 +2211,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Rus_New-1ce86321",
         "count": 5,
         "first_changes": [
           "Fortified Palisade Wall build time increased from 3 seconds → 8 seconds.",
@@ -2013,6 +2221,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 8,
         "first_changes": [
           "Field constructed Springalds starting health increased from 1 → 25",
@@ -2022,6 +2231,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 13,
         "first_changes": [
           "Docks provide +10 population space.",
@@ -2031,6 +2241,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 12,
         "first_changes": [
           "New Technology – Bolt Magazines: Grants Zhuge Nu +0.5 range and +1 bonus vs Light Infantry. 75 food 150 gold, 45 seconds.",
@@ -2040,6 +2251,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-nine-update-preview-12-0-1974/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 6,
         "first_changes": [
           "Garrisoned Relic effect reduced from 50% → 25% armor and 35% → 25% damage.",
@@ -2064,6 +2276,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 3,
         "first_changes": [
           "Fertile crescent building discount reduced from 35% → 30%",
@@ -2073,6 +2286,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 5,
         "first_changes": [
           "Fixed an issue where the Greek Fire Projectiles for Byzantine Trebuchets didn’t increase bonus damage of Trebuchets",
@@ -2082,6 +2296,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_Chinese_New-ccb00787",
         "count": 4,
         "first_changes": [
           "Adjusted Grenadier unit tags to correctly state that they are Ranged Gunpowder Infantry and not Light units",
@@ -2091,6 +2306,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 3,
         "first_changes": [
           "Silk Bowstrings and Serpentine Powder are now correctly accounted for with the Hisar Academy",
@@ -2100,6 +2316,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_English_New-6ceb6279",
         "count": 3,
         "first_changes": [
           "Enclosures gold income reduced from 1 every 5 seconds → 1 every 6 seconds",
@@ -2109,6 +2326,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_French_New-632b9f24",
         "count": 2,
         "first_changes": [
           "Cannon bonus damage versus buildings reduced from 500 → 450",
@@ -2117,6 +2335,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_Malians_New-d65dedd6",
         "count": 5,
         "first_changes": [
           "Fixed an issue where Mansa Javelineer could not be upgraded to Elite on Xbox devices",
@@ -2126,6 +2345,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 5,
         "first_changes": [
           "Fixed an issue where Mongol double production of Springalds had the incorrect cost",
@@ -2135,6 +2355,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 6,
         "first_changes": [
           "Fixed an issue where the early version of the Great Bombard dealt Ranged Damage instead of Siege Damage",
@@ -2144,6 +2365,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 2,
         "first_changes": [
           "Fixed an issue where Tower of the Sultan showed all the weapons individually instead of stacking them on the UI.",
@@ -2152,6 +2374,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 6,
         "first_changes": [
           "Corrected an issue where Jeanne could still consecrate Keeps and the Red Palace, this is no longer needed because Companions are…",
@@ -2161,6 +2384,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 5,
         "first_changes": [
           "Adjusted Grenadier unit tags to correctly state that they are Ranged Gunpowder Infantry and not Light units",
@@ -2170,6 +2394,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 1,
         "first_changes": [
           "Fixed an issue where Order of the Dragon gilded Villagers did not gather from berries quickly enough"
@@ -2185,6 +2410,7 @@
     "civ_changes": [
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 2,
         "first_changes": [
           "Fixed an issue where Mercenary Tower Elephants would not benefit from Incendiary Arrows.",
@@ -2193,6 +2419,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 4,
         "first_changes": [
           "No longer gain three free scholars with first Madrasa.",
@@ -2202,6 +2429,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_English_New-6ceb6279",
         "count": 2,
         "first_changes": [
           "Fixed an issue where Network of Citadels had an outdated description.",
@@ -2210,6 +2438,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_Japanese_New-b396a465",
         "count": 9,
         "first_changes": [
           "New Bonus: Barracks cost -50% wood.",
@@ -2219,6 +2448,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_Malians_New-d65dedd6",
         "count": 15,
         "first_changes": [
           "House health increased from 500 → 550.",
@@ -2228,6 +2458,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 3,
         "first_changes": [
           "Fixed an issue where Khan’s Hunter double production was using the Mangudai icon.",
@@ -2237,6 +2468,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 5,
         "first_changes": [
           "Cavalry Archer renamed to Akinji.",
@@ -2246,6 +2478,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 3,
         "first_changes": [
           "Fixed an issue where the last Atabeg could not be retrained and was permanently lost.",
@@ -2255,6 +2488,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-2-3327/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 2,
         "first_changes": [
           "Gilded Spearmen now gain +6/8/10/12 additional bonus damage versus Elephants with Base/Hardened/Veteran/Elite tiers.",
@@ -2271,6 +2505,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 8,
         "first_changes": [
           "The Abbasids now have a Golden Age UI Widget above the Resource Panel.",
@@ -2280,6 +2515,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 13,
         "first_changes": [
           "Byzantine Stone Wall Tower Mangonel emplacement damage reduced from 8 → 7.",
@@ -2289,6 +2525,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Chinese_New-ccb00787",
         "count": 5,
         "first_changes": [
           "Health reduced from 130 → 120.",
@@ -2298,6 +2535,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 7,
         "first_changes": [
           "Base damage reduced from 6 → 4.",
@@ -2307,6 +2545,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_HRE_New-a6e748f8",
         "count": 18,
         "first_changes": [
           "New unit in Imperial Age: Black Rider (150f 150g)",
@@ -2316,6 +2555,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Japanese_New-b396a465",
         "count": 2,
         "first_changes": [
           "Fixed a bug where Yorishiro would not increase dock production speed.",
@@ -2324,6 +2564,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 2,
         "first_changes": [
           "Scouting falcon no longer telepathically blocks charge attacks.",
@@ -2332,6 +2573,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 1,
         "first_changes": [
           "Stone Wall Towers are now correctly discounted after researching the Extensive Fortifications upgrade."
@@ -2339,6 +2581,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Rus_New-1ce86321",
         "count": 3,
         "first_changes": [
           "Bounty Requirements:",
@@ -2348,6 +2591,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 11,
         "first_changes": [
           "The Ayyubids now have a Golden Age UI Widget above the Resource Panel.",
@@ -2357,6 +2601,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 1,
         "first_changes": [
           "Palace of Swabia discount reduced from 20% → 10%."
@@ -2364,6 +2609,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 4,
         "first_changes": [
           "Now has access to the Additional Barrels technology in the Imperial Age.",
@@ -2381,6 +2627,7 @@
     "civ_changes": [
       {
         "civ": "House of Lancaster",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-0-4343/#Blog_Banner_House_of_Lancaster-65a2c888",
         "count": 15,
         "first_changes": [
           "Veteran Demilancer health decreased from 170 → 160.",
@@ -2390,6 +2637,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-0-4343/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 4,
         "first_changes": [
           "Serjeant health increased from 95 → 105. Veteran and Elite unchanged.",
@@ -2407,6 +2655,7 @@
     "civ_changes": [
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 1,
         "first_changes": [
           "Cistern cost decreased from 125 → 120 Stone."
@@ -2414,6 +2663,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Chinese_New-ccb00787",
         "count": 3,
         "first_changes": [
           "Cost reduced from 120 Food 60 Wood 60 Gold → 100 Food 60 Wood 60 Gold.",
@@ -2423,6 +2673,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 4,
         "first_changes": [
           "Howdah effect decreased from +30% → +25% health.",
@@ -2432,6 +2683,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_HRE_New-a6e748f8",
         "count": 1,
         "first_changes": [
           "Fixed an issue where the Burgrave Charge bonus was incorrectly displayed on ranged infantry units."
@@ -2439,6 +2691,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Japanese_New-b396a465",
         "count": 1,
         "first_changes": [
           "Yumi Ashigaru cost reduced from 30 Food 35 Wood → 25 Food 35 Wood."
@@ -2446,6 +2699,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Malians_New-d65dedd6",
         "count": 2,
         "first_changes": [
           "Musofadi Warrior cost reduced from 50 Food 30 Gold → 45 Food 30 Gold.",
@@ -2454,6 +2708,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 13,
         "first_changes": [
           "The Monastic Shrines technology is now available in the Castle Age.",
@@ -2463,6 +2718,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 2,
         "first_changes": [
           "Cost reduced from 90 Food 80 Wood → 80 Food 80 Wood.",
@@ -2471,6 +2727,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Rus_New-1ce86321",
         "count": 1,
         "first_changes": [
           "Lodya Fishing Boat Deep Water Fish gather rate reduced from 1.52 → 1.42."
@@ -2478,6 +2735,7 @@
       },
       {
         "civ": "House of Lancaster",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_House_of_Lancaster-65a2c888",
         "count": 4,
         "first_changes": [
           "Lancaster Castle can no longer be placed within 8 tiles of an enemy Capital Town Center.",
@@ -2487,6 +2745,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 10,
         "first_changes": [
           "Base villager wood income reduced from 0.65 → 0.63",
@@ -2496,6 +2755,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-13-1-4420/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 2,
         "first_changes": [
           "Cost reduced from 120 Food 60 Wood 60 Gold → 100 Food 60 Wood 60 Gold.",
@@ -2519,6 +2779,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 3,
         "first_changes": [
           "Boot Camp cost reduced from 50 Food 125 Gold → 25 Food 75 Gold.",
@@ -2528,6 +2789,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 2,
         "first_changes": [
           "Expilatores reward for defeating Workers increased from 20 Gold → 30 Gold.",
@@ -2536,6 +2798,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Chinese_New-ccb00787",
         "count": 2,
         "first_changes": [
           "Fire Lancer charge damage increased from 13/15 → 15/17.",
@@ -2544,6 +2807,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_English_New-6ceb6279",
         "count": 1,
         "first_changes": [
           "Farm gather rate bonus increased in Dark Age, Feudal Age, and Castle Age from 15/20/25% → 20/25/30%."
@@ -2551,6 +2815,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_HRE_New-a6e748f8",
         "count": 3,
         "first_changes": [
           "Inspiration gather rate reduced from 40% → 35%.",
@@ -2560,6 +2825,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Japanese_New-b396a465",
         "count": 3,
         "first_changes": [
           "Japanese tech tree now includes their Barracks discount bonus.",
@@ -2569,6 +2835,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Malians_New-d65dedd6",
         "count": 2,
         "first_changes": [
           "Javelin emplacement attack speed reduced from 1.38 → 1.12 seconds.",
@@ -2577,6 +2844,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 13,
         "first_changes": [
           "Khaganate Palace train time increased by 10%:",
@@ -2586,6 +2854,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 9,
         "first_changes": [
           "Imperial Council:",
@@ -2595,6 +2864,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Rus_New-1ce86321",
         "count": 2,
         "first_changes": [
           "High Trade House aura range reduced from 8.75 → 7.75 tiles.",
@@ -2603,6 +2873,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 2,
         "first_changes": [
           "The Structural Reinforcements ability (granted by Siege Carpentry) no longer has an activation cost.",
@@ -2611,6 +2882,7 @@
       },
       {
         "civ": "House of Lancaster",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_House_of_Lancaster-65a2c888",
         "count": 13,
         "first_changes": [
           "Lord of Lancaster ranged and melee armor now improves by +1 in Castle Age and +2 in the Imperial Age.",
@@ -2620,6 +2892,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 3,
         "first_changes": [
           "Fixed a bug that could result in the Companion Equipment upgrade disappearing or reappearing in unintended buildings.",
@@ -2629,6 +2902,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 10,
         "first_changes": [
           "The Hospitaller Commanderie now increases worker move speed by +10%.",
@@ -2638,6 +2912,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-eleven-update-14-0-4963/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 3,
         "first_changes": [
           "Golden Cuirass damage reduction hitpoint threshold reduced from 30% → 20%.",
@@ -2655,6 +2930,7 @@
     "civ_changes": [
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-14-1-5602/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 1,
         "first_changes": [
           "When playing the Chaotic Climate game mode, Mongol buildings will now retain their seasonal buffs and debuffs when packing and unpacking…"
@@ -2662,6 +2938,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-14-1-5602/#Blog_Banner_Rus_New-1ce86321",
         "count": 1,
         "first_changes": [
           "When playing the Chaotic Climate game mode, Rus Lodya will now retain their seasonal buffs and debuffs when changing ship roles via the…"
@@ -2677,6 +2954,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 1,
         "first_changes": [
           "Number of Camel Traders spawned from the Trade Wing increased from 3 → 4 in Feudal Age, 4 → 5 in Castle Age, and 5 → 6 in Imperial Age."
@@ -2684,6 +2962,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 3,
         "first_changes": [
           "Liquid Explosives:",
@@ -2693,6 +2972,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_Chinese_New-ccb00787",
         "count": 8,
         "first_changes": [
           "Tax Adjustments:",
@@ -2702,6 +2982,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_English_New-6ceb6279",
         "count": 7,
         "first_changes": [
           "Campfire update:",
@@ -2711,6 +2992,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_Malians_New-d65dedd6",
         "count": 9,
         "first_changes": [
           "Farimba Garrison unit adjustments:",
@@ -2720,6 +3002,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 19,
         "first_changes": [
           "The White Stupa landmark now decreases the Stone cost of unit double production by 50%.",
@@ -2729,6 +3012,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_Rus_New-1ce86321",
         "count": 5,
         "first_changes": [
           "Fixed an issue which allowed Relics to be duplicated if the Rus Warrior monk was hit while dropping a Relic.",
@@ -2738,6 +3022,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 9,
         "first_changes": [
           "Sultan’s Mamluks on kill effect duration increased from 10 → 30 seconds.",
@@ -2747,6 +3032,7 @@
       },
       {
         "civ": "House of Lancaster",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_House_of_Lancaster-65a2c888",
         "count": 11,
         "first_changes": [
           "Manors have received an update to how they generate resources:",
@@ -2756,6 +3042,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 30,
         "first_changes": [
           "Antioch Commanderie Age-up bonus improved:",
@@ -2765,6 +3052,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 7,
         "first_changes": [
           "Tax Adjustments:",
@@ -2789,6 +3077,7 @@
     "civ_changes": [
       {
         "civ": "Tughlaq Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-1-7149/#Blog_Banner_Tughlaq_Dynasty-f2b9a58c",
         "count": 2,
         "first_changes": [
           "Worker Elephant preview can no longer block projectiles.",
@@ -2805,6 +3094,7 @@
     "civ_changes": [
       {
         "civ": "Golden Horde",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Golden_Horde-1178573c",
         "count": 30,
         "first_changes": [
           "Fixed an issue where the Golden Horde Shaman could duplicate a relic if a relic Ovoo is built while conversion is active.",
@@ -2814,6 +3104,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Japanese_New-b396a465",
         "count": 2,
         "first_changes": [
           "The Shinobi’s Shunshin ability can now be cancelled if an attack move command is issued mid-animation.",
@@ -2822,6 +3113,7 @@
       },
       {
         "civ": "Macedonian Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Macedonian_Dynasty-d900cef6",
         "count": 17,
         "first_changes": [
           "Fixed an issue where damaged units on top of stone walls would produce many healing kickers.",
@@ -2831,6 +3123,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Malians_New-d65dedd6",
         "count": 2,
         "first_changes": [
           "Fixed an issue where the Mansa Quarry was not properly destroyed.",
@@ -2839,6 +3132,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#:~:text=Order%20of%20the%20Dragon,-Elite%20Gilded%20Archers%20now",
         "count": 1,
         "first_changes": [
           "Elite Gilded Archers now correctly benefit from the Incendiary Arrows upgrade when attacking buildings."
@@ -2846,6 +3140,7 @@
       },
       {
         "civ": "Sengoku Daimyo",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Sengoku_Daimyo-f728fe1a",
         "count": 27,
         "first_changes": [
           "Fixed an issue where the Yatai could be targeted by Rams but couldn’t be attacked.",
@@ -2855,6 +3150,7 @@
       },
       {
         "civ": "Tughlaq Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Tughlaq_Dynasty-f2b9a58c",
         "count": 25,
         "first_changes": [
           "Worker Elephants are no longer selected when using “Select all cavalry”.",
@@ -2864,6 +3160,7 @@
       },
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 1,
         "first_changes": [
           "Preservation of Knowledge upgrade no longer reduces Naval Arrowslit emplacement cost."
@@ -2871,6 +3168,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 4,
         "first_changes": [
           "Move speed increased from 1.5 to 1.62.",
@@ -2880,6 +3178,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 1,
         "first_changes": [
           "War Elephant health reduced from 850 to 800."
@@ -2887,6 +3186,7 @@
       },
       {
         "civ": "House of Lancaster",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_House_of_Lancaster-65a2c888",
         "count": 12,
         "first_changes": [
           "Lord of Lancaster:",
@@ -2896,6 +3196,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/#Blog_Banner_Rus_New-1ce86321",
         "count": 1,
         "first_changes": [
           "Hunting Cabin cost decreased from 100 to 75 Wood."
@@ -2911,6 +3212,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 1,
         "first_changes": [
           "Age up research time reduced from 105 seconds → 100 seconds for all Ages."
@@ -2918,6 +3220,7 @@
       },
       {
         "civ": "Golden Horde",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Golden_Horde-1178573c",
         "count": 10,
         "first_changes": [
           "Fixed an issue with the Beachhead Ram not gaining additional arrows from garrisoned units when the ability is activated.",
@@ -2927,6 +3230,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_HRE_New-a6e748f8",
         "count": 2,
         "first_changes": [
           "Inspiration duration increased from 35 → 38 seconds.",
@@ -2935,6 +3239,7 @@
       },
       {
         "civ": "House of Lancaster",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_House_of_Lancaster-65a2c888",
         "count": 7,
         "first_changes": [
           "The White Tower no longer researches technologies more quickly than other Keeps when playing as the House of Lancaster.",
@@ -2944,6 +3249,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Japanese_New-b396a465",
         "count": 1,
         "first_changes": [
           "Uma Bannerman damage aura reduced from +15% → +10%."
@@ -2951,6 +3257,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 5,
         "first_changes": [
           "Genoese Crossbowman cost reduced from 100 Gold → 90 Gold.",
@@ -2960,6 +3267,7 @@
       },
       {
         "civ": "Macedonian Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Macedonian_Dynasty-d900cef6",
         "count": 13,
         "first_changes": [
           "Early Varangian Guard:",
@@ -2969,6 +3277,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 13,
         "first_changes": [
           "The Khan will now properly shoot an arrow into the air when using one of the signal arrow abilities in the Imperial Age.",
@@ -2978,6 +3287,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 3,
         "first_changes": [
           "Feudal Age health reduced from 155 → 145.",
@@ -2987,6 +3297,7 @@
       },
       {
         "civ": "Sengoku Daimyo",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Sengoku_Daimyo-f728fe1a",
         "count": 7,
         "first_changes": [
           "Fixed two Hojo Daimyo Estate upgrades that were mislabeled in the Remappable Hotkey list.",
@@ -2996,6 +3307,7 @@
       },
       {
         "civ": "Tughlaq Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_Tughlaq_Dynasty-f2b9a58c",
         "count": 14,
         "first_changes": [
           "Hisar Academy resource generation per active Governor increased from 50 Food 50 Gold → 70 Food 70 Gold.",
@@ -3005,6 +3317,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 1,
         "first_changes": [
           "Fixed a bug where cancelling & requeuing the Imperial Red Seals upgrade would spawn extra Imperial Officials once the upgrade was…"
@@ -3020,6 +3333,7 @@
     "civ_changes": [
       {
         "civ": "Golden Horde",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-4-8719/#Blog_Banner_Golden_Horde-1178573c",
         "count": 1,
         "first_changes": [
           "Fixed an exploit where it was possible to increase the Golden Horde batch size higher than intended."
@@ -3035,6 +3349,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 4,
         "first_changes": [
           "Cost reduced from 120 Food 30 Gold → 110 Food 30 Gold.",
@@ -3044,6 +3359,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 8,
         "first_changes": [
           "Cost reduced from 120 Food 30 Gold → 110 Food 30 Gold.",
@@ -3053,6 +3369,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 24,
         "first_changes": [
           "Elite Limitanei:",
@@ -3062,6 +3379,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Chinese_New-ccb00787",
         "count": 10,
         "first_changes": [
           "No longer deposits 1 Gold each time a Villager drops off regardless of how many resources they are carrying. Instead, drop off Taxes are…",
@@ -3071,6 +3389,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 1,
         "first_changes": [
           "The Tower of Victory now correctly grants +20% attack speed. On average, this should be a ~5% improvement to attack speed for each…"
@@ -3078,6 +3397,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_English_New-6ceb6279",
         "count": 5,
         "first_changes": [
           "Call to Arms production time bonus for Men-at-Arms reduced from +50% → +40% faster.",
@@ -3087,6 +3407,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_French_New-632b9f24",
         "count": 1,
         "first_changes": [
           "Free Traders spawned from the Chamber of Commerce are now trained instantly."
@@ -3094,6 +3415,7 @@
       },
       {
         "civ": "Golden Horde",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Golden_Horde-1178573c",
         "count": 10,
         "first_changes": [
           "Starting Wood reduced from 225 → 200.",
@@ -3103,6 +3425,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_HRE_New-a6e748f8",
         "count": 2,
         "first_changes": [
           "Health increased from 85 → 90.",
@@ -3111,6 +3434,7 @@
       },
       {
         "civ": "House of Lancaster",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_House_of_Lancaster-65a2c888",
         "count": 10,
         "first_changes": [
           "Manor cost reduced from 225 Wood 100 Stone → 175 Wood 100 Stone.",
@@ -3120,6 +3444,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Japanese_New-b396a465",
         "count": 9,
         "first_changes": [
           "Samurai cost reduced from 100 Food 30 Gold → 90 Food 30 Gold.",
@@ -3129,6 +3454,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 5,
         "first_changes": [
           "Jeanne’s Champion:",
@@ -3138,6 +3464,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 2,
         "first_changes": [
           "Condotierro damage reduction vs gunpowder damage improved from -33% → -50%.",
@@ -3146,6 +3473,7 @@
       },
       {
         "civ": "Macedonian Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Macedonian_Dynasty-d900cef6",
         "count": 15,
         "first_changes": [
           "The Royal Cannon has been replaced with the regular Cannon at the Foreign Engineering Company landmark.",
@@ -3155,6 +3483,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Malians_New-d65dedd6",
         "count": 6,
         "first_changes": [
           "Town Center cost reduced from 400 Wood 400 Gold → 400 Wood 350 Gold.",
@@ -3164,6 +3493,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 7,
         "first_changes": [
           "Town Center cost reduced from 800 Wood → 750 Wood.",
@@ -3173,6 +3503,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 7,
         "first_changes": [
           "Gilded Man-at-Arms:",
@@ -3182,6 +3513,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 15,
         "first_changes": [
           "Sipahi Fortitude ability bonus attack speed reduced from +50% → +40%.",
@@ -3191,6 +3523,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Rus_New-1ce86321",
         "count": 5,
         "first_changes": [
           "Abbey of the Trinity:",
@@ -3200,6 +3533,7 @@
       },
       {
         "civ": "Sengoku Daimyo",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Sengoku_Daimyo-f728fe1a",
         "count": 14,
         "first_changes": [
           "No longer receives Survival Techniques for free at the start of the game.",
@@ -3209,6 +3543,7 @@
       },
       {
         "civ": "Tughlaq Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_Tughlaq_Dynasty-f2b9a58c",
         "count": 10,
         "first_changes": [
           "Worker Elephants now always return to their previous position when using the ‘Return To Work’ button.",
@@ -3218,6 +3553,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 15,
         "first_changes": [
           "No longer deposits 1 Gold each time a Villager drops off regardless of how many resources they are carrying. Instead, drop off Taxes are…",
@@ -3235,6 +3571,7 @@
     "civ_changes": [
       {
         "civ": "Jin Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-minor-patch-16-1-10056/#image-2--7d756b9a",
         "count": 10,
         "first_changes": [
           "Base attack increased from 4 → 5.",
@@ -3244,6 +3581,7 @@
       },
       {
         "civ": "Sengoku Daimyo",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-minor-patch-16-1-10056/#Blog_Banner_Sengoku_Daimyo-f728fe1a",
         "count": 9,
         "first_changes": [
           "Horse Training upgrade cost increased from 50 Food 125 Gold → 100 Food 250 Gold.",
@@ -3261,6 +3599,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 27,
         "first_changes": [
           "Trade Wing reworked:",
@@ -3270,6 +3609,7 @@
       },
       {
         "civ": "Ayyubids",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Ayyubids_New-bddba3e3",
         "count": 5,
         "first_changes": [
           "Atabeg health bonus increased from +20% → +25%.",
@@ -3279,6 +3619,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 9,
         "first_changes": [
           "The Golden Horn Tower unit production toggle no longer appears when the landmark is selected together with other buildings.",
@@ -3288,6 +3629,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Chinese_New-ccb00787",
         "count": 1,
         "first_changes": [
           "Fixed an issue which caused Fishing Ships to drop off significantly more resources to buildings within the Imperial Academy’s influence."
@@ -3295,6 +3637,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 3,
         "first_changes": [
           "The Tower of Victory now contains Blacksmith technologies in addition to improving infantry attack speed.",
@@ -3304,6 +3647,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_English_New-6ceb6279",
         "count": 1,
         "first_changes": [
           "Fixed a bug causing the Wnyguard Footman to be significantly more difficult to select compared to similar units."
@@ -3311,6 +3655,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_French_New-632b9f24",
         "count": 7,
         "first_changes": [
           "College of Artillery:",
@@ -3320,6 +3665,7 @@
       },
       {
         "civ": "Golden Horde",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Golden_Horde-1178573c",
         "count": 3,
         "first_changes": [
           "Torguud health reduced from 220 → 200.",
@@ -3329,6 +3675,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_HRE_New-a6e748f8",
         "count": 10,
         "first_changes": [
           "Inspired Warriors:",
@@ -3338,6 +3685,7 @@
       },
       {
         "civ": "House of Lancaster",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_House_of_Lancaster-65a2c888",
         "count": 1,
         "first_changes": [
           "Lancaster Castle now has 8 garrison slots that provide garrison arrows."
@@ -3345,6 +3693,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Japanese_New-b396a465",
         "count": 1,
         "first_changes": [
           "Shinobi Shunshin ability range increased from 4 → 5 tiles."
@@ -3352,6 +3701,7 @@
       },
       {
         "civ": "Jeanne d'Arc",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_JDA_New-9dcd00e4",
         "count": 7,
         "first_changes": [
           "College of Artillery:",
@@ -3361,6 +3711,7 @@
       },
       {
         "civ": "Jin Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_banner_Jin_Dynasty-5e36ed58",
         "count": 15,
         "first_changes": [
           "Grassland Horse spawn time reduced from 90 → 75 seconds in the Feudal Age.",
@@ -3370,6 +3721,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 2,
         "first_changes": [
           "Pilgrim income reduced by ~10%.",
@@ -3378,6 +3730,7 @@
       },
       {
         "civ": "Macedonian Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Macedonian_Dynasty-d900cef6",
         "count": 3,
         "first_changes": [
           "The Golden Horn Tower unit production toggle no longer appears when the landmark is selected together with other buildings.",
@@ -3387,6 +3740,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Malians_New-d65dedd6",
         "count": 1,
         "first_changes": [
           "The Military Festival at the Griot Bara has been renamed to the Production Festival and its description has been updated to more…"
@@ -3394,6 +3748,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 5,
         "first_changes": [
           "Attack speed cap while Mangudai are moving improved from 1.97 → 1.66.",
@@ -3403,6 +3758,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 4,
         "first_changes": [
           "Gilded Villager gather rate reduced from 28% → 27%.",
@@ -3412,6 +3768,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 3,
         "first_changes": [
           "Cost increased from 120 Food 40 Wood → 120 Food 45 Wood.",
@@ -3421,6 +3778,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Rus_New-1ce86321",
         "count": 2,
         "first_changes": [
           "Wooden Fortress cost reduced from 175 → 150 Wood.",
@@ -3429,6 +3787,7 @@
       },
       {
         "civ": "Tughlaq Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_Tughlaq_Dynasty-f2b9a58c",
         "count": 5,
         "first_changes": [
           "Ballista Elephant:",
@@ -3438,6 +3797,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 1,
         "first_changes": [
           "The Shaolin Temple is now able to connect to the Jiangnan Tower’s influence."
@@ -3453,6 +3813,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10884/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 2,
         "first_changes": [
           "Fixed an issue that allowed the Armored Caravans and Medical Centers technologies to be researched multiple times.",
@@ -3461,6 +3822,7 @@
       },
       {
         "civ": "Jin Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10884/#Blog_banner_Jin_Dynasty-5e36ed58",
         "count": 1,
         "first_changes": [
           "Fixed a bug where Villagers converted by Jin Monks would not correctly convert into Jin Villagers."
@@ -3476,6 +3838,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 2,
         "first_changes": [
           "Fixed a bug which caused the Trade Ships’ extra resources from Grand Bazaar to be calculated incorrectly.",
@@ -3484,6 +3847,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 8,
         "first_changes": [
           "Cistern gather rate aura reduced from 26% → 24% at water level 5.",
@@ -3493,6 +3857,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Chinese_New-ccb00787",
         "count": 1,
         "first_changes": [
           "Imperial Officials can no longer supervise points of interest."
@@ -3500,6 +3865,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_English_New-6ceb6279",
         "count": 1,
         "first_changes": [
           "Wynguard Armies no longer display incorrect populations in the score screen."
@@ -3507,6 +3873,7 @@
       },
       {
         "civ": "Golden Horde",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Golden_Horde-1178573c",
         "count": 6,
         "first_changes": [
           "Khan and Torguud:",
@@ -3516,6 +3883,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_HRE_New-a6e748f8",
         "count": 6,
         "first_changes": [
           "Prelate Inspiration gather rate increased from 35% → 40%.",
@@ -3525,6 +3893,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Japanese_New-b396a465",
         "count": 2,
         "first_changes": [
           "Shinobi units can no longer sabotage Golden Tents or Templar capital Town Centers.",
@@ -3533,6 +3902,7 @@
       },
       {
         "civ": "Jin Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_banner_Jin_Dynasty-5e36ed58",
         "count": 17,
         "first_changes": [
           "Base damage increased from 16 → 17. Base health increased from 200 → 210.",
@@ -3542,6 +3912,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 8,
         "first_changes": [
           "Fortress cost increased from 300 Gold 600 Stone → 350 Gold 650 Stone.",
@@ -3551,6 +3922,7 @@
       },
       {
         "civ": "Macedonian Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Macedonian_Dynasty-d900cef6",
         "count": 21,
         "first_changes": [
           "Improved Food gather rate increased from 30% → 35%.",
@@ -3560,6 +3932,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Malians_New-d65dedd6",
         "count": 1,
         "first_changes": [
           "Fulani Corral Food generation per Cattle reduced from 18 Food → 16 Food."
@@ -3567,6 +3940,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 1,
         "first_changes": [
           "Landmark movement speed increased from 0.75 → 0.9."
@@ -3574,6 +3948,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 3,
         "first_changes": [
           "Gilded Landsknecht cost reduced from 120 Food 200 Gold → 100 Food 200 Gold.",
@@ -3583,6 +3958,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 8,
         "first_changes": [
           "Building discount reduced from 40% → 30%.",
@@ -3592,6 +3968,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Rus_New-1ce86321",
         "count": 1,
         "first_changes": [
           "Rus Veteran and Elite Spearman now use a different weapon so that it is easier to distinguish them as Spearman."
@@ -3599,6 +3976,7 @@
       },
       {
         "civ": "Sengoku Daimyo",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Sengoku_Daimyo-f728fe1a",
         "count": 6,
         "first_changes": [
           "Yatai Food Trader spawn requirement reduced from 250 Food → 215 Food.",
@@ -3608,6 +3986,7 @@
       },
       {
         "civ": "Tughlaq Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_Tughlaq_Dynasty-f2b9a58c",
         "count": 1,
         "first_changes": [
           "Raider Elephants are significantly less trumpety when moving around."
@@ -3615,6 +3994,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 5,
         "first_changes": [
           "Jiangnan Tower:",
@@ -3632,6 +4012,7 @@
     "civ_changes": [
       {
         "civ": "Abbasid Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Abbasid_New-c8fa16c6",
         "count": 1,
         "first_changes": [
           "Camel Archers now correctly deal bonus damage to Border Reivers."
@@ -3639,6 +4020,7 @@
       },
       {
         "civ": "Byzantines",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Byzantines_New-1-79fb57cc",
         "count": 5,
         "first_changes": [
           "Expilatores Technology:",
@@ -3648,6 +4030,7 @@
       },
       {
         "civ": "Chinese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Chinese_New-ccb00787",
         "count": 6,
         "first_changes": [
           "Town Centers now generate taxes when training units, researching technologies, and when Villagers drop off resources.",
@@ -3657,6 +4040,7 @@
       },
       {
         "civ": "Delhi Sultanate",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Delhi_New-ecc144eb",
         "count": 2,
         "first_changes": [
           "Infantry now construct walls 50% slower compared to Villagers.",
@@ -3665,6 +4049,7 @@
       },
       {
         "civ": "English",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_English_New-6ceb6279",
         "count": 2,
         "first_changes": [
           "Council Hall unit cost discount increased from 5% → 10%. Now applies to every unit available in the building.",
@@ -3673,6 +4058,7 @@
       },
       {
         "civ": "French",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_French_New-632b9f24",
         "count": 3,
         "first_changes": [
           "Changed the French system to select which resources Traders and Trade Ships will collect. The toggles were moved from the Trader and…",
@@ -3682,6 +4068,7 @@
       },
       {
         "civ": "Holy Roman Empire",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_HRE_New-a6e748f8",
         "count": 6,
         "first_changes": [
           "Receive new technology:",
@@ -3691,6 +4078,7 @@
       },
       {
         "civ": "Japanese",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Japanese_New-b396a465",
         "count": 1,
         "first_changes": [
           "Atakebune health increased from 650 → 700."
@@ -3698,6 +4086,7 @@
       },
       {
         "civ": "Jin Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_banner_Jin_Dynasty-5e36ed58",
         "count": 11,
         "first_changes": [
           "Landmarks no longer spawn Grassland Posts upon completion. Instead, Grasslands may be constructed freely beginning in the Feudal Age.…",
@@ -3707,6 +4096,7 @@
       },
       {
         "civ": "Knights Templar",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Knights_Templar-934cc0ed",
         "count": 4,
         "first_changes": [
           "Pilgrim Ship movement speed reduced from 1 → 0.75.",
@@ -3716,6 +4106,7 @@
       },
       {
         "civ": "Macedonian Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Macedonian_Dynasty-d900cef6",
         "count": 6,
         "first_changes": [
           "Pattern Welding (Melee Infantry Damage):",
@@ -3725,6 +4116,7 @@
       },
       {
         "civ": "Malians",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Malians_New-d65dedd6",
         "count": 4,
         "first_changes": [
           "Poison duration increased from 6 → 8 seconds. The damage dealt within this time remains the same.",
@@ -3734,6 +4126,7 @@
       },
       {
         "civ": "Mongols",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Mongols_New-9b772e6a",
         "count": 5,
         "first_changes": [
           "Steppe Lancers:",
@@ -3743,6 +4136,7 @@
       },
       {
         "civ": "Order of the Dragon",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_OOTD_New-22d86bcd",
         "count": 1,
         "first_changes": [
           "Stone Wall Towers now correctly benefit from the Boiling Oil Upgrade."
@@ -3750,6 +4144,7 @@
       },
       {
         "civ": "Ottomans",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Ottomans_New-79f7a27f",
         "count": 5,
         "first_changes": [
           "Military School base resources per minute increased from 65.5 → 72.",
@@ -3759,6 +4154,7 @@
       },
       {
         "civ": "Rus",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Rus_New-1ce86321",
         "count": 1,
         "first_changes": [
           "The Kremlin Levy All Militia ability now displays the total amount of Food required."
@@ -3766,6 +4162,7 @@
       },
       {
         "civ": "Scots",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Scots-73658910",
         "count": 44,
         "first_changes": [
           "Muster Border Reivers count reduced from 12 → 10 units.",
@@ -3775,6 +4172,7 @@
       },
       {
         "civ": "Sengoku Daimyo",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Sengoku_Daimyo-f728fe1a",
         "count": 14,
         "first_changes": [
           "Atakebune health increased from 650 → 700.",
@@ -3784,6 +4182,7 @@
       },
       {
         "civ": "Tughlaq Dynasty",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Tughlaq_Dynasty-f2b9a58c",
         "count": 19,
         "first_changes": [
           "Raider Elephant:",
@@ -3793,6 +4192,7 @@
       },
       {
         "civ": "Vikings",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_Vikings-ee7d4a9f",
         "count": 31,
         "first_changes": [
           "Reduced Viking starting Sheep from 5 → 3.",
@@ -3802,6 +4202,7 @@
       },
       {
         "civ": "Zhu Xi's Legacy",
+        "url": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/#Blog_Banner_ZXL_New-5aa52d72",
         "count": 8,
         "first_changes": [
           "Town Centers now generate taxes when training units, researching technologies, and when Villagers drop off resources.",

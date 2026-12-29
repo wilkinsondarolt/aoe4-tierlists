@@ -58,7 +58,7 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const {civs,patches,added}=DATA,dlc=DATA.dlc.map(x=>[x.d,x.l,x.u]);
-const short={HRE:'HRE',Del:'Delhi',Abb:'Abbasid',JD:'JD',OD:'OOTD',ZX:'Zhu Xi',KT:'Templar',Lan:'Lancaster',GH:'Golden Horde',Mac:'Macedonian',Sen:'Sengoku',Tug:'Tughlaq',Jin:'Jin'};
+const short={HRE:'HRE',Del:'Delhi',Abb:'Abbasid',JD:'JD',OD:'OOTD',ZX:'Zhu Xi',KT:'KT',Lan:'Lancaster',GH:'Golden Horde',Mac:'Macedonian',Sen:'Sengoku',Tug:'Tughlaq',Jin:'Jin'};
 const col={Eng:'#a81f24',Fr:'#1668b0',HRE:'#e9bd32',Rus:'#b8372c',Chi:'#b2401c',Del:'#0d6b3c',Abb:'#1c1c1c',Mon:'#0c6fa6',Ott:'#1d6336',Mal:'#a8174f',Byz:'#4b2280',Jap:'#e8d9a0',Ayy:'#ecc51c',JD:'#ead9a4',OD:'#f0cd10',ZX:'#0c6f6b',KT:'#262626',Lan:'#1f4f96',GH:'#a32a33',Mac:'#a93030',Sen:'#b53a42',Tug:'#5d5865',Jin:'#17702a',Vik:'#201616',Sco:'#2c57a8'};
 const dark=new Set(['HRE','Jap','Ayy','JD','OD']);
 const main=['Beastyqt','VortiX','Valdy','Marinelord'],lists=DATA.lists.filter(l=>main.includes(l.creator));
@@ -71,6 +71,7 @@ const T=d=>+new Date(d+'T12:00');
 const zooms=[['All','all'],['Since addition','add'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
 let civ='Eng',zoom='all',all=false;const off=new Set();
 const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
+const at=p=>p.u+(p.a[civ]||'');
 const slot=c=>main.indexOf(c);
 const icon=i=>`<svg viewBox="-8 -8 16 16" aria-hidden="true"><path d="${shape[i](5)}" fill="var(--c${i})"/></svg>`;
 let pin=false;
@@ -99,7 +100,7 @@ function chart(){
  rs.sort((a,b)=>slot(a.creator)-slot(b.creator)).forEach(r=>{if(r.date<from||r.date>=to)return;const i=slot(r.creator);const [X,Y]=P(r);
   s+=`<g class="pt" data-n="${r.n}" tabindex="0" role="img" aria-label="${esc(r.creator)}: ${esc(r.t)}, ${fmt(r.date)}" transform="translate(${X},${Y})"><circle r="13" fill="transparent"/><path d="${shape[i](5.5)}" fill="var(--c${i})" stroke="var(--bg)" stroke-width="2" paint-order="stroke"/></g>`});
  $('plot').innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMin" role="group" aria-label="Tier ratings of ${esc(civs[civ])} over time"><clipPath id="cp"><rect x="${L}" y="0" width="${W-L-R}" height="${H}"/></clipPath>${s}</svg>`;
- for(const g of $('plot').querySelectorAll('.pt')){const show=e=>{if(g.dataset.p){const p=patches[g.dataset.p],m=p.m[civ];tip(e,`<b>${esc(p.l)}</b>${fmt(p.d)}${p.s?' · Season '+p.s+' starts':''}<i>${m?`${m[0]} listed for ${esc(civs[civ])}: ${esc(m[1])}`:'No section for this civ in the notes'}</i>${go(p.u,'Open the official patch notes')}`)}else{const r=rs.find(r=>r.n==g.dataset.n);tip(e,`<b>${esc(r.creator)}: ${esc(r.t)}</b>${fmt(r.date)}${r.note?`<i>${esc(r.note)}</i>`:''}<i>${go('https://www.youtube.com/watch?v='+r.video,'Watch the video')}</i>`)}};
+ for(const g of $('plot').querySelectorAll('.pt')){const show=e=>{if(g.dataset.p){const p=patches[g.dataset.p],m=p.m[civ];tip(e,`<b>${esc(p.l)}</b>${fmt(p.d)}${p.s?' · Season '+p.s+' starts':''}<i>${m?`${m[0]} listed for ${esc(civs[civ])}: ${esc(m[1])}`:'No section for this civ in the notes'}</i>${go(at(p),'Open the official patch notes')}`)}else{const r=rs.find(r=>r.n==g.dataset.n);tip(e,`<b>${esc(r.creator)}: ${esc(r.t)}</b>${fmt(r.date)}${r.note?`<i>${esc(r.note)}</i>`:''}<i>${go('https://www.youtube.com/watch?v='+r.video,'Watch the video')}</i>`)}};
   g.onpointerenter=g.onfocus=e=>{if(!pin)show(e)};g.onpointerleave=g.onblur=soft;g.onclick=e=>{e.stopPropagation();pin=true;show(e)};g.onkeydown=e=>{if(e.key=='Enter'){pin=true;show(e);$('tip').querySelector('a').focus()}}}
 }
 function draw(){
@@ -109,9 +110,9 @@ function draw(){
  for(const e of $('pick').children){const me=e.dataset.c==civ,p=$('pick');e.setAttribute('aria-pressed',me);if(me&&p.scrollWidth>p.clientWidth)p.scrollLeft=e.offsetLeft-p.offsetLeft-p.clientWidth/2+e.offsetWidth/2}
  chart();
  const ps=patches.filter(p=>p.m[civ]).reverse();$('ph').textContent=`What patches changed for ${n}`;
- $('pat').innerHTML=(all?ps:ps.slice(0,6)).map(p=>`<article><h3><a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.l)}</a>, ${fmt(p.d)}</h3><ul>${p.m[civ].slice(1).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>${p.m[civ][0]>3?`<span class="note">and ${p.m[civ][0]-3} more</span>`:''}</article>`).join('')||'<p>No patch notes list this civ yet.</p>';
+ $('pat').innerHTML=(all?ps:ps.slice(0,6)).map(p=>`<article><h3><a href="${esc(at(p))}" target="_blank" rel="noopener">${esc(p.l)}</a>, ${fmt(p.d)}</h3><ul>${p.m[civ].slice(1).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>${p.m[civ][0]>3?`<span class="note">and ${p.m[civ][0]-3} more</span>`:''}</article>`).join('')||'<p>No patch notes list this civ yet.</p>';
  $('more').hidden=ps.length<7;$('more').textContent=all?'Show fewer':`Show all ${ps.length} patches`;
- $('pl').innerHTML=[...patches.map(p=>[p.d,p.l,p.u,p.s?'Season '+p.s+' starts':'',p.m[civ]?.[0]||'']),...dlc.slice(0).map(([d,l,u])=>[d,l,u,l=='Launch'?'':'DLC',''])].map(a=>a[1]=='Anniversary (free)'?[a[0],a[1],a[2],'Free civs','']:a).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,l,u,s,n])=>`<tr><td>${fmt(d)}</td><td>${go(u,esc(l))}</td><td>${s}</td><td>${n}</td></tr>`).join('');
+ $('pl').innerHTML=[...patches.map(p=>[p.d,p.l,at(p),p.s?'Season '+p.s+' starts':'',p.m[civ]?.[0]||'']),...dlc.slice(0).map(([d,l,u])=>[d,l,u,l=='Launch'?'':'DLC',''])].map(a=>a[1]=='Anniversary (free)'?[a[0],a[1],a[2],'Free civs','']:a).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,l,u,s,n])=>`<tr><td>${fmt(d)}</td><td>${go(u,esc(l))}</td><td>${s}</td><td>${n}</td></tr>`).join('');
  $('tb').innerHTML=q.reverse().map(r=>`<tr><td>${fmt(r.date)}</td><td>${esc(r.creator)}</td><td>${esc(r.t)}</td><td><a href="https://www.youtube.com/watch?v=${esc(r.video)}" target="_blank" rel="noopener">Watch</a></td></tr>`).join('');
 }
 const id=c=>civs[c].toLowerCase().replace(/[^a-z]+/g,'-');
