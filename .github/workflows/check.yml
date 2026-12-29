@@ -1,0 +1,16 @@
+name: Check for new patches and tier lists
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/check_updates.py data --issues
+        env:
+          GH_TOKEN: ${{ github.token }}
