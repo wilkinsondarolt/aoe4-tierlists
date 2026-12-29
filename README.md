@@ -1,4 +1,4 @@
-# AoE4 tier list timeline
+# AoE4 Tierlist Timeline
 
 How well-known creators have rated each Age of Empires IV civ over time, with patch and DLC dates.
 
