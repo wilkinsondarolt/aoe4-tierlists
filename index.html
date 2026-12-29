@@ -25,7 +25,7 @@ h1{font-size:clamp(32px,5vw,50px)}#hero p{margin:6px 0 0;font-size:17px;max-widt
 #ctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;padding-block:12px 4px;border-top:1px solid var(--line)}
 #ctl div{display:flex;flex-wrap:wrap;gap:6px}
 #ctl button{min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:22px;display:flex;align-items:center;gap:7px}
-#who [aria-pressed=false]{opacity:.45;text-decoration:line-through}#zoom [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#lines [aria-pressed=false],#who [aria-pressed=false]{opacity:.45;text-decoration:line-through}#zoom [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 
 #ctl svg{width:14px;height:14px;flex:none}
 #plot svg{display:block;min-width:700px;width:100%;height:540px}
@@ -46,7 +46,7 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 <header id="hero"><div class="w"><img id="hf" alt=""><div><h1 id="hn">AoE4 tier list timeline</h1></div></div></header>
 <main><div class="w">
 <nav id="pick" aria-label="Choose a civilization"></nav>
-<div id="ctl"><div id="who" role="group" aria-label="Show or hide creators"></div><div id="zoom" role="group" aria-label="Time range"></div></div>
+<div id="ctl"><div id="who" role="group" aria-label="Show or hide creators"></div><div id="lines" role="group" aria-label="Show or hide lines"></div><div id="zoom" role="group" aria-label="Time range"></div></div>
 <div class="scroll" id="plot"></div>
 </div>
 <section class="s" style="margin-top:24px"><div class="w"><h2 id="ph"></h2><div id="pat"></div><button class="more" id="more">Show all patches</button></div></section>
@@ -54,7 +54,7 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 <section class="s"><div class="w"><h2>Every patch and DLC</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Release</th><th>Type</th><th>Entries</th></tr></thead><tbody id="pl"></tbody></table></div></div></section>
 <footer class="w note" style="padding-block:20px">Flags © Microsoft</footer>
 </main><div id="tip" role="status"></div>
-<script src="data.js?v=368ed03184"></script>
+<script src="data.js?v=fc1e65b757"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const {civs,patches,added}=DATA,dlc=DATA.dlc.map(x=>[x.d,x.l,x.u]);
@@ -69,7 +69,7 @@ const fmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00
 const T=d=>+new Date(d+'T12:00');
 
 const zooms=[['All','all'],['Since addition','add'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
-let civ='Eng',zoom='all',all=false;const off=new Set();
+let civ='Eng',zoom='all',all=false;const off=new Set(),show={dlc:true,patch:true};
 const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
 const at=p=>p.u+(p.a?.[civ]||'');
 const slot=c=>main.indexOf(c);
@@ -87,14 +87,14 @@ function chart(){
  for(let Y=2021;Y<2027;Y++)for(let m=1;m<13;m+=step){const d=`${Y}-${String(m).padStart(2,'0')}-01`;if(d>=from&&d<to)s+=`<path d="M${x(d)},${bot}v6" stroke="var(--mute)"/><text x="${x(d)+3}" y="${bot+17}">${m==1?Y:fmt(d,{month:'short'})}</text>`}
  if(added[civ]>=to)s+=`<text class="k" x="${W/2}" y="${top+rh*3.5+5}" text-anchor="middle">Not in the game yet</text>`;
  const ends=[-1e9,-1e9,-1e9,-1e9];
- dlc.forEach(([d,n,u])=>{if(d<from||d>=to)return;const X=x(d),w=n.length*6.6+10,right=X+w>W-R;const a=right?X-w:X;let r=[3,2,1,0].find(k=>ends[k]<a-4)??0;ends[r]=a+w;const Y=16+r*17;const mine=added[civ]==d;
+ dlc.forEach(([d,n,u])=>{if(!show.dlc||d<from||d>=to)return;const X=x(d),w=n.length*6.6+10,right=X+w>W-R;const a=right?X-w:X;let r=[3,2,1,0].find(k=>ends[k]<a-4)??0;ends[r]=a+w;const Y=16+r*17;const mine=added[civ]==d;
   s+=`<path d="M${X},${Y-10}V${bot}" stroke="var(--ink)" stroke-width="${mine?2.5:1}" ${mine?'':'stroke-dasharray="3 3"'} opacity="${mine?1:.55}"/><text class="${mine?'k':''}" x="${right?X-5:X+5}" y="${Y}" text-anchor="${right?'end':'start'}" style="paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink)"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></text>`});
  const mx=Math.max(1,...patches.map(p=>p.m[civ]?.[0]||0));
  s+=`<path d="M${L},${sy+34}H${W-R}" stroke="var(--line)"/><text x="${L}" y="${bot+36}">Patches</text>`;
  let last=-99;const ver=p=>p.s==1?'S1':p.l.replace(/^\w+ /,'').split('.').slice(0,2).join('.'),named=new Set(),spots=[];
- patches.map((p,i)=>i).filter(i=>patches[i].d>=from&&patches[i].d<to).sort((a,b)=>!!patches[b].m[civ]-!!patches[a].m[civ]||patches[b].s-patches[a].s).forEach(i=>{const X=x(patches[i].d),w=ver(patches[i]).length*3.4+4;if(X-w>L-20&&X+w<W&&spots.every(([a,b])=>Math.abs(X-a)>w+b)){named.add(i);spots.push([X,w])}});
+ patches.map((p,i)=>i).filter(i=>show.patch&&patches[i].d>=from&&patches[i].d<to).sort((a,b)=>!!patches[b].m[civ]-!!patches[a].m[civ]||patches[b].s-patches[a].s).forEach(i=>{const X=x(patches[i].d),w=ver(patches[i]).length*3.4+4;if(X-w>L-20&&X+w<W&&spots.every(([a,b])=>Math.abs(X-a)>w+b)){named.add(i);spots.push([X,w])}});
  patches.forEach((p,i)=>{if(p.d<from||p.d>=to)return;const n=p.m[civ]?.[0]||0,h=n?6+32*Math.sqrt(n/mx):3,X=x(p.d),nb=q=>q?(x(q.d)+X)/2:NaN,lo=Math.max(X-6,nb(patches[i-1])||X-6),hi=Math.min(X+6,nb(patches[i+1])||X+6);
-  s+=`<g class="pt" data-p="${i}" tabindex="0" role="img" aria-label="${esc(p.l)}, ${fmt(p.d)}, ${n} listed changes"><path d="M${X},${top-(named.has(i)?6:0)}V${bot}" stroke="var(--ink)" stroke-width="1" opacity="${n?.32:.12}" pointer-events="none"/>${named.has(i)?`<text x="${X}" y="${top-10}" text-anchor="middle" style="font-size:12px;paint-order:stroke;stroke:var(--bg);stroke-width:4px${n?';fill:var(--ink)':''}">${esc(ver(p))}</text><rect class="hit" x="${X-ver(p).length*3.4-3}" y="${top-24}" width="${ver(p).length*6.8+6}" height="20" fill="transparent"/>`:''}<rect class="hit" x="${lo}" y="${sy-10}" width="${hi-lo}" height="46" fill="transparent"/><rect x="${X-2}" y="${sy+34-h}" width="4" height="${h}" rx="1.5" pointer-events="none" fill="${n?'var(--ink)':'var(--mute)'}"/></g>`;
+  s+=`<g class="pt" data-p="${i}" tabindex="0" role="img" aria-label="${esc(p.l)}, ${fmt(p.d)}, ${n} listed changes">${show.patch?`<path d="M${X},${top-(named.has(i)?6:0)}V${bot}" stroke="var(--ink)" stroke-width="1" opacity="${n?.32:.12}" pointer-events="none"/>`:''}${named.has(i)?`<text x="${X}" y="${top-10}" text-anchor="middle" style="font-size:12px;paint-order:stroke;stroke:var(--bg);stroke-width:4px${n?';fill:var(--ink)':''}">${esc(ver(p))}</text><rect class="hit" x="${X-ver(p).length*3.4-3}" y="${top-24}" width="${ver(p).length*6.8+6}" height="20" fill="transparent"/>`:''}<rect class="hit" x="${lo}" y="${sy-10}" width="${hi-lo}" height="46" fill="transparent"/><rect x="${X-2}" y="${sy+34-h}" width="4" height="${h}" rx="1.5" pointer-events="none" fill="${n?'var(--ink)':'var(--mute)'}"/></g>`;
   if(p.s&&X-last>24){s+=`<text x="${X}" y="${sy+50}" text-anchor="middle">S${p.s}</text>`;last=X}});
  const P=r=>[x(r.date),y(r.p)+(slot(r.creator)-1.5)*4];
  main.forEach((c,i)=>{const q=rs.filter(r=>r.creator==c),k=q.filter((r,j)=>(r.date>=from||q[j+1]?.date>=from)&&(r.date<to||q[j-1]?.date<to));if(k.length>1)s+=`<path clip-path="url(#cp)" d="M${k.map(r=>P(r).join()).join('L')}" fill="none" stroke="var(--c${i})" stroke-width="2" stroke-linejoin="round"/>`});
@@ -113,7 +113,7 @@ function draw(){
  const ps=patches.filter(p=>p.m[civ]).reverse();$('ph').textContent=`What patches changed for ${n}`;
  $('pat').innerHTML=(all?ps:ps.slice(0,6)).map(p=>`<article><h3><a href="${esc(at(p))}" target="_blank" rel="noopener">${esc(p.l)}</a>, ${fmt(p.d)}</h3><ul>${p.m[civ].slice(1).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>${p.m[civ][0]>3?`<span class="note">and ${p.m[civ][0]-3} more</span>`:''}</article>`).join('')||'<p>No patch notes list this civ yet.</p>';
  $('more').hidden=ps.length<7;$('more').textContent=all?'Show fewer':`Show all ${ps.length} patches`;
- $('pl').innerHTML=[...patches.map(p=>[p.d,p.l,at(p),p.s?'Season '+p.s+' starts':'',p.m[civ]?.[0]||'']),...dlc.slice(0).map(([d,l,u])=>[d,l,u,l=='Launch'?'':'DLC',''])].map(a=>a[1]=='Anniversary (free)'?[a[0],a[1],a[2],'Free civs','']:a).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,l,u,s,n])=>`<tr><td>${fmt(d)}</td><td>${go(u,esc(l))}</td><td>${s}</td><td>${n}</td></tr>`).join('');
+ $('pl').innerHTML=[...patches.map(p=>[p.d,p.l,at(p),p.s?'Season '+p.s+' starts':'',p.m[civ]?.[0]||'']),...dlc.slice(0).map(([d,l,u])=>[d,l,u,l=='Launch'?'':'DLC',''])].map(a=>a[1]=='Anniversary'?[a[0],a[1],a[2],'Free civs','']:a).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,l,u,s,n])=>`<tr><td>${fmt(d)}</td><td>${go(u,esc(l))}</td><td>${s}</td><td>${n}</td></tr>`).join('');
  $('tb').innerHTML=q.reverse().map(r=>`<tr><td>${fmt(r.date)}</td><td>${esc(r.creator)}</td><td>${esc(r.t)}</td><td><a href="https://www.youtube.com/watch?v=${esc(r.video)}" target="_blank" rel="noopener">Watch</a></td></tr>`).join('');
 }
 const id=c=>civs[c].toLowerCase().replace(/[^a-z]+/g,'-');
@@ -122,6 +122,8 @@ $('pick').innerHTML=Object.keys(civs).map(c=>`<button data-c="${c}" title="${esc
 $('pick').onclick=e=>{const b=e.target.closest('button');if(b){location.hash=id(b.dataset.c)}};
 $('who').innerHTML=main.map((c,i)=>`<button data-c="${esc(c)}" aria-pressed="true">${icon(i)}${esc(c)}</button>`).join('');
 $('who').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;off.has(c)?off.delete(c):off.add(c);b.setAttribute('aria-pressed',!off.has(c));hide();chart()};
+$('lines').innerHTML=[['dlc','DLCs','stroke-dasharray="3 2"'],['patch','Patches','']].map(([k,n,a])=>`<button data-k="${k}" aria-pressed="true"><svg viewBox="-8 -8 16 16" aria-hidden="true"><path d="M0,-7V7" stroke="currentColor" stroke-width="2" ${a}/></svg>${n}</button>`).join('');
+$('lines').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;show[k]=!show[k];b.setAttribute('aria-pressed',show[k]);hide();chart()};
 $('zoom').innerHTML=zooms.map(z=>`<button data-z="${z[1]}" aria-pressed="${z[1]==zoom}">${z[0]}</button>`).join('');
 $('zoom').onclick=e=>{const b=e.target.closest('button');if(!b)return;zoom=b.dataset.z;hide();for(const o of $('zoom').children)o.setAttribute('aria-pressed',o==b);chart()};
 $('more').onclick=()=>{all=!all;draw()};
