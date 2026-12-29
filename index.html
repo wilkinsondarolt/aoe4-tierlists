@@ -67,13 +67,13 @@ const shape=[r=>`M${-r},0a${r},${r} 0 1,0 ${2*r},0a${r},${r} 0 1,0 ${-2*r},0`,r=
  r=>{const a=r*.45,b=r*1.25;return `M${-a},${-b}H${a}V${-a}H${b}V${a}H${a}V${b}H${-a}V${a}H${-b}V${-a}H${-a}z`},
  r=>'M'+[0,1,2,3,4,5].map(k=>{const a=k*Math.PI/3;return (r*1.25*Math.cos(a)).toFixed(2)+','+(r*1.25*Math.sin(a)).toFixed(2)}).join('L')+'z',
  r=>{const a=r*.55,b=r*1.2;return `M0,${-a}L${b-a},${-b}L${b},${a-b}L${a},0L${b},${b-a}L${b-a},${b}L0,${a}L${a-b},${b}L${-b},${b-a}L${-a},0L${-b},${a-b}L${a-b},${-b}z`}];
-const odd={'KT TIER':.5,'Needs a change':.5,'B-/C+':2.5};
+const odd={'Lancaster':-.38,'TRUÑAM':4.5,'KT TIER':.5,'Needs a change':.5,'B-/C+':2.5};
 const pos=t=>t in odd?odd[t]:'SABCDEF'.indexOf(t[0])+(t[1]=='+'?-.38:t[1]=='-'?.38:0);
 const fmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00').toLocaleDateString('en-GB',o),my=d=>fmt(d,{month:'long',year:'numeric'});
 const T=d=>+new Date(d+'T12:00');
 
-const zooms=[['All','2021-10-01'],['Since 2024','2024-01-01'],['2026','2026-01-01']],END='2027-01-05';
-let civ='Eng',from=zooms[0][1],all=false;const off=new Set();
+const zooms=[['All','all'],['Since addition','add'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
+let civ='Eng',zoom='all',all=false;const off=new Set();
 const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
 const slot=c=>main.indexOf(c);
 const icon=i=>`<svg viewBox="-8 -8 16 16" aria-hidden="true"><path d="${shape[i](5)}" fill="var(--c${i})"/></svg>`;
@@ -82,23 +82,25 @@ function tip(e,h){const b=$('tip');b.innerHTML=h;b.style.pointerEvents=pin?'auto
 const hide=()=>{pin=false;$('tip').style.visibility='hidden'},soft=()=>{if(!pin)hide()};
 const go=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 function chart(){
+ const from=zoom=='all'?'2021-10-01':zoom=='add'?added[civ]:zoom+'-01-01',to=zoom=='all'||zoom=='add'?END:(+zoom+1)+'-01-01',span=(T(to)-T(from))/2.63e9,step=span<16?1:span<30?3:12;
  const W=Math.max(700,$('plot').clientWidth),L=34,R=14,top=78,rh=46,bot=top+rh*7,sy=bot+62,H=520;
- const x=d=>L+(T(d)-T(from))/(T(END)-T(from))*(W-L-R),y=p=>top+rh*(p+.5),rs=rated(civ).filter(r=>!off.has(r.creator));
+ const x=d=>L+(T(d)-T(from))/(T(to)-T(from))*(W-L-R),y=p=>top+rh*(p+.5),rs=rated(civ).filter(r=>!off.has(r.creator));
  let s='';
  'SABCDEF'.split('').forEach((t,i)=>{s+=`<rect x="${L}" y="${top+rh*i}" width="${W-L-R}" height="${rh}" fill="${i%2?'none':'var(--soft)'}"/><text class="k" x="${L-12}" y="${y(i)+5}" text-anchor="middle" style="font-size:18px">${t}</text>`});
- for(let Y=2021;Y<2027;Y++)for(const m of from>'2025'?['01','04','07','10']:['01']){const d=`${Y}-${m}-01`;if(d>=from)s+=`<path d="M${x(d)},${bot}v6" stroke="var(--mute)"/><text x="${x(d)+3}" y="${bot+17}">${m=='01'?Y:fmt(d,{month:'short'})}</text>`}
+ for(let Y=2021;Y<2027;Y++)for(let m=1;m<13;m+=step){const d=`${Y}-${String(m).padStart(2,'0')}-01`;if(d>=from&&d<to)s+=`<path d="M${x(d)},${bot}v6" stroke="var(--mute)"/><text x="${x(d)+3}" y="${bot+17}">${m==1?Y:fmt(d,{month:'short'})}</text>`}
+ if(added[civ]>=to)s+=`<text class="k" x="${W/2}" y="${top+rh*3.5+5}" text-anchor="middle">Not in the game yet</text>`;
  const ends=[-1e9,-1e9,-1e9,-1e9];
- dlc.forEach(([d,n,u])=>{if(d<from)return;const X=x(d),w=n.length*6.6+10,right=X+w>W-R;const a=right?X-w:X;let r=[3,2,1,0].find(k=>ends[k]<a-4)??0;ends[r]=a+w;const Y=16+r*17;const mine=added[civ]==d;
+ dlc.forEach(([d,n,u])=>{if(d<from||d>=to)return;const X=x(d),w=n.length*6.6+10,right=X+w>W-R;const a=right?X-w:X;let r=[3,2,1,0].find(k=>ends[k]<a-4)??0;ends[r]=a+w;const Y=16+r*17;const mine=added[civ]==d;
   s+=`<path d="M${X},${Y-10}V${bot}" stroke="var(--ink)" stroke-width="${mine?2.5:1}" ${mine?'':'stroke-dasharray="3 3"'} opacity="${mine?1:.55}"/><text class="${mine?'k':''}" x="${right?X-5:X+5}" y="${Y}" text-anchor="${right?'end':'start'}" style="paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink)"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></text>`});
  const mx=Math.max(1,...patches.map(p=>p.m[civ]?.[0]||0));
  s+=`<path d="M${L},${sy+34}H${W-R}" stroke="var(--line)"/><text x="${L}" y="${bot+36}">Patches</text>`;
  let last=-99;
- patches.forEach((p,i)=>{if(p.d<from)return;const n=p.m[civ]?.[0]||0,h=n?6+32*Math.sqrt(n/mx):3,X=x(p.d);
+ patches.forEach((p,i)=>{if(p.d<from||p.d>=to)return;const n=p.m[civ]?.[0]||0,h=n?6+32*Math.sqrt(n/mx):3,X=x(p.d);
   s+=`<g class="pt" data-p="${i}" tabindex="0" role="img" aria-label="${esc(p.l)}, ${fmt(p.d)}, ${n} listed changes"><rect x="${X-6}" y="${sy-10}" width="12" height="46" fill="transparent"/><rect x="${X-2}" y="${sy+34-h}" width="4" height="${h}" rx="1.5" fill="${n?'var(--ink)':'var(--mute)'}"/></g>`;
   if(p.s&&X-last>24){s+=`<text x="${X}" y="${sy+50}" text-anchor="middle">S${p.s}</text>`;last=X}});
  const P=r=>[x(r.date),y(r.p)+(slot(r.creator)>4?0:(slot(r.creator)-2)*4)];
- main.forEach((c,i)=>{const q=rs.filter(r=>r.creator==c),k=q.filter((r,j)=>r.date>=from||q[j+1]?.date>=from);if(k.length>1)s+=`<path clip-path="url(#cp)" d="M${k.map(r=>P(r).join()).join('L')}" fill="none" stroke="var(--c${i})" stroke-width="2" stroke-linejoin="round"/>`});
- const put=[];rs.sort((a,b)=>slot(a.creator)-slot(b.creator)).forEach(r=>{if(r.date<from)return;const i=slot(r.creator);let [X,Y]=P(r);if(i>4)while(put.some(o=>Math.hypot(o[0]-X,o[1]-Y)<14))X-=4;put.push([X,Y]);
+ main.forEach((c,i)=>{const q=rs.filter(r=>r.creator==c),k=q.filter((r,j)=>(r.date>=from||q[j+1]?.date>=from)&&(r.date<to||q[j-1]?.date<to));if(k.length>1)s+=`<path clip-path="url(#cp)" d="M${k.map(r=>P(r).join()).join('L')}" fill="none" stroke="var(--c${i})" stroke-width="2" stroke-linejoin="round"/>`});
+ const put=[];rs.sort((a,b)=>slot(a.creator)-slot(b.creator)).forEach(r=>{if(r.date<from||r.date>=to)return;const i=slot(r.creator);let [X,Y]=P(r);if(i>4){const near=v=>Math.min(14,...put.map(o=>Math.hypot(o[0]-X,o[1]-Y-v)));Y+=[0,-8,8,-14,14].reduce((m,v)=>near(v)>near(m)?v:m)}put.push([X,Y]);
   s+=`<g class="pt" data-n="${r.n}" tabindex="0" role="img" aria-label="${esc(r.creator)}: ${esc(r.t)}, ${fmt(r.date)}" transform="translate(${X},${Y})"><circle r="13" fill="transparent"/><path d="${shape[i](5.5)}" fill="var(--c${i})" stroke="var(--bg)" stroke-width="2" paint-order="stroke"/></g>`});
  $('plot').innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMin" role="group" aria-label="Tier ratings of ${esc(civs[civ])} over time"><clipPath id="cp"><rect x="${L}" y="0" width="${W-L-R}" height="${H}"/></clipPath>${s}</svg>`;
  for(const g of $('plot').querySelectorAll('.pt')){const show=e=>{if(g.dataset.p){const p=patches[g.dataset.p],m=p.m[civ];tip(e,`<b>${esc(p.l)}</b>${fmt(p.d)}${p.s?' · Season '+p.s+' starts':''}<i>${m?`${m[0]} listed for ${esc(civs[civ])}: ${esc(m[1])}`:'No section for this civ in the notes'}</i>${go(p.u,'Open the official patch notes')}`)}else{const r=rs.find(r=>r.n==g.dataset.n);tip(e,`<b>${esc(r.creator)}: ${esc(r.t)}</b>${fmt(r.date)}${r.note?`<i>${esc(r.note)}</i>`:''}<i>${go('https://www.youtube.com/watch?v='+r.video,'Watch the video')}</i>`)}};
@@ -122,8 +124,8 @@ $('pick').innerHTML=Object.keys(civs).map(c=>`<button data-c="${c}" title="${esc
 $('pick').onclick=e=>{const b=e.target.closest('button');if(b){location.hash=id(b.dataset.c)}};
 $('who').innerHTML=main.map((c,i)=>`<button data-c="${esc(c)}" aria-pressed="true">${icon(i)}${esc(c)}</button>`).join('');
 $('who').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;off.has(c)?off.delete(c):off.add(c);b.setAttribute('aria-pressed',!off.has(c));hide();chart()};
-$('zoom').innerHTML=zooms.map(z=>`<button data-z="${z[1]}" aria-pressed="${z[1]==from}">${z[0]}</button>`).join('');
-$('zoom').onclick=e=>{const b=e.target.closest('button');if(!b)return;from=b.dataset.z;for(const o of $('zoom').children)o.setAttribute('aria-pressed',o==b);chart()};
+$('zoom').innerHTML=zooms.map(z=>`<button data-z="${z[1]}" aria-pressed="${z[1]==zoom}">${z[0]}</button>`).join('');
+$('zoom').onclick=e=>{const b=e.target.closest('button');if(!b)return;zoom=b.dataset.z;hide();for(const o of $('zoom').children)o.setAttribute('aria-pressed',o==b);chart()};
 $('more').onclick=()=>{all=!all;draw()};
 addEventListener('hashchange',route);addEventListener('click',e=>{if(!$('tip').contains(e.target))hide()});addEventListener('keydown',e=>{if(e.key=='Escape')hide()});addEventListener('scroll',hide,{passive:true});
 route();let pw=0;new ResizeObserver(()=>{const w=$('plot').clientWidth;if(w!=pw){pw=w;chart()}}).observe($('plot'));
