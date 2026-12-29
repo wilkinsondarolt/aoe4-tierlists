@@ -40,7 +40,7 @@ section{padding-block:32px}section.s{background:var(--soft)}
 #pat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px 32px;margin-top:16px}
 #pat h3{margin:0;font-size:17px}#pat ul{margin:4px 0;padding-left:18px;font-size:15px}#pat ul ul{margin:0;list-style:circle}
 .more{min-height:44px;padding:4px 18px;border:1px solid var(--ink)!important;border-radius:22px;margin-top:18px}
-table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line)}#tb td:nth-child(3){font-weight:700}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line)}#tb td{vertical-align:top;padding-right:16px}#tb td:first-child{white-space:nowrap}#tb td:nth-child(3){font-weight:700}
 @media(max-width:900px){#pick{display:flex;overflow-x:auto}#pick button{flex:0 0 auto;min-width:74px}}
 @media(max-width:600px){#hero img{width:84px}#hero .w{gap:14px;align-items:flex-start}table{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -52,11 +52,11 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 <div class="scroll" id="plot"></div>
 </div>
 <section class="s" style="margin-top:24px"><div class="w"><h2 id="ph"></h2><div id="pat"></div><button class="more" id="more">Show all patches</button></div></section>
-<section><div class="w"><h2>Every rating</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Creator</th><th>Tier</th><th>Video</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
+<section><div class="w"><h2>Every rating</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Creator</th><th>Tier</th><th>Why</th><th>Video</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
 <section class="s"><div class="w"><h2>Every patch and DLC</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Release</th><th>Type</th><th>Entries</th></tr></thead><tbody id="pl"></tbody></table></div></div></section>
 <footer class="w note" style="padding-block:20px"><a href="https://github.com/wilkinsondarolt/aoe4-tierlists" target="_blank" rel="noopener">GitHub</a> · Flags © Microsoft</footer>
 </main><div id="tip" role="status"></div>
-<script src="data.js?v=78e6240f95"></script>
+<script src="data.js?v=de76e212f0"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const {civs,patches,added}=DATA,dlc=DATA.dlc.map(x=>[x.d,x.l,x.u]);
@@ -106,7 +106,7 @@ function chart(){
  rs.sort((a,b)=>slot(a.creator)-slot(b.creator)).forEach(r=>{if(r.date<from||r.date>=to)return;const i=slot(r.creator);const [X,Y]=P(r);
   s+=`<g class="pt" data-n="${r.n}" tabindex="0" role="img" aria-label="${esc(r.creator)}: ${esc(r.t)}, ${fmt(r.date)}" transform="translate(${X},${Y})"><circle r="13" fill="transparent"/><path d="${shape[i](5.5)}" fill="var(--c${i})" stroke="var(--bg)" stroke-width="2" paint-order="stroke"/></g>`});
  $('plot').innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMin" role="group" aria-label="Tier ratings of ${esc(civs[civ])} over time"><clipPath id="cp"><rect x="${L}" y="0" width="${W-L-R}" height="${H}"/></clipPath>${s}</svg>`;
- for(const g of $('plot').querySelectorAll('.pt')){const show=e=>{if(g.dataset.p){const p=patches[g.dataset.p],m=p.m[civ];tip(e,`<b>${esc(p.l)}</b>${fmt(p.d)}${p.s?' · Season '+p.s+' starts':''}<i>${m?`${m[0]} listed for ${esc(civs[civ])}: ${esc([...m[1][0],m[1][1]].join(': '))}`:'No section for this civ in the notes'}</i>${go(at(p),'Open the official patch notes')}`)}else{const r=rs.find(r=>r.n==g.dataset.n);tip(e,`<b>${esc(r.creator)}: ${esc(r.t)}</b>${fmt(r.date)}<i>${go(yt(r),'Watch the video')}</i>`)}};
+ for(const g of $('plot').querySelectorAll('.pt')){const show=e=>{if(g.dataset.p){const p=patches[g.dataset.p],m=p.m[civ];tip(e,`<b>${esc(p.l)}</b>${fmt(p.d)}${p.s?' · Season '+p.s+' starts':''}<i>${m?`${m[0]} listed for ${esc(civs[civ])}: ${esc([...m[1][0],m[1][1]].join(': '))}`:'No section for this civ in the notes'}</i>${go(at(p),'Open the official patch notes')}`)}else{const r=rs.find(r=>r.n==g.dataset.n);tip(e,`<b>${esc(r.creator)}: ${esc(r.t)}</b>${fmt(r.date)}${r.why?.[civ]?`<i>${esc(r.why[civ])}</i>`:''}<i>${go(yt(r),'Watch the video')}</i>`)}};
   g.onpointerenter=g.onfocus=e=>{if(!pin)show(e)};g.onpointerleave=g.onblur=soft;g.onclick=e=>{e.stopPropagation();pin=true;show(e)};g.onkeydown=e=>{if(e.key=='Enter'){pin=true;show(e);$('tip').querySelector('a').focus()}}}
 }
 function draw(){
@@ -119,7 +119,7 @@ function draw(){
  $('pat').innerHTML=(all?ps:ps.slice(0,6)).map(p=>`<article><h3><a href="${esc(at(p))}" target="_blank" rel="noopener">${esc(p.l)}</a>, ${fmt(p.d)}</h3><ul>${chg(p.m[civ].slice(1))}</ul>${p.m[civ][0]>3?`<span class="note">and ${p.m[civ][0]-3} more</span>`:''}</article>`).join('')||'<p>No patch notes list this civ yet.</p>';
  $('more').hidden=ps.length<7;$('more').textContent=all?'Show fewer':`Show all ${ps.length} patches`;
  $('pl').innerHTML=[...patches.map(p=>[p.d,p.l,at(p),p.s?'Season '+p.s+' starts':'',p.m[civ]?.[0]||'']),...dlc.slice(0).map(([d,l,u])=>[d,l,u,l=='Launch'?'':'DLC',''])].map(a=>a[1]=='Anniversary'?[a[0],a[1],a[2],'Free civs','']:a).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,l,u,s,n])=>`<tr><td>${fmt(d)}</td><td>${go(u,esc(l))}</td><td>${s}</td><td>${n}</td></tr>`).join('');
- $('tb').innerHTML=q.reverse().map(r=>`<tr><td>${fmt(r.date)}</td><td>${esc(r.creator)}</td><td>${esc(r.t)}</td><td><a href="${yt(r)}" target="_blank" rel="noopener">Watch</a></td></tr>`).join('');
+ $('tb').innerHTML=q.reverse().map(r=>`<tr><td>${fmt(r.date)}</td><td>${esc(r.creator)}</td><td>${esc(r.t)}</td><td>${esc(r.why?.[civ]||'')}</td><td><a href="${yt(r)}" target="_blank" rel="noopener">Watch</a></td></tr>`).join('');
 }
 const id=c=>civs[c].toLowerCase().replace(/[^a-z]+/g,'-');
 const route=()=>{civ=Object.keys(civs).find(c=>'#'+id(c)==location.hash)||'Eng';hide();draw()};

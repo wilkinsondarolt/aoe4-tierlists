@@ -13,6 +13,12 @@
       "Chinese": 485,
       "Delhi Sultanate": 34
     },
+    "notes": {
+      "Delhi Sultanate": "Takes way too long to get everything going. Monster late game, but pretty awful before that.",
+      "French": "The economy is just too good, and they're super strong late.",
+      "Rus": "Loads of potential, and that gold from the hunting cabins is super strong.",
+      "English": "Safer start thanks to the Council Hall, and it's easy to adapt to whatever shows up."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -62,6 +68,15 @@
       "Delhi Sultanate": 277,
       "Holy Roman Empire": 315,
       "Chinese": 315
+    },
+    "notes": {
+      "Mongols": "No bad matchups at all, and it even counters French.",
+      "French": "Great, but can't sit level with Mongols. English and Abbasid can be rough matchups.",
+      "Abbasid Dynasty": "Pretty clearly the third best in the game right now.",
+      "English": "Maybe the very best on a few maps, but only a few. Matchups are neither great nor bad.",
+      "Rus": "Weaker than the ones above, though it holds up into French and English.",
+      "Holy Roman Empire": "So much of it revolves around relics, and that's tricky to make work.",
+      "Chinese": "The boom's nice, but it's way too hard to pull off."
     },
     "tiers": [
       {
@@ -113,6 +128,16 @@
       "English": 1323,
       "Abbasid Dynasty": 877
     },
+    "notes": {
+      "Mongols": "Total no-brainer, with the strongest landmarks in the game and barely a weakness outside walled, campable maps.",
+      "Rus": "Went eight and zero barely knowing the plan. Fast castle into horse archers is brutal to play against.",
+      "Chinese": "Let them boom and you've probably lost. Only the maps hold them back, since they really want walls.",
+      "French": "Nothing amazing, nothing bad. Just a balanced pick you can do anything with, though they've fallen off a bit.",
+      "Delhi Sultanate": "Super buggy right now, but actually quite good. Should climb once that gets fixed.",
+      "Abbasid Dynasty": "Just not good, sadly, especially with the springald nerf killing their timings. Great voice lines though.",
+      "Holy Roman Empire": "Feels like something's missing and you're always a bit behind, even if they're great on Boulder Bay.",
+      "English": "Bad straight up, and knows people will disagree. The ram nerfs hurt, and water is terrible."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -154,6 +179,7 @@
     "creator": "Aussie_Drongo",
     "video": "https://www.youtube.com/watch?v=qqDvF63UgWo",
     "timestamps": {},
+    "notes": {},
     "tiers": [
       {
         "tier": "S",
@@ -190,6 +216,7 @@
     "creator": "Aussie_Drongo",
     "video": "https://www.youtube.com/watch?v=dvRtBA1CaXc",
     "timestamps": {},
+    "notes": {},
     "tiers": [
       {
         "tier": "S+",
@@ -240,6 +267,16 @@
       "Abbasid Dynasty": 361,
       "Delhi Sultanate": 1287
     },
+    "notes": {
+      "English": "A really good player choking your resources is super hard to stop, but a failed push loses it.",
+      "Mongols": "Nerfs barely did anything. Tower rush and double stone are still there on open maps.",
+      "Abbasid Dynasty": "No buffs last patch, and teching up is painfully slow, so booming leaves you wide open.",
+      "Chinese": "Song Dynasty with Zhuge Nu changed everything, and late game they're probably unbeatable.",
+      "Rus": "Horse archers and scouts got hit hard. People are still playing it wrong, so it could climb.",
+      "Holy Roman Empire": "Chapel eco lets you swarm in Feudal, and once relics come in the gold is insane.",
+      "Delhi Sultanate": "Bug fixes made it great on hybrid maps, but on land you're always starving for resources.",
+      "French": "Pro scouts nerf was a big slap, so now you kind of have to be aggressive."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -285,6 +322,16 @@
       "Chinese": 215,
       "Holy Roman Empire": 95
     },
+    "notes": {
+      "Holy Roman Empire": "Weak Feudal on open maps, and with mangonels nerfed it's got nothing to kill ranged units with.",
+      "Chinese": "Meta's all Feudal aggression and it can't do that well. Open maps are rough.",
+      "Abbasid Dynasty": "Still nice to fast expand, but the nerfs killed those quick Castle mangonel attacks.",
+      "Rus": "Still amazing with that boar pressure, though people are figuring out how to defend it.",
+      "Delhi Sultanate": "Maybe a top two Feudal civ, but the Imperial is god awful and games keep getting longer.",
+      "Mongols": "Nerfed again and again, but it works in every age. Easily the best designed civ.",
+      "English": "Strong in every age, and the mangonel nerf means it can finally sit back in Castle too.",
+      "French": "Imperial's nothing special, but knights deny food so well you're usually way ahead by then."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -326,6 +373,7 @@
     "creator": "Aussie_Drongo",
     "video": "https://www.youtube.com/watch?v=FNz6K1h60dg",
     "timestamps": {},
+    "notes": {},
     "tiers": [
       {
         "tier": "S",
@@ -376,6 +424,16 @@
       "English": 182,
       "Mongols": 122
     },
+    "notes": {
+      "Holy Roman Empire": "A level above everyone at top play. Castle and Imperial timings got even better as rivals were nerfed.",
+      "Mongols": "Barely anyone plays them now. Over-nerfed while others got buffs that shut down the old tower rushes.",
+      "English": "HRE and Delhi counter them so hard it's nearly a free win, and they're awful on water maps.",
+      "Delhi Sultanate": "Still super powerful and picked all the time, even if China and HRE are real problems.",
+      "Chinese": "Probably the best they've ever been. Get to late game and the spearmen and fire lancer spam is insane.",
+      "Rus": "Not bad, just there. Good on some water maps, but there's nothing they're really great at.",
+      "French": "Chivalry got nerfed, but people know them so well and now just go longer Feudal off two TCs.",
+      "Abbasid Dynasty": "Play them on any map, and they're kings of the cheap no-gold units everyone's spamming right now."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -425,6 +483,16 @@
       "Delhi Sultanate": 1257,
       "English": 753,
       "Mongols": 1027
+    },
+    "notes": {
+      "French": "Best pick for this ladder pool, great almost everywhere except maps like Hill and Dale.",
+      "Rus": "Good on every map with no real counters, just not quite as good as French right now.",
+      "Chinese": "Pretty good on every map and can beat anyone if played right, just ranked lower for this pool.",
+      "Holy Roman Empire": "Great ladder civ and even better on water, though China can be tricky.",
+      "Abbasid Dynasty": "Middle of the pack and not great on a lot of maps, though not that bad.",
+      "English": "Playable on every map, but has some terrible matchups, especially into Delhi.",
+      "Mongols": "Can't find a good matchup for them, and tower rushes get dealt with many ways.",
+      "Delhi Sultanate": "Long 2TC games and a weaker ram take away what it did best, punishing people for being greedy."
     },
     "tiers": [
       {
@@ -478,6 +546,18 @@
       "Delhi Sultanate": 488,
       "English": 371
     },
+    "notes": {
+      "Rus": "No real weaknesses, can all in or go macro, and the patch even buffed it indirectly.",
+      "Abbasid Dynasty": "Cheaper villagers keep you ahead on town centers. Only Rus having the edge holds it back.",
+      "Malians": "So much free gold and food from cows and toll outposts, plus strong units. Nerfs likely coming.",
+      "English": "Not bad, just too slow for this meta. Way better on water than on land.",
+      "Holy Roman Empire": "A personal favourite, but the relic nerf hit hard and aggressive civs can still deny you.",
+      "Delhi Sultanate": "Fallen off quite a bit: elephant push is weaker and cheaper upgrades make free ones worth less.",
+      "French": "Great in Feudal, but falls off hard in Imperial and you always know what's coming.",
+      "Mongols": "Tower rushing's kind of gone, and Malians can snipe your builder with javelins.",
+      "Chinese": "Really good if you survive Feudal, but open maps can choke your food early.",
+      "Ottomans": "Lots of potential once you stop rushing military schools and time the free units right."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -526,6 +606,18 @@
       "French": 352,
       "Rus": 423,
       "Malians": 99
+    },
+    "notes": {
+      "Malians": "Worst win rate by far, and pros agree. Struggles against armor, and poison arrows are bugged.",
+      "Holy Roman Empire": "Really good, especially on water-heavy map pools, just not quite on China's level.",
+      "Delhi Sultanate": "Nothing changed for it, but the TC nerf made it better since it rarely goes fast 2TC.",
+      "Mongols": "Kind of back after being trash. The TC nerf helped, and it's really good on open maps.",
+      "French": "Not bad, but you have to outplay the other guy, and it's awful on hybrid maps.",
+      "Rus": "Was broken, now a bit underwhelming after plenty of nerfs, like losing gold bounty from sheep.",
+      "Abbasid Dynasty": "The TC nerf definitely hurt and you can feel it, but it's still very good.",
+      "English": "Improved quite a bit and can really pressure anyone relying on a second TC.",
+      "Ottomans": "Took people a while to learn the timings, but the one-base mass aggression is really strong now.",
+      "Chinese": "Number one and it's not even close. No bad matchups and it can finally fight in Feudal."
     },
     "tiers": [
       {
@@ -576,6 +668,18 @@
       "French": 421,
       "Rus": 342
     },
+    "notes": {
+      "Chinese": "Nothing changed, still the best by far. Only a couple of maps are so-so.",
+      "English": "Getting the second TC is way easier now, and nobody touches them late game.",
+      "Mongols": "Not OP, but there's no bad map for them and nothing really counters them.",
+      "Holy Roman Empire": "Safe pick you can play early or late on any map. Just dodge Malians.",
+      "Rus": "Too many nerfs landed at once and hit them hard. They just feel off now.",
+      "French": "It's mostly the map pool holding them down. They'd sit a tier higher with better maps.",
+      "Malians": "The Farimba rush looks really strong and wrecks HRE, but it turned out beatable.",
+      "Delhi Sultanate": "Honestly can't remember losing with them lately. Expects people to argue with this one.",
+      "Ottomans": "Strong, but it's kind of a one-trick mass archer build, which makes them predictable.",
+      "Abbasid Dynasty": "Play anywhere and do fine, though they're maybe a bit slow and can get out-boomed."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -619,6 +723,7 @@
     "creator": "Aussie_Drongo",
     "video": "https://www.youtube.com/watch?v=SNwJU9II60M",
     "timestamps": {},
+    "notes": {},
     "tiers": [
       {
         "tier": "S",
@@ -667,6 +772,18 @@
       "Malians": 625,
       "Rus": 347,
       "French": 433
+    },
+    "notes": {
+      "Delhi Sultanate": "Might be the strongest around right now. Fights in Feudal fine even with the scholar healing nerf.",
+      "English": "No surprise here. Works on water, camp and open maps, with several ways to play it.",
+      "Ottomans": "Favoured into both Delhi and English, and on hybrid maps military school barracks snowballs into an auto win.",
+      "Rus": "Super map dependent, and apart from Boulder Bay and Water Holes this map pool is bad for them.",
+      "French": "Looks great on paper, but playing it just isn't it. Awful on water and short on eco bonuses.",
+      "Mongols": "Not one of the best anymore, but it can still trade and tower rush. Ottoman is the one bad matchup.",
+      "Malians": "Not fully sure yet. Pro scouts are nasty but take loads of APM, the classic Farimba still works on ladder.",
+      "Abbasid Dynasty": "Worst win rates around, maybe it just kicks in too late, but honestly not as bad as the stats say.",
+      "Chinese": "Great ladder pick that plays all sorts of ways, like spamming Zhuge Nu, and nothing really counters it.",
+      "Holy Roman Empire": "2TC is pretty strong, it's good on water and nothing hard counters it. Not the very top though."
     },
     "tiers": [
       {
@@ -722,6 +839,18 @@
       "Abbasid Dynasty": 569,
       "French": 131
     },
+    "notes": {
+      "English": "Playable on every map, hard to attack into and great in this Feudal aggression meta.",
+      "French": "Still one of the weakest, though faster villagers should help a lot. Go at least 2TC.",
+      "Malians": "Incredibly hard to play against. Great all-ins, strong scouts and even decent on water.",
+      "Delhi Sultanate": "Beats English badly and it's one of the strongest in Feudal, which is exactly the meta.",
+      "Ottomans": "Very strong, just not quite with the top ones now that people are figuring it out.",
+      "Mongols": "Very matchup and map dependent, and other civs sort of do the aggression and trade better.",
+      "Rus": "Super map dependent, but where it's good it's very good, especially in this map pool.",
+      "Abbasid Dynasty": "Lots of styles, but booming and trading take time and depend a lot on the map.",
+      "Chinese": "Good on plenty of these maps, but its usual 2TC into castle style doesn't fit the meta.",
+      "Holy Roman Empire": "Not played much on land, but it's decent to great on most maps in the pool."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -775,6 +904,18 @@
       "Abbasid Dynasty": 507,
       "French": 150,
       "Mongols": 1054
+    },
+    "notes": {
+      "French": "Moving up with faster villagers and a 2TC trade build, but still sucks on water.",
+      "English": "Not unstoppable, it just has no bad matchups apart from Delhi.",
+      "Ottomans": "Works against anyone, dead simple to play, and there's still stuff nobody's explored.",
+      "Abbasid Dynasty": "The meta is nonstop fighting and it's just not good at that. Military wing might change things.",
+      "Chinese": "Great on water and hybrid, and the Zhuge Nu build lets it fight fine on land now.",
+      "Holy Roman Empire": "Great on water and hybrid, strong 2TC on land, and Malians is about the only bad matchup.",
+      "Malians": "Best by a mile. Broken scouts, cows and passive gold, no weakness. Surely getting nerfed soon.",
+      "Mongols": "Lost every game with it lately, and checking recent tournaments, almost nobody else plays it.",
+      "Delhi Sultanate": "Either broken or awful depending on the opponent, no middle ground. Picking it is like minesweeper.",
+      "Rus": "Kremlin's really strong, its free units let you skip making an army, and it can fight in Feudal."
     },
     "tiers": [
       {
@@ -830,6 +971,18 @@
       "Ottomans": 367,
       "Abbasid Dynasty": 65
     },
+    "notes": {
+      "Abbasid Dynasty": "It sucks. The meta's all aggression now and way too fast for it on open maps.",
+      "Malians": "Still probably the best. Scouts are busted and it gets banned constantly, though people are adapting.",
+      "Rus": "Kremlin shuts down wood harassment, so you only need to guard your food. Nearly top tier.",
+      "Ottomans": "Perfectly playable, but so predictable, and the Feudal fighting meta favors civs it can't handle.",
+      "Mongols": "Lots of options, but way harder to play than Ottomans. One mistake and you're dead.",
+      "Holy Roman Empire": "Still good on any map, but the top civs counter it and they're really popular.",
+      "Delhi Sultanate": "Fallen off. The top civs beat it and you always know exactly what it's going to do.",
+      "Chinese": "Not bad on open maps anymore. Barbican helps against all the aggression and Imperial's broken.",
+      "English": "Still all-around good with few counters, but the economy ramps too slowly to finish games.",
+      "French": "Pros are suddenly first picking it, helped by knights finally two-shotting villagers after a bug fix."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -883,6 +1036,18 @@
       "Ottomans": 975,
       "Mongols": 493,
       "Delhi Sultanate": 710
+    },
+    "notes": {
+      "Chinese": "Seemed amazing for a bit, but now that everyone's learned it, it's just good and playable.",
+      "Abbasid Dynasty": "Competitive again after looking like the worst, and it really counters trade.",
+      "English": "Pretty good now with the new deer opening and non-stop one TC pressure.",
+      "French": "Huge comeback. Faster villagers and early knights while going 2TC is really nice.",
+      "Holy Roman Empire": "Free win on some maps and a monster 2TC economy on closed ones. Just edges out French.",
+      "Mongols": "Barely anyone picks it, but it's been getting incredible results lately, especially on trade maps.",
+      "Rus": "Best civ right now. Early militia and knight pressure into an economy nobody can keep up with.",
+      "Delhi Sultanate": "Hurts to do it, but it's the worst. Gets crushed in almost every matchup.",
+      "Malians": "Really close to Rus, but it'd probably lose that head-to-head.",
+      "Ottomans": "Small comeback with a fast castle into relics against boomers, still rough against aggression."
     },
     "tiers": [
       {
@@ -938,6 +1103,18 @@
       "Mongols": 304,
       "Delhi Sultanate": 519
     },
+    "notes": {
+      "Chinese": "Hasn't really changed. Grenadiers are great but pricey, and very late Imperial rarely happens.",
+      "Abbasid Dynasty": "Ghulams help a lot now, going up fast and defending with them, especially against Delhi.",
+      "English": "Slipped a tiny bit, mostly from Delhi's ghazi raiders and longer range sipahi.",
+      "French": "Practically unchanged, and still really enjoying it.",
+      "Holy Roman Empire": "Matchups into Delhi and Ottoman got worse, but it still works on most maps.",
+      "Mongols": "Feels exactly the same: Keshik add some Feudal pressure, but trade is totally unviable.",
+      "Rus": "Barely got nerfed, with the same great eco and nasty timing push.",
+      "Delhi Sultanate": "Ghazi raiders help a bit, but the sacred site nerf really hurts. Still one of the worst.",
+      "Malians": "That free gold from pit mines is silly, though the Feudal nerf does show.",
+      "Ottomans": "Pressure with sipahi into fast castle is the right way to play, and few civs can handle it."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -987,6 +1164,18 @@
       "Ottomans": 1056,
       "Delhi Sultanate": 753
     },
+    "notes": {
+      "Rus": "Took over once Malians got gutted. The Kremlin is crazy strong and it's great late.",
+      "Holy Roman Empire": "Good all around, can castle rush or 2TC, and no matchup is really bad.",
+      "English": "Great into some, but French and Rus absolutely demolish it.",
+      "French": "The villager lead just keeps growing, and one knight makes it so easy to kill workers.",
+      "Malians": "Nerfed hard, so average players got exposed. Still very, very strong if you really know it.",
+      "Abbasid Dynasty": "Quite strong if you like defending and going 2TC or 3TC, but there's almost no aggression.",
+      "Delhi Sultanate": "Totally one dimensional, people figured it out, and the French and Rus matchups feel awful.",
+      "Ottomans": "Sipahi are much better now, but it still doesn't feel strong. Really wants an Imperial buff.",
+      "Chinese": "Easily the best late game, but it's very spawn dependent.",
+      "Mongols": "Feels way better and can actually fight in Feudal, but tower rushing is basically dead."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1035,6 +1224,18 @@
       "Chinese": 181,
       "Abbasid Dynasty": 181,
       "Mongols": 485
+    },
+    "notes": {
+      "Ottomans": "Easily one of the best now. The sipahi range change is huge and they're everywhere with crazy win rates.",
+      "Chinese": "Fallen way out of the meta, with basically no good ladder map and others booming better.",
+      "Abbasid Dynasty": "Barely changed while others got buffs, so there's really nothing better about it now.",
+      "Delhi Sultanate": "Ghazis are amazing now: ball them up, keep pressuring and heal. Hardly any bad matchups left.",
+      "French": "Okay, but worse than it looked early season, with far too many counters like Ottomans.",
+      "English": "Doesn't clearly beat anything or lose to anything, mostly coin flips. Fine, and always will be.",
+      "Holy Roman Empire": "Hardly changed, just a bit worse because matchups like Delhi got much harder.",
+      "Mongols": "Huge letdown and the worst civ around. The knight replacement is awful and loses to everything.",
+      "Rus": "Still the best, by even more now that Mali, its only real rival, got nerfed.",
+      "Malians": "Still good, but the cow food and scout nerfs really show, so early pressure is gone."
     },
     "tiers": [
       {
@@ -1090,6 +1291,18 @@
       "Ottomans": 125,
       "Delhi Sultanate": 16
     },
+    "notes": {
+      "Delhi Sultanate": "Got absolutely gutted. Pricier keeps, less sacred site gold, no boiling oil. Sad, it's a favourite.",
+      "Ottomans": "Feudal sipahi archer all-in is still great, but Imperial just feels bad.",
+      "Rus": "The nerf didn't really change anything, it's so comfy with the Kremlin and a near free second TC.",
+      "Abbasid Dynasty": "Been playing loads of it and barely remembers losing. The military wing style works.",
+      "Mongols": "Not as bad as everyone thought, and the massive keep nerf is good news for it.",
+      "Chinese": "Good on a lot of maps with a tiny buff, but you've got to be pretty good at playing it.",
+      "French": "The keep nerf might even help, the unit discounts stay and knights can now dive enemy keeps.",
+      "English": "Not as broken as people think. It's really slow, and French and Rus knights counter it completely.",
+      "Holy Roman Empire": "Pricier keeps make its cheap emplacements and bombard towers even more valuable.",
+      "Malians": "Not sure where it goes. People are still figuring it out, but played well the economy is huge."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1144,6 +1357,18 @@
       "Mongols": 1110,
       "Ottomans": 807
     },
+    "notes": {
+      "Rus": "In a league of their own thanks to the Kremlin, which is near impossible to harass. Needs a nerf.",
+      "French": "Didn't get worse, just not as good as Rus, and harder to play.",
+      "Abbasid Dynasty": "Really, really strong. Composite bows are insane, and only Rus keeps them from the top.",
+      "Malians": "A favourite to play and watch, with so many different strategies to pick from.",
+      "Chinese": "No glaring weaknesses and an insane Imperial, though they burn through food super fast.",
+      "English": "Not bad once rolling, but 2TC barely works in any matchup and it's all very predictable.",
+      "Delhi Sultanate": "Not that bad anymore. More mobile, and the 2TC eco feels pretty good.",
+      "Ottomans": "Great in Feudal then falls apart, relying way too much on military schools.",
+      "Mongols": "Sneaking up, with lots of early pressure and trade behind it. Could climb further.",
+      "Holy Roman Empire": "Just not feeling them anymore. Very predictable and defensive, nothing special."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1192,6 +1417,18 @@
       "Delhi Sultanate": 238,
       "English": 395,
       "Ottomans": 50
+    },
+    "notes": {
+      "Ottomans": "Still very good on hybrid maps, but on land it's gotten pretty weak lately.",
+      "Abbasid Dynasty": "The mass archer build is getting crazy strong, and it's really hard to pressure.",
+      "Chinese": "No real bad matchups. If someone's really good with it, it might be the best there is.",
+      "Delhi Sultanate": "Probably the worst in the meta. The new scholar build doesn't work and nearly every matchup is bad.",
+      "French": "Crushes on ladder, but top players defend the early raids and you fall behind.",
+      "English": "Looks horrible now with no good matchups, though it's usually ahead if it survives to Imperial.",
+      "Holy Roman Empire": "Same strengths as before. Top players turtle with it, become untouchable and get way ahead.",
+      "Mongols": "Better than expected in Feudal, but depends heavily on the map and falls off after Castle.",
+      "Rus": "Still the best civ in the game by quite a distance.",
+      "Malians": "Gotten much worse with the Farimba build gone, and lots of civs out-boom the cows."
     },
     "tiers": [
       {
@@ -1242,6 +1479,18 @@
       "French": 459,
       "Holy Roman Empire": 305
     },
+    "notes": {
+      "Rus": "Still the best. Great on every map and banned in every tournament.",
+      "Mongols": "Climbing lately as people get good with the trade, which makes it really annoying to face.",
+      "Abbasid Dynasty": "People started playing them really aggressively off military wing, and the Castle archers are broken.",
+      "English": "Very slow on land, and there are more knight civs now that it usually can't handle.",
+      "Malians": "Still strong, but getting beaten more and more, so it might drop soon.",
+      "Chinese": "Strong economy, good on every map and broken late game. What's not to love?",
+      "Holy Roman Empire": "Okay but nothing amazing. It's the only one that still can't fight in Feudal.",
+      "Delhi Sultanate": "Very strong Feudal pressure, though the late game barely exists and some matchups are rough.",
+      "Ottomans": "Getting played more and doing better than before, just not winning loads yet. Could move up.",
+      "French": "Gone down a bit, since lots of the popular civs do fine or better against it."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1285,6 +1534,18 @@
       "Chinese": 175,
       "English": 317,
       "French": 258
+    },
+    "notes": {
+      "Ottomans": "Right in the middle: beats China and HRE with fast castle, suffers into Rus, English, Delhi.",
+      "Abbasid Dynasty": "Pretty decent, especially into the three most meta picks, Mongols, Rus and Mali.",
+      "Chinese": "Gets wrecked by trade civs on land, though it's the best on water.",
+      "Delhi Sultanate": "Everyone in the tournament picked it, it counters Mongols and Mali, and the buffed ghazi helps.",
+      "French": "Worst in the game right now, with about one good matchup. Water and hybrid don't help.",
+      "English": "No really terrible matchups, but no great ones on land. Water and hybrid are its thing.",
+      "Holy Roman Empire": "Great on water and good on hybrid, but Mali and Rus are basically free losses on land.",
+      "Mongols": "Turned out really good in the tournament. Way the best on hybrid, great where trade works.",
+      "Rus": "Best early economy, nasty militia pushes and great late stuff. Just a bit above everyone.",
+      "Malians": "Barely loses to anything on land, and some matchups are basically impossible to lose."
     },
     "tiers": [
       {
@@ -1339,6 +1600,18 @@
       "French": 464,
       "English": 362,
       "Holy Roman Empire": 238
+    },
+    "notes": {
+      "Mongols": "Gets banned for a reason. On the maps it's good on, especially with trade, you need an answer.",
+      "Rus": "Best civ by far, broken on land and water, and banned in almost every tournament game.",
+      "Holy Roman Empire": "Sad, because loves it, but people figured out how to counter it and it's barely used.",
+      "Ottomans": "Went up a lot. So many ways to play it, great on hybrid and land, just not OP like Rus.",
+      "English": "Just too slow for the current meta, and it's not even good on hybrid maps anymore.",
+      "French": "Still aggressive and easy to lose to, and that Red Palace late game is crazy now.",
+      "Chinese": "Kind of vanished from land maps in the tournament, but still pretty strong with lots going for it.",
+      "Abbasid Dynasty": "No real counters. The biggest weakness is you, pulling off 2TC or 3TC without taking damage.",
+      "Malians": "Good, but the hype's too much. People keep finding counters and exploiting the weaknesses.",
+      "Delhi Sultanate": "Probably the best feudal civ on open maps, but there just aren't many maps where you can play it."
     },
     "tiers": [
       {
@@ -1400,6 +1673,24 @@
       "Japanese": 748,
       "Order of the Dragon": 906
     },
+    "notes": {
+      "Chinese": "Second town center got hit, and the new slow civs look like tough matchups for a boomer.",
+      "Abbasid Dynasty": "Not much changed. Early military wing pressure still really hurts many of the new civs.",
+      "English": "Up a bit, since several new civs look like they'll suffer badly against the longbow push.",
+      "French": "Looks much better, because the new civs that like long games hate early pressure.",
+      "Holy Roman Empire": "About the same as before. Should be good into the new ones, but hasn't played them much.",
+      "Mongols": "Still amazing, since most new civs want slow games and really suffer against early aggression.",
+      "Rus": "Still very good into the new stuff, just starting to look a bit behind Mongols and Mali.",
+      "Delhi Sultanate": "Same or slightly better, and Japanese just can't stop it from taking all three sacred sites.",
+      "Malians": "Seems to counter lots of the new civs, so it'll probably run the season alongside Mongols.",
+      "Ottomans": "Best late game, scary Feudal pressure on greedy players, only a bit awkward in between.",
+      "Ayyubids": "Feudal camels are nice, but Mongols open spears on you and a boomy Abbasid probably wins.",
+      "Byzantines": "Super slow, sinking all that stone into cisterns. Might have hidden potential still.",
+      "Japanese": "Huge letdown. Weaker units, no real eco bonus and the shinobi's easy to kill.",
+      "Jeanne d'Arc": "A better French in most matchups, and once Jeanne hits level three it's total madness.",
+      "Order of the Dragon": "Really slow with so few units, so anyone who just spams an army runs it over.",
+      "Zhu Xi's Legacy": "Like a slightly better China, with the quickest fast castle or an easy switch to booming."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1456,6 +1747,14 @@
       "Japanese": 313,
       "Order of the Dragon": 91
     },
+    "notes": {
+      "Order of the Dragon": "Units are really pricey and easy to counter, and the economy falls well short of HRE's.",
+      "Jeanne d'Arc": "That hero is very strong, and pros will squeeze everything out of her.",
+      "Byzantines": "Really strong already, with so many options, and only going up once people learn them.",
+      "Japanese": "Feudal is really weak right now, though Imperial is probably broken.",
+      "Ayyubids": "So many wing options that it'll take months to figure out. Very good on land and water.",
+      "Zhu Xi's Legacy": "Very strong, but people play it just like Chinese, so why not just play Chinese?"
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1506,6 +1805,24 @@
       "French": 280,
       "Byzantines": 1112,
       "Order of the Dragon": 1407
+    },
+    "notes": {
+      "Chinese": "Zhu Xi does nearly everything it does, only better. Still really good on some hybrid maps.",
+      "Abbasid Dynasty": "Weirdly vanished, but it's still pretty good on land against what it beat before.",
+      "English": "Great against Zhu Xi with all those longbows, and some new maps really help.",
+      "French": "Totally overshadowed by Jeanne, who does everything it does but better. Trade nerf hurt too.",
+      "Holy Roman Empire": "Making a small comeback, fine on hybrid maps, but it really suffers on open ones.",
+      "Mongols": "Still the only one that can really trade, and by far the best with one shared pond.",
+      "Rus": "Hard to pressure and the economy goes crazy in Castle, though maybe it's not that broken.",
+      "Delhi Sultanate": "Really strong on land with only a couple of counters, but awful on most hybrid maps.",
+      "Malians": "Dropped quite a bit. New counters showed up and people learned to punish the cow boom.",
+      "Ottomans": "Best late game around, plus brutal pushes before that. Really hard to close out against.",
+      "Ayyubids": "Loves picking it for the super fast Castle and relics, but it has lots of counters.",
+      "Byzantines": "Big letdown. Mercenaries are horrible and slow, and they even nerfed the best thing it had.",
+      "Japanese": "Basically god on hybrid maps, but not much fun to rate on land.",
+      "Jeanne d'Arc": "Completely broken. The melee Jeanne is way too strong, all off one town center.",
+      "Order of the Dragon": "Bad against everything, with a painfully slow economy. The archers are the nice part.",
+      "Zhu Xi's Legacy": "Chinese but way better: cheaper landmarks, free units and practically free farms."
     },
     "tiers": [
       {
@@ -1573,6 +1890,24 @@
       "Abbasid Dynasty": 200,
       "Byzantines": 387
     },
+    "notes": {
+      "Zhu Xi's Legacy": "Song dynasty is busted as hell right now. Can't see a world where it doesn't get nerfed.",
+      "Delhi Sultanate": "Loves it. Probably one of the strongest Feudal civs, and the Ghazi raider pressure is crazy.",
+      "Abbasid Dynasty": "Not bad in any normal league, but after the TC nerf it can't keep up with top-level aggression.",
+      "Mongols": "Just incredibly oppressive on hybrid maps. On land it's only okay.",
+      "Byzantines": "Incredibly strong once it gets going, it's just way too slow setting all that up.",
+      "Chinese": "Better units than Byzantines or Abbasid, but it can't go to farms as cheaply as Zhu Xi.",
+      "Holy Roman Empire": "Still can't fight in Feudal and every good civ has a way to deal with it.",
+      "Jeanne d'Arc": "Fits the aggressive meta and does well on open maps, though it has some counters.",
+      "Malians": "The cow nerf is super small. Still top tier and still played a lot.",
+      "English": "It's all right, with strong longbow maps, but slower than the cavalry civs and easy to harass.",
+      "Ottomans": "Very strong on hybrid and land, with Feudal, castle rush and 2TC builds all working.",
+      "Rus": "Still a top pick, but it's lost its power. There are ways to play against it now.",
+      "French": "The meta suits it, but the civs played on its maps mostly beat it.",
+      "Order of the Dragon": "Probably the favourite to play right now, great win rate and loads of potential.",
+      "Japanese": "A monster on hybrid maps and not great on land, though the castle rush is changing that view.",
+      "Ayyubids": "The biggest question mark. The castle rush is insanely fast but very one-dimensional."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1638,6 +1973,24 @@
       "French": 526,
       "Holy Roman Empire": 754,
       "Abbasid Dynasty": 45
+    },
+    "notes": {
+      "Abbasid Dynasty": "Years of buffs pushed it toward booming, then the TC nerf hit. Even late it didn't feel strong.",
+      "Zhu Xi's Legacy": "Just broken and still not nerfed. Would be permabanned if there was a tournament right now.",
+      "Rus": "Nothing's changed. The Kremlin makes it really hard to pressure, and it can all-in or rush castle.",
+      "Ottomans": "Really, really strong late. Great bombards got buffed and the sipahis shred enemy siege.",
+      "Byzantines": "Scary once it reaches castle unharmed, and people are only now figuring it out. Buffs would send it up.",
+      "Jeanne d'Arc": "Feels like a cozy pick with no real hard counters, though people have learned to play against it.",
+      "French": "Can put a lot of pressure on and has a good late game, but too many bad matchups.",
+      "Delhi Sultanate": "Aggression is everything at the top right now and this does it really well, especially on land.",
+      "Mongols": "Mostly a hybrid map monster, the most banned in the last tournament. On land the market spawn is too random.",
+      "Malians": "People figured out the cow boom into mass sofa. Still good, just not that scary anymore.",
+      "Holy Roman Empire": "Not bad, just feels outdated. Everyone else got new toys and this one's played the same for ages.",
+      "Japanese": "Really strong on hybrid maps, and the castle rush into mounted samurai has it on the way up.",
+      "Ayyubids": "Plays almost identically to Japanese right now. Good on hybrid too, and still pretty unexplored.",
+      "Chinese": "The Zhuge Nu are very strong, but its Feudal is a lot weaker than Zhu Xi's.",
+      "English": "No big strengths or weaknesses, but it can snipe matchups. Probably the best counter to Zhu Xi.",
+      "Order of the Dragon": "Likes it and rates it above HRE, but the early economy needs help and no strategy really clicks."
     },
     "tiers": [
       {
@@ -1710,6 +2063,24 @@
       "Order of the Dragon": 1136,
       "French": 238
     },
+    "notes": {
+      "Chinese": "Playable again with a small buff, the best siege, and maps that suit them much better.",
+      "Abbasid Dynasty": "Can beat pretty much anyone, but has no great matchups or clear spot in a draft.",
+      "English": "Still fine, nothing really changed. Competes with almost everything on land, except probably Rus.",
+      "French": "Probably the worst civ right now, with way too many bad matchups and some nearly unwinnable.",
+      "Holy Roman Empire": "Hasn't changed much. Fine depending on the map, especially ones with lots of sheep.",
+      "Mongols": "Still the king of hybrid maps, but liking them less and less, with lots of counters on land.",
+      "Rus": "Converted again: best civ in the game, with a broken economy and broken militia.",
+      "Delhi Sultanate": "Some matchups are practically free wins and others practically free losses.",
+      "Malians": "Becoming a real hater. Most of those losses lately came playing them.",
+      "Ottomans": "Already broken, and now siege nerfs skipped the Great Bombard. Can't believe it.",
+      "Ayyubids": "People learned how to play against them, and then they got nerfed on top of that.",
+      "Byzantines": "Better than first thought and the economy got buffed, but nowhere near Rus or Ottomans.",
+      "Japanese": "The fast castle build competes well, but plenty of civs can counter it.",
+      "Jeanne d'Arc": "Still very good, but people play safe now, so levelling her up is much harder.",
+      "Order of the Dragon": "Not as bad as it seemed, even fun to play, but still pretty weak with few good matchups.",
+      "Zhu Xi's Legacy": "The nerf didn't go far enough. Super cheap farm transition and still very, very strong."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1775,6 +2146,24 @@
       "Japanese": 436,
       "French": 267,
       "Abbasid Dynasty": 106
+    },
+    "notes": {
+      "Zhu Xi's Legacy": "Meditation Gardens and Song nerfs hit hard. The eco's still strong, but it's just okay now.",
+      "Abbasid Dynasty": "Same old story: great once you hit Castle, but getting there without falling behind is rough.",
+      "Ottomans": "Too many busted things, like Sipahi, Janissaries and Great Bombards, now that ZX got nerfed.",
+      "French": "Not the best, but the all-in, 2TC and transition options put them above Abbasid.",
+      "Mongols": "Ram nerf makes the tower rush so hard to deal with, and they dominate some maps.",
+      "Japanese": "Fine on water and hybrid, but on land it feels cheesy and a struggle.",
+      "Order of the Dragon": "Get out-massed easily in Feudal, and losing even one pricey unit really hurts.",
+      "Holy Roman Empire": "Some strong maps and super OP late, but struggles to get out of the early game elsewhere.",
+      "Rus": "Not OP, just has basically no counters and works on any map.",
+      "English": "Longbows punish all those castle rushes, and 2TC against them feels like suicide.",
+      "Byzantines": "Just wild already, and it'll only get better once people learn how to play them.",
+      "Jeanne d'Arc": "Joan and her companions got nerfed hard, so the fight-until-level-three style is probably dead.",
+      "Delhi Sultanate": "Insane Feudal production and pressure. Lose a few units to them and it snowballs fast.",
+      "Malians": "Strong but not worth a ban, since it's easy to predict where they'll show up and counter.",
+      "Ayyubids": "Pros pick them a lot, but not convinced yet, maybe from not playing them enough.",
+      "Chinese": "Better than Zhu Xi now, with the eco gap smaller and Nest of Bees surviving longer."
     },
     "tiers": [
       {
@@ -1852,6 +2241,24 @@
       "Zhu Xi's Legacy": 987,
       "Abbasid Dynasty": 165
     },
+    "notes": {
+      "Chinese": "Nest of Bees hype wore off. Good on water and counters some meta civs, but pretty weak on land.",
+      "Abbasid Dynasty": "Probably the worst now. The town center nerf means you can't run one more than your opponent anymore.",
+      "English": "Early men-at-arms are really annoying a lot of civs, and it's great on hybrid and water maps.",
+      "French": "Way better than expected once you actually play it. Counters Japan, Byzantines, HRE and English.",
+      "Holy Roman Empire": "Same as ever. Fine on lots of maps, but only really shines where there's loads of sheep.",
+      "Mongols": "Probably still best on hybrid, but almost everyone counters it on land and you can't trade on most maps.",
+      "Rus": "Still amazing, good into nearly everything, and the fast galley opening is brutal on water.",
+      "Delhi Sultanate": "The big surprise. People learned how to counter it and now it's one of the worst.",
+      "Malians": "Delaying Castle and pumping units way longer changed everything, it's really, really good now.",
+      "Ottomans": "Best in the game, honestly a horror to face. Late on, the vizier units just have no counter.",
+      "Ayyubids": "The golden age nerf pushed Castle back a lot, and boomers are a real problem now.",
+      "Byzantines": "Really good and flexible, you're not stuck playing one way. Water and hybrid aren't its thing though.",
+      "Japanese": "People figured out a fast castle build for it, so it's better on land and still great on water.",
+      "Jeanne d'Arc": "Falling behind the meta. People fast castle and starve it of experience, though it's scary if it gets there.",
+      "Order of the Dragon": "Not trolling: its crossbows are the best unit in the game by miles and they wreck everything.",
+      "Zhu Xi's Legacy": "Farm transition costs more and comes later now, and that was the best thing it had."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1918,6 +2325,24 @@
       "French": 304,
       "Abbasid Dynasty": 207
     },
+    "notes": {
+      "Chinese": "Great into the current meta civs like Rus, Ottomans and Delhi, and a recent buff pushed them over the top.",
+      "Abbasid Dynasty": "The town center upgrade moving to the mill should help a bit. Weak at the top, but totally playable.",
+      "English": "Good but nothing special, since most of the strong civs right now counter them pretty hard.",
+      "French": "Cheaper keeps will be nice, but practically every good civ counters them.",
+      "Holy Roman Empire": "Winning loads lately with the two scout sheep grab into a super fast castle.",
+      "Mongols": "Was rating them too low. Really good on land maps where you can trade, like Lipany.",
+      "Rus": "Probably still the best. The hunting cabin nerf is tiny and nobody's touching the Kremlin.",
+      "Delhi Sultanate": "Loses to several of the top ones, but it's basically a free win into Mali, Ottomans and Japanese.",
+      "Malians": "Nothing really changed. Stay Feudal a good while, spam units, and only go up when it's safe.",
+      "Ottomans": "Still the best late game, but the vizier and military school nerfs are going to hurt a lot.",
+      "Ayyubids": "Hit Castle way before a two TC player, grab every relic and finish it before late game.",
+      "Byzantines": "Pretty sure they'll be number one at top level, though they're really hard to play below that.",
+      "Japanese": "Been playing them a lot for fun, but the knight fast castle just has way too many counters.",
+      "Jeanne d'Arc": "Easier to shut down now people know how: give no experience and drag the game out.",
+      "Order of the Dragon": "Gilded crossbows are amazing, but they get to Castle too slowly and can be killed there.",
+      "Zhu Xi's Legacy": "Pretty bad now. The farm transition and especially the meditation gardens got nerfed hard."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -1978,6 +2403,24 @@
       "French": 1034,
       "Zhu Xi's Legacy": 1232,
       "Order of the Dragon": 1226
+    },
+    "notes": {
+      "Ayyubids": "Good on basically any land map, with Malians the only bad matchup. Nothing else gets close.",
+      "Rus": "No real flaws. Strong at every age, attacking or defending, even after the recent small nerf.",
+      "Chinese": "Extremely powerful on lots of land maps, just not as flexible across maps as Rus.",
+      "Byzantines": "Good against nearly everyone, and one of the few with a real shot against Ayyubids.",
+      "Jeanne d'Arc": "A good all-round pick and a high draft priority, but a lot of flaws and some weird matchups.",
+      "Malians": "Extremely strong on land and favoured into Ayyubids, but Mongols, Delhi and Ottomans are a pain.",
+      "Holy Roman Empire": "The big buff helps, but there are still lots of bad matchups. Honestly could be a tier lower.",
+      "Mongols": "Has always been good into most of the weaker civs, though Rus is a really hard matchup.",
+      "Delhi Sultanate": "Loads of good matchups and very aggressive, but China, Rus and Byzantines are a real pain.",
+      "English": "The big buff turns a lot of hard matchups into even ones. Ayyubids is still a pain.",
+      "Abbasid Dynasty": "Plenty of hard matchups, but holds up surprisingly well against China, Byzantines and Rus.",
+      "Japanese": "A struggle against almost everyone, with weird losing matchups into Jeanne and French.",
+      "French": "Clearly below most civs at the very top level. A situational pick that sometimes snipes well.",
+      "Ottomans": "Hard to place. Better than the lowest bunch, but opponents mass units too fast for it now.",
+      "Order of the Dragon": "Didn't have a single good map in the whole tournament, every one was a struggle.",
+      "Zhu Xi's Legacy": "Strong on one water map, but can't see when you'd use it anywhere else."
     },
     "tiers": [
       {
@@ -2045,6 +2488,24 @@
       "Order of the Dragon": 649,
       "French": 200
     },
+    "notes": {
+      "Abbasid Dynasty": "Never was bad, and getting fresh foodstuffs at the mill now makes the opening super smooth.",
+      "English": "Competes with almost everyone, and the free king now allows a really fast 2TC with pressure.",
+      "French": "Surely the worst right now. So many civs counter knights super easily.",
+      "Holy Roman Empire": "Fast castle is everywhere and this does it really well, showing up first with monks for relics.",
+      "Mongols": "Keeps looking worse, awful on land. Only holds on for hybrid maps and a few hard counters.",
+      "Rus": "Still plays the same as before and is still good against pretty much everything it was.",
+      "Delhi Sultanate": "Looks worse and worse while others got better, and it loses really hard to HRE.",
+      "Malians": "No big change. It's just fine, great into some civs and countered by plenty of others.",
+      "Ottomans": "Early pressure and defence got harder, but once it gets going it still wrecks everything.",
+      "Ayyubids": "Hasn't changed at all, the eco gets so far ahead you can just pile on pressure.",
+      "Byzantines": "Counters lots of good civs, but falls behind against ones that boom and defend well.",
+      "Japanese": "Has a good fast castle, but people know how to stop it now and pressure the gold.",
+      "Jeanne d'Arc": "French but better, with quick knight pressure. People have learned to deal with her though.",
+      "Order of the Dragon": "Super off meta with barely any good matchups. Very slow, only the Feudal men-at-arms are any good.",
+      "Zhu Xi's Legacy": "Doesn't boom as well anymore, but the full one-base build still feels pretty good.",
+      "Chinese": "Best in the game by far, not a single counter as people keep getting better at playing it."
+    },
     "tiers": [
       {
         "tier": "S+",
@@ -2110,6 +2571,24 @@
       "Japanese": 856,
       "Zhu Xi's Legacy": 1037,
       "French": 119
+    },
+    "notes": {
+      "Delhi Sultanate": "Very strong on land, but you only get the one predictable build, so not quite top.",
+      "French": "Has no edge over anyone anymore and nothing it really excels at. Just not scary.",
+      "Rus": "Can do anything, so you never know what's coming. Also really hard to harass.",
+      "Order of the Dragon": "Better than French, but units are so pricey that one mistake and you're just dead.",
+      "Jeanne d'Arc": "Fallen off after lots of nerfs. More of a macro civ now, the level three knight rush is dead.",
+      "Malians": "Still very strong, just predictable. If someone blocks your gold it gets really rough.",
+      "Ayyubids": "Oppressive and flexible at once, and can hit Castle with Lancers really fast.",
+      "Abbasid Dynasty": "That buff with the basically free villager was a big deal, and knight civs aren't popular now.",
+      "Chinese": "In a pretty good spot after the extra villager change, and one TC has been really popular.",
+      "Japanese": "Only ever see the castle rush into mounted samurai, and if that gets stopped you're dead.",
+      "Ottomans": "Nerfed pretty hard. Military schools are way slower now, though late game is still very good.",
+      "Zhu Xi's Legacy": "Better 2TC options exist, but the farm transition is still fast. Not as bad as people rate it.",
+      "Holy Roman Empire": "Marching drills is nice on water and hybrid maps, but on land it's not a big deal.",
+      "English": "Loads of good matchups, and the free king has brought 2TC back. Really fond of it.",
+      "Mongols": "Pretty bad on land and not what it was, but still very good on water.",
+      "Byzantines": "Sorry to the one-trick mains who swear it's the worst, anyone at the top knows it's strong."
     },
     "tiers": [
       {
@@ -2177,6 +2656,23 @@
       "Zhu Xi's Legacy": 254,
       "Jeanne d'Arc": 529
     },
+    "notes": {
+      "Byzantines": "Probably the strongest around, banned in basically every tournament game. Hopefully gets nerfed.",
+      "Ottomans": "Definitely feels nerfed and slow. Amazing in Imperial, if you can get there.",
+      "Delhi Sultanate": "Still loves it, but it's played on few maps and winning with it keeps getting harder.",
+      "Holy Roman Empire": "Bumped up thanks to an aggressive archer style that can rush castle and is hard to handle.",
+      "Zhu Xi's Legacy": "Pretty one-dimensional, plays like a worse China and has lots of bad matchups.",
+      "Ayyubids": "Can be aggressive or castle rush and still match 2TC villagers. That economy wing needs a nerf.",
+      "English": "Can't believe it, but it's strong. The king is oppressive and White Tower keeps you safe.",
+      "Jeanne d'Arc": "Doesn't see the point anymore. Knights stopped two-shotting villagers, so just play French.",
+      "Chinese": "Has it all and the Barbican is really strong, it's just a good civ.",
+      "Mongols": "Very matchup dependent, and not many of those against the top civs are good.",
+      "Abbasid Dynasty": "Super diverse. Even a one TC castle rush like Ayyubid's actually worked.",
+      "Malians": "Still very strong if you leave it alone, but it has quite a few counters.",
+      "Order of the Dragon": "Sees potential and it's good into knight civs, but the expensive units could use a small buff.",
+      "Japanese": "Not amazing with it personally, but people learned to transition and its Imperial is insane.",
+      "French": "Finally climbing. More people go 2TC now, and faster villagers plus knight harass work well there."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -2232,7 +2728,7 @@
     "video": "https://www.youtube.com/watch?v=UBMXq3XiyXg",
     "timestamps": {
       "Holy Roman Empire": 324,
-      "Rus": 521,
+      "Rus": 490,
       "Ayyubids": 652,
       "English": 202,
       "Chinese": 60,
@@ -2242,11 +2738,29 @@
       "Japanese": 706,
       "Malians": 537,
       "Jeanne d'Arc": 749,
-      "Delhi Sultanate": 510,
+      "Delhi Sultanate": 511,
       "Mongols": 404,
       "Abbasid Dynasty": 176,
       "Ottomans": 595,
       "French": 284
+    },
+    "notes": {
+      "Chinese": "Very good, especially late and on closed or water maps, though there are gaps to punish now.",
+      "Abbasid Dynasty": "Nothing special right now, though it's still perfectly playable.",
+      "English": "The 2TC King build is really good, and there are barely any awful matchups left.",
+      "French": "Bad on every kind of map. Literally can't find one matchup it should win.",
+      "Holy Roman Empire": "Top on water and hybrid, and on land the chapel economy just outgrows everyone.",
+      "Mongols": "Really bad, mostly on land. Burns too much stone and the economy crawls.",
+      "Rus": "Still very good on land and water, though HRE's probably better right now.",
+      "Delhi Sultanate": "Way too many counters, even if it still does well into a bunch of others.",
+      "Malians": "It's fine, nothing more. Too many counters, and no good on water or hybrid.",
+      "Ottomans": "Suddenly one of the worst, especially on land, where it loses nearly everything.",
+      "Ayyubids": "One of the very best, just a tiny bit behind Rus on land and water.",
+      "Byzantines": "Very good, just not as crazy as rated before, with HRE and English hard countering it.",
+      "Japanese": "Great on hybrid and good on water, pretty meh on land now people counter the fast castle.",
+      "Jeanne d'Arc": "Right with Mali and Delhi: plenty of hard counters, and awful on water and hybrid.",
+      "Order of the Dragon": "Better than expected, especially on water where it can pump fishing boats nonstop.",
+      "Zhu Xi's Legacy": "Thought the nerfs killed it, but that Feudal Zhuge Nu pressure with gardens is so hard to stop."
     },
     "tiers": [
       {
@@ -2314,6 +2828,24 @@
       "Jeanne d'Arc": 853,
       "French": 254
     },
+    "notes": {
+      "Chinese": "Good on land but not as scary as it seemed. Water and hybrid maps are what lift it.",
+      "Abbasid Dynasty": "Pretty decent on land, but the real selling point is that it rules hybrid maps.",
+      "English": "Top five or so in basically every scenario, now that the land meta's settled.",
+      "French": "Horrible right now. Barely a single good matchup on land, and hybrid makes no sense.",
+      "Holy Roman Empire": "Not the best anywhere, but top three on land, water and hybrid.",
+      "Mongols": "Showing up on land again, with annoying towers and early archers on small maps.",
+      "Rus": "Easily one of the two best on land, and really good on water and hybrid too.",
+      "Delhi Sultanate": "Some near free wins to hunt for in a series, but way too many counters now.",
+      "Malians": "Never wins with it, yet it feels super awkward to face. Neither great nor bad on land.",
+      "Ottomans": "Nerfs definitely hurt, but the fast castle build makes it playable again.",
+      "Ayyubids": "The big bait of the tournament. Really good on land, just with too many counters.",
+      "Byzantines": "Crazy strong on land right now, though it's useless on water and hybrid.",
+      "Japanese": "Really nice on land, plus it's a monster on hybrid and good on water.",
+      "Jeanne d'Arc": "The nerfs hit hard, especially losing free melee upgrades, and now it's countered all over.",
+      "Order of the Dragon": "Worst on land by far, but it competes well on water, which saves it a bit.",
+      "Zhu Xi's Legacy": "People wrote it off, but one landmark Feudal pressure with gardens is super hard to stop."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -2379,6 +2911,24 @@
       "Zhu Xi's Legacy": 666,
       "French": 521,
       "Order of the Dragon": 407
+    },
+    "notes": {
+      "English": "The 2TC King is just very, very strong. Safe second town center while you harass.",
+      "Delhi Sultanate": "Consistently good, especially on land, and really hard for lots of civs to fight in Feudal.",
+      "Rus": "Been up top forever thanks to the Kremlin. Safe 2TC and then do whatever you want.",
+      "Chinese": "Not terrible, but get pressured off your food early and you just kind of die.",
+      "Holy Roman Empire": "Farms around the chapel are great and some matchups are very good, others feel sluggish and slow.",
+      "Ayyubids": "Can go full Feudal aggression then hop straight to Castle. So uncomfortable to play against.",
+      "Ottomans": "Scary once the military schools are pumping, but it gets mowed down in Feudal.",
+      "Order of the Dragon": "Can't see ever picking it at high level. Only really claps French, Jeanne and Mongols.",
+      "Jeanne d'Arc": "Not terrible, just so one-dimensional. Knights, archers, force fights, and that's it.",
+      "French": "Like Jeanne with more eco, and it needs help. Cheaper Chivalry would be lovely.",
+      "Japanese": "One of the better fast castlers with a crazy Imperial, just not very good on land right now.",
+      "Zhu Xi's Legacy": "Fastest castle rush around, but then you're kind of stuck there with some knights and monks.",
+      "Mongols": "If the market spawns badly it's unplayable, plus too many terrible matchups and never enough resources.",
+      "Abbasid Dynasty": "Just a really steady all-around civ with no real counters.",
+      "Malians": "Some matchups are awful, Delhi's an autoloss, but get the cow boom going and it's still great.",
+      "Byzantines": "Nothing's changed, and only two or three civs really trouble it on land."
     },
     "tiers": [
       {
@@ -2446,6 +2996,24 @@
       "Jeanne d'Arc": 482,
       "French": 482
     },
+    "notes": {
+      "Holy Roman Empire": "Best civ in the game right now. Infantry that moves like cavalry plus that chapel economy is just too much.",
+      "English": "Since the free King buff it has almost no bad matchups. You boom and pressure at once, kind of broken.",
+      "Rus": "Still as strong and flexible as ever, it just has a few trap matchups that the top two don't.",
+      "Byzantines": "Good matchups among the top civs, and it crushes the weaker ones.",
+      "Ayyubids": "Great into Rus and farms the weaker civs, though English and HRE are really rough.",
+      "Abbasid Dynasty": "Buffed into a strong, flexible civ with no real flaw, just harder to play and easy to read.",
+      "Chinese": "Holds up evenly against most of the top, with Ayyubids on open maps being the nasty one.",
+      "Mongols": "Always great on trade maps, there just aren't many, and the top civs are really hard for it.",
+      "Delhi Sultanate": "Beats most of what's below it, but against the civs above it just doesn't get the job done.",
+      "Ottomans": "Really underrated. Play it super precisely and it's flexible and pretty strong, probably due a buff.",
+      "Malians": "Weird matchups, and Ottomans, Mongols and Delhi all straight up counter it.",
+      "Japanese": "Weak on land, but probably the least bad of the bunch down here.",
+      "Zhu Xi's Legacy": "A bit under on land maps, though it's decent enough.",
+      "Order of the Dragon": "Not bad really, has some interesting matchups.",
+      "Jeanne d'Arc": "One of the two worst. Its eco bonuses don't do much while everyone else gets silly ones. Buffs are coming.",
+      "French": "Just too weak right now. The eco can't keep up with everyone else's silly bonuses."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -2506,6 +3074,24 @@
       "Zhu Xi's Legacy": 633,
       "Japanese": 469,
       "Order of the Dragon": 61
+    },
+    "notes": {
+      "Order of the Dragon": "They suck right now and got zero buffs, probably because a rework's on the way.",
+      "Rus": "Nothing changed and they've been amazing at top level forever. A bounty rework might nerf them.",
+      "French": "The villager buff is tiny. You barely feel it.",
+      "Ottomans": "Faster free units from military schools add up all game, and you can actually notice it.",
+      "Delhi Sultanate": "Water got way better for them, but on open maps they're more or less the same.",
+      "Japanese": "Great on water and hybrid, but the buffs did little for land, where they're no bueno.",
+      "Malians": "Water changes aside nothing's different, so still very good, with some counters.",
+      "Jeanne d'Arc": "Pricey Feudal units on a weaker economy. They only need minor buffs.",
+      "Zhu Xi's Legacy": "Only real options are 2TC or a rush, and none of it is very good right now.",
+      "Chinese": "Super spawn dependent. Force early fights against forward food and they just run dry.",
+      "Holy Roman Empire": "People figured out spamming Feudal units while slowly adding farms, and now it gets banned constantly.",
+      "Ayyubids": "Took two small nerfs and people learned to play against them. Still really flexible.",
+      "Mongols": "Cheaper TC won't make anyone go 2TC. Love playing them, just not that good right now.",
+      "Abbasid Dynasty": "Boom civ with no real counter and tons of options, great on water too.",
+      "English": "King, White Tower and farm nerfs slowed them a bit, but they're still very playable.",
+      "Byzantines": "Got no changes, which is surprising, and they're still very good."
     },
     "tiers": [
       {
@@ -2573,6 +3159,24 @@
       "French": 356,
       "Order of the Dragon": 3680
     },
+    "notes": {
+      "English": "Lots of options and no matchup that's crippling anymore, so it's a safe ladder pick. Fast castle's rough though.",
+      "French": "Not actually the worst, but people make way too many knights and not nearly enough archers.",
+      "Holy Roman Empire": "Economy's so overtuned it forgives everything. Just Feudal aggression could get a diamond player to Conqueror.",
+      "Abbasid Dynasty": "Has the strong civs' potential but it's harder to pilot, and going 2TC leaves you open to timings.",
+      "Mongols": "A shadow of its old self on ladder after the tower rush, trade and pasture nerfs.",
+      "Chinese": "Great if you can drag it to late game, especially on water or closed maps, but the meta isn't easy.",
+      "Rus": "Safe economy, knights and bounty tempo, and it beats a lot of people. Malians and Ottomans are trickier.",
+      "Delhi Sultanate": "One-dimensional but super oppressive, especially on open maps. Miss the timing and it gets hard to play.",
+      "Byzantines": "People are sick of facing it. Same thing every game, loads of utility and not much you can do.",
+      "Japanese": "Really weak in Feudal and not one to climb with, even if the Castle spike is great.",
+      "Order of the Dragon": "Pretty much impossible at high level, though lower down it can work with aggression or a good castle timing.",
+      "Ayyubids": "Gets to fast castle while desert raiders do the raiding, and the timing's still good after the nerfs.",
+      "Malians": "That Castle timing with all the food is brutal, but people jump on it early and it struggles.",
+      "Ottomans": "Hard one to place. Plays Feudal fine, but there's usually another civ that does each thing better.",
+      "Jeanne d'Arc": "Great at aggression, but gets outscaled late, and if the hero dies you've basically lost.",
+      "Zhu Xi's Legacy": "Safe pick that does well on land and water, from the early rush right through to late game."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -2638,6 +3242,24 @@
       "Order of the Dragon": 519,
       "Ottomans": 1334,
       "Japanese": 609
+    },
+    "notes": {
+      "English": "Still very good with no terrible weaknesses, on water or land. What more do you want?",
+      "Delhi Sultanate": "Really good and easy to use with pro scouts and ghazi pressure, just not quite top tier.",
+      "Rus": "The bounty rework really slowed it early, and nobody at high level is picking it anymore.",
+      "Order of the Dragon": "Not that bad anymore thanks to faster villagers, though it still has some issues.",
+      "Japanese": "Only really one build, rushing castle, and it's so predictable now.",
+      "Jeanne d'Arc": "Traders now come out twice as fast, and knights defend that trade really easily.",
+      "French": "Trade got a massive boost with traders coming out twice as fast, and knights protect it easily.",
+      "Ayyubids": "Got more ways to play after the bad wing buffs, but those earlier nerfs still show.",
+      "Holy Roman Empire": "Still a favourite. Crazy good Feudal and economy, and even the chapel nerf won't change that.",
+      "Chinese": "Fast castle with Song gets you ahead on eco and map control with knights. Nearly went higher.",
+      "Zhu Xi's Legacy": "Rushes castle super fast, yet somehow still ends up behind. Something's just missing.",
+      "Malians": "The cheaper second TC made it much easier to play, and more changes are coming.",
+      "Mongols": "Mangudai feel way better and give real map control, but it needs a bit more time to cook.",
+      "Ottomans": "Insane once you reach Imperial, but the economy takes forever to get there.",
+      "Byzantines": "Do I even need to say anything? Been preaching about how good it is for ages.",
+      "Abbasid Dynasty": "Disgustingly strong since the eco wing buffs stacked up, with a really cheap second town center."
     },
     "tiers": [
       {
@@ -2715,6 +3337,24 @@
       "Jeanne d'Arc": 835,
       "Japanese": 682
     },
+    "notes": {
+      "Holy Roman Empire": "Totally broken and needs a huge nerf. If only one civ were allowed, this pick wins the tournament.",
+      "Byzantines": "Would take them over nearly everyone, though HRE hits them hard and Mongols are always awkward.",
+      "English": "Free king since the buff, strong on land and hybrid, lots of openings and no real flaw.",
+      "Delhi Sultanate": "Very strong and flexible, better than English in drafts. China's still a really hard matchup, though.",
+      "Chinese": "Really close to the ones above, just a touch weaker. Byzantines in particular are very hard.",
+      "Malians": "Still really strong and plays more macro than before, but has trouble with Abbasid and Delhi.",
+      "Abbasid Dynasty": "Everyone loves them since the wing buff. Very strong, but an all-in played well keeps it from being broken.",
+      "Rus": "Clearly weaker than the top ones, but playable. Super safe at home with a good fast castle.",
+      "Mongols": "Fine against Mali and a few others, but China, Delhi and Abbasid are an absolute nightmare.",
+      "Ayyubids": "Still decent, just a bit weaker, with way too many complicated matchups.",
+      "French": "Not a disaster, but lots of matchups are a bit hard, so just under the pack.",
+      "Japanese": "Fast castle is the only real build, others often do it better, and hardly any matchup is good.",
+      "Order of the Dragon": "Too slow against the fast civs, with a much weaker economy and a really weird army.",
+      "Jeanne d'Arc": "Basically French but worse, especially since Jeanne's forms got nerfed so much.",
+      "Ottomans": "Always a bit too slow. Janissaries are still strong, but other civs get too much too fast.",
+      "Zhu Xi's Legacy": "Nice economy and army, but it takes too long to get going against the really strong civs."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -2785,6 +3425,24 @@
       "Ottomans": 434,
       "Order of the Dragon": 339,
       "Japanese": 2491
+    },
+    "notes": {
+      "English": "Ranged units got massively buffed and mangonels are basically gone, so longbows are really strong.",
+      "Holy Roman Empire": "Massive nerfs, especially less Chapel range, but still pretty strong. Might drop later.",
+      "Order of the Dragon": "Caught all the HRE nerfs for no reason, plus the siege changes hurt. Absolute worst right now.",
+      "Ottomans": "Mixed bag: siege got nerfed hard but other stuff got buffed, with more Vizier points to take.",
+      "Jeanne d'Arc": "Traders still work and ranged and cavalry buffs help. The barracks champions change nothing much.",
+      "French": "Never needed much siege, and knights and crossbows are strong. Not OP, not bad.",
+      "Rus": "Might be back, since a lot of the stuff that countered them got nerfed.",
+      "Mongols": "Siege pushes got butchered, so hit them early and end the game fast.",
+      "Byzantines": "Farm and upgrade nerfs, but cataphracts and ranged buffs more than make up for it.",
+      "Delhi Sultanate": "Devs messed up. With buffed elephants and nerfed counters, good luck if they reach Imperial.",
+      "Chinese": "Nest of Bees is way worse now, so the playstyle has to change. Still figuring it out.",
+      "Zhu Xi's Legacy": "Got straight up buffs and has lots of ways to play now. Very, very strong.",
+      "Ayyubids": "Siege nerfs hurt their timings, and honestly not sure where they sit right now.",
+      "Malians": "Crazy good patch. They win on numbers and never cared much about siege anyway.",
+      "Japanese": "Honestly no idea. No siege suits them, but Feudal's still bad.",
+      "Abbasid Dynasty": "So easy to play and buffed so much it's broken. Needs nerfs asap."
     },
     "tiers": [
       {
@@ -2872,6 +3530,24 @@
       "French": 407,
       "Order of the Dragon": 1334
     },
+    "notes": {
+      "Chinese": "Good economy so it's rarely bad, but with siege nerfed and a meh early game it's not top stuff anymore.",
+      "Abbasid Dynasty": "The eco buffs are ridiculous. Town centers are so cheap it outbooms almost everyone.",
+      "English": "Loves booming on 2TC while pushing with the King, and those longbows are super strong right now.",
+      "French": "Not a bad civ at all and better on water now, but still one of the weaker ones.",
+      "Holy Roman Empire": "Honestly the best. The siege nerf helps it defend and boom, and the chapel nerf wasn't a big deal.",
+      "Mongols": "Lots of maps let you trade well right now, and that's everything. Without trade it's very bad.",
+      "Rus": "Horse archers are great in the meta now, though the early economy isn't the monster it used to be.",
+      "Delhi Sultanate": "Forces you out early with the sacred sites, and now the elephants make its late game good too.",
+      "Malians": "Still counters what it used to, especially cavalry civs. Feudal spam is still its problem.",
+      "Ottomans": "Siege nerfs and the free siege landmark losing value left it pretty weak, without many good matchups.",
+      "Ayyubids": "Wing and Castle push both got nerfed, and it can't boom well, so winning early is harder now.",
+      "Byzantines": "Weaker enemy siege helps it a lot, but it's still kinda slow against fast civs and safe boomers.",
+      "Japanese": "Better crossbows hurt its cavalry plans. Basically a water and hybrid pick now.",
+      "Jeanne d'Arc": "Same story as French, they're so close now it doesn't matter which one you play.",
+      "Order of the Dragon": "Really, really bad. Gold crossbows are great late, but it's way too slow to get there.",
+      "Zhu Xi's Legacy": "Improved a lot, better than China now with Zhuge Nu spam and a really fast knight castle."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -2938,6 +3614,24 @@
       "Mongols": 407,
       "Ottomans": 532
     },
+    "notes": {
+      "Chinese": "Just fine. Now it's mostly fast castle, and the tower helps with those trebuchet pushes.",
+      "Abbasid Dynasty": "Insane economy, and the second TC goes up so fast you basically can't pressure them.",
+      "English": "Decent, but the siege changes didn't make longbows broken like people claim.",
+      "French": "Cheaper eco upgrades from the Chamber of Commerce fit the deer opening perfectly.",
+      "Holy Roman Empire": "Feudal infantry speed still drives people crazy, but the chapel nerf hurt and something feels off.",
+      "Mongols": "Everyone can counter trade somehow, and without a good tower rush spot they're awful.",
+      "Rus": "Bounty now comes from gathering, so the start is way too slow and people stop them easily.",
+      "Delhi Sultanate": "Few can handle Dome of Faith with Ghazi and monks, and late elephants are a free win.",
+      "Malians": "Same good and bad matchups as before, nothing special.",
+      "Ottomans": "Horrible early eco, and now Great Bombards, Janissaries and Sipahi aren't broken anymore either.",
+      "Ayyubids": "Plays pretty much like before, same counters, same weak spots.",
+      "Byzantines": "That new build wins nearly by itself and there's basically no bad matchup. Needs a nerf.",
+      "Japanese": "Way too slow with a bad economy, even with the new banner pressure.",
+      "Jeanne d'Arc": "French is way better off early, and people have learned not to feed Joan experience.",
+      "Order of the Dragon": "Sounds like trolling, but hasn't lost a game with them since coming back. Archers feel broken.",
+      "Zhu Xi's Legacy": "Feudal pressure is totally broken and they hit Castle faster than anyone."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -3003,6 +3697,24 @@
       "Ottomans": 263,
       "Mongols": 905,
       "Order of the Dragon": 98
+    },
+    "notes": {
+      "Order of the Dragon": "Worst in the game. It gets out-massed by everything, and even the wins felt undeserved.",
+      "Abbasid Dynasty": "Took an eco wing and camel archer nerf, and it's still one of the best around.",
+      "Ottomans": "Great units, but it's so slow to kick in, whether you 2TC or fast castle.",
+      "French": "Great knights and crossbows in a meta made for them, but some top civs just hard counter it.",
+      "Jeanne d'Arc": "Barracks and stable Jeanne units changed nothing. Good knights and crossbows, though the top civs counter it.",
+      "Malians": "A good standard pick you can blind into almost anything.",
+      "Delhi Sultanate": "Absolutely top, even ahead of Abbasid right now.",
+      "Holy Roman Empire": "The chapel nerf hurts, but the early game is what makes it, so it's still very strong.",
+      "Mongols": "Used to main it, and now it just feels weak everywhere. The tower rush is non-existent.",
+      "Rus": "Worse early after the bounty rework, but good eco, strong late game and horse archer fast castle.",
+      "Byzantines": "Got a small nerf on mercenaries and cataphracts, but you barely feel it.",
+      "Japanese": "Onna-musha absolutely farm knights, so castle rushes are fine. Feudal all-ins are the weak spot.",
+      "Chinese": "Lots of good ways to play it now, from castle rush to Zhuge Nu all-ins.",
+      "English": "Farm, gold and network nerfs hit hard. It feels slow and behind on eco these days.",
+      "Ayyubids": "Super flexible tournament pick that works on any map, but nothing that needs a nerf.",
+      "Zhu Xi's Legacy": "Really good eco, and on the right map spawns it's just insane."
     },
     "tiers": [
       {
@@ -3074,6 +3786,24 @@
       "Ottomans": 85,
       "Mongols": 102,
       "Order of the Dragon": 56
+    },
+    "notes": {
+      "Order of the Dragon": "A lot of fun and great on water, but sadly just not very good.",
+      "Ottomans": "Loads of rough matchups, so it's really struggling right now.",
+      "Mongols": "In a really bad state on land. The economy's so weak you end up thousands of resources behind.",
+      "French": "Pretty decent but that's it, too many of the top civs are really good against it.",
+      "Jeanne d'Arc": "Okay, but that's as far as it goes. A lot of the top civs beat it.",
+      "Japanese": "Great on hybrid and water, shinobi especially, but on some maps it's just not that good.",
+      "Malians": "Far from bad, but people know how to play against it now. Nobody panics when they see it.",
+      "English": "Just doesn't feel good lately. 2TC is so slow that the other guy does whatever they want.",
+      "Rus": "Feels very clean and safe now, pushing deer or pro scouting into a quick Castle.",
+      "Ayyubids": "Good on land, water and hybrid, so just a really good civ. Loves it.",
+      "Holy Roman Empire": "Hasn't changed and still very good. The economy's strong enough that it never needs pro scouts.",
+      "Abbasid Dynasty": "Hasn't changed and doesn't need pro scouts, the economy's just very, very strong.",
+      "Byzantines": "The new fast castle into cataphract style gives it more options, even after the nerfs.",
+      "Delhi Sultanate": "Noticeably nerfed since elephants can actually die late, but still very strong with free pro scouts.",
+      "Chinese": "Played completely differently from a month ago, and nobody's come further. Might even belong a step higher.",
+      "Zhu Xi's Legacy": "The way it's played has completely shifted lately, way more than almost any other civ."
     },
     "tiers": [
       {
@@ -3151,6 +3881,24 @@
       "Jeanne d'Arc": 721,
       "Order of the Dragon": 795
     },
+    "notes": {
+      "Chinese": "Fastest to pro scouts, and with Imperial Officials the economy just goes insane.",
+      "Abbasid Dynasty": "Calmed down a bit on water, but might be the very best on hybrid maps.",
+      "English": "Pro scout civs now out-boom them hard. Still good on water and hybrid maps though.",
+      "French": "Nice balance of economy and army, but going pro scouts isn't that comfortable with them.",
+      "Holy Roman Empire": "Pro scouts into a quick Castle Age gives them a tremendous economy, especially with relics.",
+      "Mongols": "Liking them more and more on land, pressuring first and adding a second TC later.",
+      "Rus": "The economy is so, so good, and there's very little that counters them.",
+      "Delhi Sultanate": "Matchups that used to be free wins are getting harder, with French and English punishing them.",
+      "Malians": "A few good matchups, but the rest feel almost unwinnable. Just dies too easily.",
+      "Ottomans": "Creeping back up, since free spearmen and sipahis help against pro scouts. Still needs buffs.",
+      "Ayyubids": "One of my personal favorites, but they get weaker the longer the game goes.",
+      "Byzantines": "Very complete and flexible, with a super abusive cataphract build that's nearly free in some matchups.",
+      "Japanese": "Decent on land, but only wins a few matchups there. More of a water and hybrid pick.",
+      "Jeanne d'Arc": "Feels like a much worse French, and people have learned not to let Jeanne level up.",
+      "Order of the Dragon": "Worst in the game by a mile. Too few units in Feudal and way too slow.",
+      "Zhu Xi's Legacy": "Basically a slightly worse Chinese, though you can fast castle in some matchups."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -3216,6 +3964,24 @@
       "Ottomans": 692,
       "Japanese": 987,
       "Mongols": 394
+    },
+    "notes": {
+      "Chinese": "Still among the best, everyone's prioritizing it and the upgrade and scouts come super fast.",
+      "Abbasid Dynasty": "Still really good, and it might be worth playing the military side now.",
+      "English": "Gets the least from the pro scout meta, but White Tower can stall into a great late game.",
+      "French": "Pro scouting leaves it with barely any Feudal army, though it's looking nicer on water.",
+      "Holy Roman Empire": "Decent, but the economy and scouts come late. English looks better right now.",
+      "Mongols": "Pretty useless now. Can't pro scout well, and people know how to stop the early push.",
+      "Rus": "Improved a lot with great passive income, but having to fight in Feudal ruins it.",
+      "Delhi Sultanate": "Best in the game, mostly because early ghazi counter pro scouts so hard.",
+      "Malians": "Should be good at pro scouting on paper, but it gets to Castle way too late.",
+      "Ottomans": "Early spears annoy pro scouts, so it's trending up, though still among the worst.",
+      "Ayyubids": "Dervishes and camels shut down pro scouts, but it's just okay against plenty of others.",
+      "Byzantines": "Too slow against the fast pro scouters now, even if some matchups are still good.",
+      "Japanese": "Still the best on hybrid, but horrible on normal land maps right now.",
+      "Jeanne d'Arc": "A worse French: pricier economy buildings, and people can just dodge her so she gets no experience.",
+      "Order of the Dragon": "Getting better with pro scouts and the chapel, but it still gets eaten in Feudal.",
+      "Zhu Xi's Legacy": "Even better than China at pro scouting, plus Zhuge Nu without needing the dynasty."
     },
     "tiers": [
       {
@@ -3283,6 +4049,24 @@
       "Ottomans": 728,
       "Abbasid Dynasty": 200
     },
+    "notes": {
+      "Chinese": "Looked broken when only it and Rus pro scouted. Now others have better bonuses and it's dropped a lot.",
+      "Abbasid Dynasty": "Can't pro scout properly and booming TCs gets punished now. Possibly the worst civ in the game.",
+      "English": "Surprisingly awful right now. The economy's so bad that the extra range can't save it.",
+      "French": "Won basically every land game with it, and the water and hybrid side got decent too.",
+      "Holy Roman Empire": "Always banned. Easy pro scout opening and a huge economy that keeps you ahead all game.",
+      "Mongols": "Getting better. A new deer stone style with mangudai picking off villagers looks promising.",
+      "Rus": "Right up with HRE on land, maybe even a bit better, but it's weaker on water and hybrid.",
+      "Delhi Sultanate": "Pretty weak into the best pro scout civs, but still competitive against the rest.",
+      "Malians": "On the way back up thanks to pro scouting, though Rus, HRE and Zhu Xi still give it trouble.",
+      "Ottomans": "One of the three worst at pro scouting by far. Just not convinced by it.",
+      "Ayyubids": "Pro scouting with it is actually good, but against other scouters you fall behind. Could climb soon.",
+      "Byzantines": "Probably one of the best anti-scout civs, but people adapted and it's not that scary anymore.",
+      "Japanese": "King of hybrid maps, great on water, and pro scouts seem to work on land too.",
+      "Jeanne d'Arc": "Untapped potential. Knight plus archer Jeanne pressure into pro scouts is looking really good.",
+      "Order of the Dragon": "Pro scouting did wonders for it, with a comfy economy. Might even be the best on water.",
+      "Zhu Xi's Legacy": "Clearly the best right now. Huge economy, lucky gardens make it silly, and everyone bans it."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -3348,6 +4132,24 @@
       "Ottomans": 207,
       "Abbasid Dynasty": 748,
       "English": 1113
+    },
+    "notes": {
+      "Zhu Xi's Legacy": "Fast to Castle, fast pro scouts, free gold, and no real weakness. A lucky meditation garden is just broken.",
+      "Holy Roman Empire": "Gathers so fast that once everyone's pro scouting it just has way more units than you.",
+      "Ottomans": "Sounds great on paper but needs too many things to work. Basically missing from top level land maps.",
+      "Japanese": "Pretty bad on land, the best on some water and hybrid maps, so it's an average of the two.",
+      "Mongols": "Has its uses on a few maps, but leans on trade going well and the opponent messing up.",
+      "Delhi Sultanate": "Not as bossy in the pro scout meta, but people are playing it wrong by just yoloing across the map.",
+      "Malians": "Pro scouts are really strong and catch greedy players, others just do it a bit better.",
+      "Rus": "Pro scouts into fast castle horse archers is super oppressive, and it does well into HRE and China.",
+      "Ayyubids": "Fast castle gets wrecked by pro scouting. Only some matchups and maps make it worth the risk.",
+      "Abbasid Dynasty": "It's a 2TC civ and pro scouting punishes that. Just too slow, even on hybrid maps now.",
+      "Chinese": "Ahead on villagers, quick pro scouts and fast castle, plus a vision landmark that's great right now.",
+      "Jeanne d'Arc": "Underrated. Feudal knights plus a hero that levels from fighting fits pro scouting perfectly, went 4-0 with it.",
+      "Byzantines": "Too slow for pro scouting and one mistake kills you. Probably bounces back if scouting gets nerfed.",
+      "English": "Tried so hard to make it work. Too slow, gets outproduced, and there's not one good map.",
+      "French": "Secret pick. Open a knight, force barracks, pro scout behind it. Won every game with it late in the tournament.",
+      "Order of the Dragon": "Used to run out of food and die. Pro scouting fixed that, and now it can actually fight in Feudal."
     },
     "tiers": [
       {
@@ -3415,6 +4217,24 @@
       "Japanese": 945,
       "Abbasid Dynasty": 183
     },
+    "notes": {
+      "Chinese": "Great with pro scouts when played well, even if turtling isn't a fun style.",
+      "Abbasid Dynasty": "Totally off meta. Add a town center early and the rival just takes the whole map.",
+      "English": "Surprisingly decent for stopping pro scouts, with early pressure that even beat Rus and French.",
+      "French": "Real knight and pro scout upgrade by minute four, so the economy and pressure are nuts.",
+      "Holy Roman Empire": "Still amazing with pro scouting. The chapel economy shoots up and it races to Castle.",
+      "Mongols": "Pretty bad right now. The pro scout Mangudai build is fun, though, and the Khaganate is awful.",
+      "Rus": "All those early scouts grab the deer, then it flies to Castle with a ridiculous economy.",
+      "Delhi Sultanate": "Sounds like a meme, but churning out scholars instead of building a market changed everything.",
+      "Malians": "Really nice with pro scouting, just a step below the very best ones.",
+      "Ottomans": "Looking better and better. Great at denying deer and very late, weak stretch in between.",
+      "Ayyubids": "Liking it more and more, whether it's boomy pro scouts or a full camel fast castle.",
+      "Byzantines": "Loses to Delhi head to head, but it's really good into Rus, China and Zhu Xi.",
+      "Japanese": "Very bad. Early spear tower rushes against pro scouts are about all it's got.",
+      "Jeanne d'Arc": "Knight and pro scouts super early, then archer Jeanne pressures. Preferred over French now.",
+      "Order of the Dragon": "Everyone got too hyped. Nice pro scout build, but the Feudal army's so bad it gets crushed.",
+      "Zhu Xi's Legacy": "Still the best. Cheap age ups, a silly economy and the Imperial Guard late."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -3480,6 +4300,24 @@
       "Ottomans": 2025,
       "Japanese": 320,
       "Abbasid Dynasty": 972
+    },
+    "notes": {
+      "Rus": "The most overpowered right now. Pro scouting suits them best and the passive income is insane.",
+      "Japanese": "Always trash on land, and pricier fishing ships hurt the water game more than people remember.",
+      "French": "Really good in this pro scouting meta, building a villager lead the longer it goes.",
+      "Jeanne d'Arc": "Same story as French, maybe with a bit more two TC potential.",
+      "Holy Roman Empire": "Been OP for a while and still is, with both Chapel and Meinwerk working.",
+      "Byzantines": "Still very strong even without getting much from pro scouting, and could climb if it's nerfed.",
+      "Abbasid Dynasty": "It just sucks. Playable on some maps, but rough until two TC is good again.",
+      "Ayyubids": "All over the place: great on some maps, not most, since others do pro scouting much faster.",
+      "Zhu Xi's Legacy": "Very good into most, but Rus and HRE both beat it, so it's just a notch below.",
+      "Chinese": "Same deal as Zhu Xi, a bit more macro. Great except into HRE and Rus.",
+      "Delhi Sultanate": "Pretty good already, and the harder pro scouting gets nerfed the better, since theirs is free.",
+      "Malians": "Leans hard on pro scouting, but the old cow boom was so good a nerf could even help.",
+      "Order of the Dragon": "Pretty good if you play it really well, but units are pricey and any mistake really hurts.",
+      "English": "Actually one of the best on water, but outside of that it's not very good right now.",
+      "Mongols": "Pro scouting gains them nothing, and rushing or fast trading aren't very good right now either.",
+      "Ottomans": "Some players love it, but it seems bad all round. Great in Imperial if you survive that long."
     },
     "tiers": [
       {
@@ -3548,11 +4386,31 @@
       "Japanese": 594,
       "Ottomans": 496,
       "Malians": 453,
-      "English": 173,
+      "English": 81,
       "Abbasid Dynasty": 239,
       "Knights Templar": 777,
       "Order of the Dragon": 696,
       "Mongols": 248
+    },
+    "notes": {
+      "French": "Can still sort of play pro scouts thanks to the discount, but it's clearly worse than before.",
+      "English": "No buffs, but pro scouts were what killed its 2TC and those got nerfed. Still pretty slow though.",
+      "Holy Roman Empire": "Chapel still lets them pro scout, plus a new temple boom and a nasty late game Black Rider.",
+      "Abbasid Dynasty": "Used to be the worst, but the move towards two TC has to have helped. Hasn't tested how much.",
+      "Mongols": "Practically nothing changed. A few pro scout civs do worse into them, but they still need buffs.",
+      "Chinese": "That new three TC Song strategy is completely broken, and you can barely deal with it.",
+      "Rus": "A bit worse without the old pro scouts, but the cabin income still keeps them up there.",
+      "Delhi Sultanate": "Biggest winner of the new meta, since keeping up with pro scouts was its main problem.",
+      "Malians": "Dropped a lot after the pro scout nerf, and the new civs look like counters.",
+      "Ottomans": "One of the winners of this meta, since it never depended on pro scouts and can boom with schools.",
+      "Byzantines": "Hurts to say as a favourite, but the early game got nerfed hard and units come much later.",
+      "Japanese": "Fast castle is great without pro scouts around, and there's a new heavy Feudal style that looks strong.",
+      "Ayyubids": "Pro scouting was what hurt them most, so they're way better now, even in once even matchups.",
+      "Jeanne d'Arc": "Pretty much goes hand in hand with French. Equally good and bad into the same things.",
+      "Order of the Dragon": "The only good thing was the pro scout meta, and that's gone, so back down it goes.",
+      "Zhu Xi's Legacy": "Leaned on pro scouts much more than China, so it got a lot worse. Just doesn't like it.",
+      "Knights Templar": "Catches people chasing pilgrims for now, but once you learn to ignore them it's pretty bad.",
+      "House of Lancaster": "Nothing this broken since 2021. It's a hundred thousand steps above everyone else."
     },
     "tiers": [
       {
@@ -3629,6 +4487,26 @@
       "English": 309,
       "Order of the Dragon": 1596
     },
+    "notes": {
+      "Holy Roman Empire": "Broken since that upgrade went automatic. Great eco and army early and mid, just meh super late.",
+      "House of Lancaster": "The passive eco is ridiculous, way too easy and safe, and the army's strong too. Still OP post-nerf.",
+      "English": "Way too passive for today's meta. All those farms are slow, and you lose relics and sacred sites.",
+      "French": "Great start with knights and crossbows, but easy to read and not as good later on.",
+      "Abbasid Dynasty": "Always 2TC then fighting back for the map, and you often lose relics and sacred sites meanwhile.",
+      "Mongols": "Super readable tower rush, and scaling takes so long you lose relics and sacred sites.",
+      "Chinese": "Barely hurt by the scout nerf, strong at every stage and an absolute carnage late.",
+      "Rus": "Took a real hit from the pro scout and bounty nerfs. Still up there, just barely.",
+      "Delhi Sultanate": "Basically no flaws. Strong early, mid and late, with those free elephants when you hit Imperial first.",
+      "Malians": "Great into almost everyone, though Delhi pressure looks really rough after the scout nerf.",
+      "Ottomans": "Slowish mid game, but free units, pikes to bring deer home and a great late game.",
+      "Byzantines": "Cistern nerf isn't a big deal. Rush five of them and the gathering bonus is crazy.",
+      "Japanese": "Not that bad, but the weak start means you're struggling to scale at high level.",
+      "Ayyubids": "Decent early, strong mid and keeps you on the map, though late game is kinda weak.",
+      "Jeanne d'Arc": "Weaker than French, but Joan gets super aggressive early and leaves the enemy's deer wide open.",
+      "Order of the Dragon": "Fewer villagers means you're always behind at high level, and the late game might be the worst.",
+      "Zhu Xi's Legacy": "Good early and mid, and cheaper second TC and farms fit the meta nicely. Late game's meh.",
+      "Knights Templar": "One of the best 2TC games around, plus a crazy wood eco so you can go hard on food."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -3693,6 +4571,26 @@
       "Mongols": 1047,
       "Order of the Dragon": 194,
       "English": 472
+    },
+    "notes": {
+      "House of Lancaster": "Manor booming puts you ahead whatever the opponent does, and the income is just really good.",
+      "Order of the Dragon": "Without pro scouts you run out of food super fast, and others do two TC better.",
+      "Delhi Sultanate": "Really strong. Fewer pro scouts around helps a lot, especially the Mali matchup going back their way.",
+      "Ayyubids": "Better now and good all round, but you've got to pick your maps at high level.",
+      "English": "Big disappointment. Two TC works again, but the economy's weak and others just do it better.",
+      "Ottomans": "Slower game is great news for them, though the military school build-up still takes ages.",
+      "Holy Roman Empire": "Maybe still the strongest. Crazy income and even more ways to play than before.",
+      "Rus": "Didn't really get weaker. Escort your scouts and you're fine, with quick relics against slower openings.",
+      "French": "Still get to pro scout while others mostly lost it, so they're still pretty good.",
+      "Jeanne d'Arc": "Very like French, just a bit worse, with a nice two TC style that can still all-in.",
+      "Japanese": "Very good on water, hybrid and some food-heavy maps, but this is only about land.",
+      "Chinese": "Pro scouting still felt strong, and with that income they haven't really changed.",
+      "Zhu Xi's Legacy": "Still very good, with income and fast pro scout research, so the nerf hurt others more.",
+      "Byzantines": "Could end up top tier with the faster later cisterns, but not quite sold on it yet.",
+      "Mongols": "Feels outdated. Built around tower rushes that got nerfed, and the economy's pretty bad.",
+      "Malians": "People need to relearn the old cow boom, but should end up pretty high once they do.",
+      "Abbasid Dynasty": "Maybe the biggest winner of the patch, since it's a pure two TC civ.",
+      "Knights Templar": "Lots of people rate it low, but played right with its tools it's really strong."
     },
     "tiers": [
       {
@@ -3764,6 +4662,26 @@
       "Abbasid Dynasty": 336,
       "English": 35
     },
+    "notes": {
+      "English": "Only really good on one map. Elsewhere it's useless now that 2TC is out of the meta.",
+      "French": "Really good with discounted pro scouts, but too many top civs counter it to go higher.",
+      "Holy Roman Empire": "Best in the game by a huge margin, the new Cistercian abbey tech made it completely insane.",
+      "Abbasid Dynasty": "2TC civs are totally out of the meta. Only the trade keeps it a touch ahead of English.",
+      "Mongols": "Improved a lot, early Mangudai pressure and the Khaganate semi-fast Imperial really work.",
+      "Chinese": "Gone full aggro with pro scouts and unit spam, and it's really, really good.",
+      "Rus": "The horse archer is ridiculously cost efficient, and it barely needs gold so it's hard to pressure.",
+      "Delhi Sultanate": "Only the late game keeps it up there. Early on it's countered by loads of civs.",
+      "Malians": "The pro scouts nerf barely touched its warrior scouts, so now it beats most civs clearly.",
+      "Ottomans": "Liking it more, the early spear meta and the pro scouts nerf both suit it.",
+      "Byzantines": "Slower to pressure but much better midgame now, though fast civs like HRE and China crush it.",
+      "Japanese": "Opening with spears to push deer changed everything, gone from never seen to drafted early.",
+      "Ayyubids": "Not convinced. Camels get countered and you basically have to win early in Castle.",
+      "Jeanne d'Arc": "Pretty much the same as French, just a bit clunkier since pro scouts come out slower.",
+      "Order of the Dragon": "Too slow for pro scouts and awful in Feudal. The high win rate is just bugged crossbows.",
+      "Zhu Xi's Legacy": "Much worse than China, you lose villagers to make officials and there's no archer.",
+      "House of Lancaster": "Fine, but the manor choices are tricky and lots of top civs counter it hard.",
+      "Knights Templar": "Way behind the meta. Weak in Feudal and everyone knows how to deny the pilgrims now."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -3834,6 +4752,26 @@
       "English": 197,
       "Order of the Dragon": 435
     },
+    "notes": {
+      "Holy Roman Empire": "Pro scouting's still great here, and the gathering chapel means you can do pretty much anything.",
+      "Rus": "Pro scouts straight into fast castle cavalry gives crazy map control and income, even after the nerf.",
+      "Abbasid Dynasty": "Pretty bad. Its late tournament wins felt like surprise picks, people just don't practice against it.",
+      "English": "One TC can't keep up and 2TC is too slow. Pushing deer with men-at-arms delays it even more.",
+      "Byzantines": "The cistern cost change hurts the start a bit, but the economy gets crazy from there.",
+      "Malians": "Pretty strong and popular, with the cow boom or an all-in javelin build off deer and cows.",
+      "Order of the Dragon": "Same old story. Its 2TC showed up, but never looked convincing against the top civs.",
+      "Chinese": "Pro scouting upgrades so fast there's not much you can do. Food can dry up later, though.",
+      "Zhu Xi's Legacy": "Same deal as China: masses tons of units super quick with pro scouts, very hard to stop.",
+      "Ayyubids": "Awful tournament results. Neither deer pushing nor pro scouting really works for it right now.",
+      "French": "Underrated, winning lots even on pro scout maps. Lose your first knights and it can fall apart.",
+      "Jeanne d'Arc": "Same reasons as French: puts on pressure and scales great, the economy just takes some building.",
+      "House of Lancaster": "Still really good after tons of nerfs. Dark Age harass, and it's super hard to punish.",
+      "Delhi Sultanate": "Heartbreaking, but it's just not good right now, and drafts make its maps predictable.",
+      "Japanese": "Pro scout nerfs helped a lot. Push that first deer in with spearmen and you're swimming in food.",
+      "Ottomans": "Lots of untapped potential. Push deer, fast castle and mass Sipahi is really fun.",
+      "Mongols": "All over the place. Nobody's settled on a style, and it went downhill as the tournament went.",
+      "Knights Templar": "That big win rate came from basically two maps. Still needs time to be figured out."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -3903,11 +4841,31 @@
       "Ottomans": 940,
       "Delhi Sultanate": 845,
       "Mongols": 900,
-      "Order of the Dragon": 279,
-      "Ayyubids": 295,
-      "Knights Templar": 291,
+      "Order of the Dragon": 291,
+      "Ayyubids": 366,
+      "Knights Templar": 399,
       "Abbasid Dynasty": 261,
       "English": 126
+    },
+    "notes": {
+      "Holy Roman Empire": "Even stronger than expected. That 40% gathering boost pumps out a pile of units really fast.",
+      "English": "Maybe the worst at top level. Lovely economy, but they keep dying before reaching Imperial.",
+      "French": "The meta's still all about knights, and they're very, very strong at that.",
+      "Abbasid Dynasty": "One of the three weakest in the tournament, at best a hair above English.",
+      "Order of the Dragon": "A quick second TC into Burgrave looked terrifying in some matchups. Barely used until the playoffs, so there's potential.",
+      "Knights Templar": "Mostly a spearman and tower rush cheese. Dangerous the first time, much less once people know it's coming.",
+      "Ayyubids": "You're naturally a bit behind, and the top civs tear it apart. Fine against most of the rest.",
+      "Rus": "The best of this bunch. Even after the nerf, defend your deer and the old plan works.",
+      "Zhu Xi's Legacy": "Basically even with Chinese, just personal taste. Would first pick these for the head-to-head.",
+      "Chinese": "Complete civ, great late game and siege, and those Imperial Officials do crazy work.",
+      "House of Lancaster": "Spams tons of units for next to nothing with those manors. Would even put them over French.",
+      "Malians": "Can beat pretty much anyone if they slip up, but the matchups are mostly just okay.",
+      "Jeanne d'Arc": "All about forcing mistakes. If the other player doesn't make any, you'll often lose.",
+      "Byzantines": "The nerf barely hurt. They kept getting tower rushed all tournament and mostly held anyway.",
+      "Delhi Sultanate": "Big nerf, mostly to pro scouts, and now too many civs beat them.",
+      "Mongols": "Tower rush is very strong, though fast Imperial lost some shine. More of a snipe pick.",
+      "Ottomans": "Everyone underrated them in the tournament. Plenty of bad matchups, but they can beat anyone.",
+      "Japanese": "Biggest surprise of the tournament. Cheaper barracks, and now they can actually fight in Feudal."
     },
     "tiers": [
       {
@@ -3979,8 +4937,8 @@
       "Byzantines": 474,
       "Jeanne d'Arc": 196,
       "French": 254,
-      "Malians": 378,
-      "Delhi Sultanate": 378,
+      "Malians": 380,
+      "Delhi Sultanate": 371,
       "Ayyubids": 557,
       "Order of the Dragon": 566,
       "Mongols": 307,
@@ -3988,6 +4946,26 @@
       "Knights Templar": 608,
       "English": 160,
       "Abbasid Dynasty": 257
+    },
+    "notes": {
+      "Holy Roman Empire": "Maybe not the outright best anymore, but that economy makes no sense and they open spears well too.",
+      "Rus": "Still great thanks to the economy and horse archers, and they play exactly the same.",
+      "Chinese": "The economy keeps them up there, but only just, since early spear openings really bother them.",
+      "English": "Still pretty bad. A two TC civ, and men-at-arms are too expensive and slow for early pressure.",
+      "Jeanne d'Arc": "Liking them less and less, since any early spear pressure hurts and nearly every meta civ counters them.",
+      "French": "They're okay and playable, but early aggression hurts and the meta civs counter them hard.",
+      "Abbasid Dynasty": "Maybe the worst in the game, needing extra town centers in a meta that won't let you.",
+      "Mongols": "Got carried away last time. People know to hit hard right as you're saving up for Imperial.",
+      "Malians": "Pretty mediocre with everyone opening spears. Loads of civs wreck it, and Lancaster's nearly unplayable.",
+      "Delhi Sultanate": "Same spot as last time, nothing's really changed.",
+      "Ottomans": "Economy's too weak and the mid game's rough. Keeps winning with it on stream, still doesn't like it.",
+      "Byzantines": "Competes with everything and holds spear pushes well, just a bit short of the very top.",
+      "Japanese": "The spear opening is nasty, but people deny your deer now and the mid game isn't much.",
+      "Ayyubids": "Just can't go on the same level as the four clearly better civs.",
+      "Order of the Dragon": "Playable, and the best two TC civ right now, especially on maps with loads of sheep.",
+      "Zhu Xi's Legacy": "Had it high last time and is sticking with that.",
+      "Knights Templar": "Really bad. It's a two TC civ, and this meta does it no favours.",
+      "House of Lancaster": "Possibly the best in the game again. The spear opening is crazy and manors put you way ahead."
     },
     "tiers": [
       {
@@ -4059,6 +5037,26 @@
       "English": 5,
       "Abbasid Dynasty": 263
     },
+    "notes": {
+      "English": "Mill buffs are noticeable, but pro scouts are still way better on land. Water helps it.",
+      "French": "Untouched while the top civs got nerfed, popular on hybrid lately, but just okay on land.",
+      "Holy Roman Empire": "Inspiration nerf hurts a bit, but it's still very good, and a monster on hybrid maps.",
+      "Abbasid Dynasty": "Cheaper villagers and tech help, but pro scouts still beat its boom. One of the weakest.",
+      "Mongols": "On the rise. People are nailing the Khaganate fast Imperial, and it's really good on hybrid too.",
+      "Chinese": "New king. The other top civs got nerfed, this one didn't, and nothing on land counters it.",
+      "Rus": "Right behind China, and even better on maps with tons of deer or gold.",
+      "Delhi Sultanate": "Starting to like it again, it competes well now that the big three got nerfed.",
+      "Malians": "Hard counters meta civs like Rus, and there's now a comfy tower build against spear rushes.",
+      "Ottomans": "On the way up. The vizier rework helped, and that villager production one is huge.",
+      "Byzantines": "Favourite civ, but China and HRE counter it and it's bad on water.",
+      "Japanese": "Still great on hybrid, but sinking on land. No more pushing deer and the gold runs out fast.",
+      "Ayyubids": "That camel and dervish pressure is really hard to hold for some civs, and it's great on hybrid.",
+      "Jeanne d'Arc": "That early knight plus Jeanne kicks you off your resources, and spears don't save you.",
+      "Order of the Dragon": "Great on water, but so, so weak on land and hybrid.",
+      "Zhu Xi's Legacy": "God of hybrid maps right now, great on water and pretty good on land too.",
+      "House of Lancaster": "Manor tech and Yeoman nerfs knocked it from first to about third. Still shines on land.",
+      "Knights Templar": "Worst civ on land, but the best on water by a mile."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -4129,6 +5127,26 @@
       "Abbasid Dynasty": 359,
       "English": 72
     },
+    "notes": {
+      "English": "Much better than it was, but forced into 2TC in a pro scouts meta, so it's still bad on land.",
+      "French": "Wins a whole lot of matchups, especially Lancaster, but Rus and China hold it back.",
+      "Holy Roman Empire": "Nothing sudden, the meta just moved past it. Pretty mediocre right now.",
+      "Abbasid Dynasty": "Probably counters Lancaster with its TC boom, but struggles a lot against pro scout civs.",
+      "Mongols": "Still decent on land thanks to fast Imperial Khaganate, though most maps don't allow trade.",
+      "Chinese": "Best in the game by a mile, no counter at all on land and seemingly always banned.",
+      "Rus": "Turns out it has very hard counters in Delhi, Malians and Byzantines, easy to exploit in drafts.",
+      "Delhi Sultanate": "Rated it low for ages, but apart from a couple of rough ones every matchup's playable.",
+      "Malians": "Barely any bad matchups now that people learned to hold early pushes and cow boom.",
+      "Ottomans": "Weak on water, but on land it's really competitive and even good into Rus.",
+      "Byzantines": "The new fast castle into cataphracts and longbows is broken if you arrive unharmed.",
+      "Japanese": "The new long Feudal with archers starves opponents of deer. Really good on land and hybrid.",
+      "Ayyubids": "Decent, nothing more. The early eco helps, but the pro scouts meta isn't kind to it.",
+      "Jeanne d'Arc": "Economically much slower than French, and she only shines at level three, which rarely happens.",
+      "Order of the Dragon": "Great on water, but on land the Feudal is so bad you fall behind everyone.",
+      "Zhu Xi's Legacy": "Really, really good on land and water, just clearly a step behind China.",
+      "House of Lancaster": "The big bait of the tournament. Everyone expected a monster and it's actually pretty mediocre.",
+      "Knights Templar": "Best by far on water and hybrid, but possibly the worst in the game on land."
+    },
     "tiers": [
       {
         "tier": "S+",
@@ -4198,6 +5216,26 @@
       "Abbasid Dynasty": 57,
       "Order of the Dragon": 193,
       "Knights Templar": 598
+    },
+    "notes": {
+      "Abbasid Dynasty": "Pro scouts and castle rushes are good, two TC isn't, and that's all they do. Sucks.",
+      "Chinese": "Got banned in every single series last tournament. Just overpowered.",
+      "Zhu Xi's Legacy": "Pretty much the same reasons as Chinese, just a bit weaker with fewer villagers.",
+      "Order of the Dragon": "Fine at low levels, but way too slow and hard to defend with at the top.",
+      "Jeanne d'Arc": "Basically French but slower, and Jeanne is way too easy to snipe up there.",
+      "English": "Garbage for ten minutes, then nearly unbeatable with all those farms. Getting there is the problem.",
+      "Ottomans": "Ridiculously strong units, but getting there is tough against the fast top civs.",
+      "French": "Decent all-around pick that does well, but doesn't really shine at anything.",
+      "Knights Templar": "Best civ by far on water and hybrid, but terrible on land.",
+      "Byzantines": "Everyone's all over them. Cataphracts plus longbows just kill everything.",
+      "Mongols": "Not a go-to pick on land, though great into Byzantines. Loves playing them anyway.",
+      "Rus": "Went three and ten in the tournament. Still good, just not what it used to be.",
+      "Holy Roman Empire": "Tons of resources, but you eat through food fast and can suddenly just be dead.",
+      "House of Lancaster": "Fell off quite a bit after all the nerfs, and people learned to deal with manors.",
+      "Malians": "Got picked early all tournament, with no real auto-loss matchups. Just good all around.",
+      "Ayyubids": "Very good on hybrid. On land, some matchups are great and others really rough.",
+      "Delhi Sultanate": "Saw real play this tournament with more maps for them. Not crazy, but still alive.",
+      "Japanese": "Can't believe it either, but got destroyed by them and didn't know how to counter it."
     },
     "tiers": [
       {
@@ -4274,6 +5312,26 @@
       "Mongols": 399,
       "Abbasid Dynasty": 315
     },
+    "notes": {
+      "English": "Gone up a bit. Nice on water and hybrid, but the big pro scout civs still hurt it on land.",
+      "French": "Loving it lately. Knights early, then arguably the best late game with Red Palace and arbaletriers.",
+      "Holy Roman Empire": "Good on paper with pro scouts and chapel, but gold and food run out fast and it keeps losing.",
+      "Abbasid Dynasty": "Probably the worst in the current meta. So slow, and it doesn't defend very well either.",
+      "Mongols": "Much worse now that people learned to beat the Khaganate fast Imperial. Poor on hybrid too.",
+      "Chinese": "Still really great, barely changed, and maybe the best thing on land right now.",
+      "Rus": "Turns out you don't have to rush horse archers. Feudal heavy cav dodges the old counters.",
+      "Delhi Sultanate": "Winning almost everything with it. Just wall up, wait, and let the free upgrades pay off.",
+      "Malians": "Fine, but it lives and dies by the spawn, especially where the gold is.",
+      "Ottomans": "Climbing again. Great Feudal pressure, very nice on hybrid and really fun on land lately.",
+      "Byzantines": "Not as scary anymore, partly since Rus players adapted and it stopped hard countering them.",
+      "Japanese": "Very good on land and hybrid, though everyone probably got a bit overexcited about it.",
+      "Ayyubids": "Really good on hybrid and hard counters Malians, but not much special elsewhere.",
+      "Jeanne d'Arc": "Basically a slower French with Jeanne. Annoying to face, but not that convincing.",
+      "Order of the Dragon": "Great on water, awful elsewhere. No power spike, and you reach Castle way too late.",
+      "Zhu Xi's Legacy": "Can have a great eco, but no archers really hurts in an archer and knight meta.",
+      "House of Lancaster": "Maybe the most broken right now. Lords and yeomen under the enemy TC and they can't do anything.",
+      "Knights Templar": "A monster on water and good on hybrid, but still pretty bad on land."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -4343,6 +5401,26 @@
       "Order of the Dragon": 1001,
       "Jeanne d'Arc": 1059,
       "Abbasid Dynasty": 1103
+    },
+    "notes": {
+      "Chinese": "Super broken right now. Taxes bring a mountain of gold, and that late game hand cannon mass is insane.",
+      "Byzantines": "So many longbows it feels like facing two or three TCs. Kill them early or never.",
+      "Japanese": "Counters the two top civs, and those mounted samurai are uncontestable once they get going.",
+      "Zhu Xi's Legacy": "Really good right now, and the late game almost rivals Chinese, minus the hand cannons.",
+      "Rus": "People mostly figured out how to beat them, but that economy is still one of the best.",
+      "Malians": "Cows mean no farm transition, so they can flood you right when you're switching to farms.",
+      "Holy Roman Empire": "Fell off a lot after past nerfs. Feels pretty basic, though still great on water.",
+      "French": "Great early and in long games, but you need really good APM to pull it off.",
+      "Delhi Sultanate": "Used to be their worst civ, now loving it. All that free tech makes late game broken.",
+      "House of Lancaster": "Doing well in tournaments, but only a few maps really suit them and it takes skill.",
+      "Ottomans": "Sipahi make the late game almost impossible to counter, but you've got to be good.",
+      "Ayyubids": "Just kind of mid right now, though definitely pick them on hybrid maps.",
+      "Mongols": "Still a force, with strong aggression and great mobility, but the missing walls hurt.",
+      "English": "Not bad, just not as good as the rest. You're often stuck going two TC.",
+      "Order of the Dragon": "Stay alive to Castle and they pop off, but it's nothing they'd ever first pick.",
+      "Jeanne d'Arc": "If you can't find fights to level her up, it's no fun. Just pick French.",
+      "Abbasid Dynasty": "So hard to defend with, and doesn't recommend them anymore if you're trying to win.",
+      "Knights Templar": "Amazing on water because of the design, but so bad on land they'd rather play Abbasid."
     },
     "tiers": [
       {
@@ -4419,6 +5497,26 @@
       "Order of the Dragon": 880,
       "English": 126
     },
+    "notes": {
+      "English": "The 2TC boom is painfully slow, and at high level there's hardly a good matchup left.",
+      "French": "Not a personal favourite and not super strong right now, but in some players' hands they're a beast.",
+      "Holy Roman Empire": "Gets worse every day on land, now even losing matchups that used to be fine.",
+      "Abbasid Dynasty": "Still weak, but that new build order lets them at least compete.",
+      "Mongols": "Decent on some maps. Not good, but not that bad either.",
+      "Chinese": "Easily the best on land, beats pretty much anyone and has basically no counter.",
+      "Rus": "Just too many counters, even if the new Feudal style holds up a bit better.",
+      "Delhi Sultanate": "Feels more broken every time. Just reach Castle alive, drop an elephant, and it's silly.",
+      "Malians": "Really growing on them with the new style, easily a top three civ right now.",
+      "Ottomans": "Hardly any good matchups. The maps favor pro scouts and staying in Feudal just loses.",
+      "Byzantines": "Same as ever. Great if nobody pressures you early, awful if they show up with spears.",
+      "Japanese": "Easily one of the best right now, now that they're making cavalry in Feudal.",
+      "Ayyubids": "Still good into slow civs, but the meta's really unfavorable until something changes.",
+      "Jeanne d'Arc": "French that pressures a bit later, then Joan levels up and makes it a bit better.",
+      "Order of the Dragon": "Chat was right all along, it's really bad. Only some 2TC maps make it playable.",
+      "Zhu Xi's Legacy": "Found a super easy, aggressive build that's actually pretty strong.",
+      "House of Lancaster": "Great into almost everything, though China and Mali counter it.",
+      "Knights Templar": "Opening spears wins a few matchups, but they lose way too hard to everything else."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -4488,6 +5586,26 @@
       "Knights Templar": 363,
       "Order of the Dragon": 279,
       "English": 279
+    },
+    "notes": {
+      "Chinese": "By far the best, just broken. Pro scouts, fast castle, tons of units, it's all way too good.",
+      "House of Lancaster": "People found a new way to play it, Abbey of Kings and just mass units. Kings and lords are so tanky.",
+      "Zhu Xi's Legacy": "Plays a lot like China for the same reasons, China just has the better eco.",
+      "Byzantines": "People figured it out against pro scouts a while ago, and it's a top pick all the time.",
+      "Japanese": "Very strong even on land now, with a great economy, yumi archers and mounted samurai.",
+      "Order of the Dragon": "Slow and bad on land. Would rather have ten normal knights than five fancy ones.",
+      "English": "On land maps it's just very slow and very bad. Water is where it actually gets played.",
+      "Abbasid Dynasty": "Not that bad. 2TC is super hard to pull off, but when you do the economy feels really strong.",
+      "Knights Templar": "Best on water, but mega doodoo on pure land, three villagers behind and pilgrims are hard to get.",
+      "Malians": "No real hard counters, so it's an okay pick into anything.",
+      "Rus": "Might be controversial, but too many of the top civs counter it to put it any higher.",
+      "Jeanne d'Arc": "Slower than French, and if she gets sniped it's like losing a third of your army.",
+      "French": "Really strong and just feels better than Jeanne, smoother transitions and more units.",
+      "Holy Roman Empire": "Has fallen off and others get picked over it, but it's still pretty strong and fun to play.",
+      "Mongols": "Mangudai can do a lot, but lose one or two and your pressure's gone. You have to play really well.",
+      "Delhi Sultanate": "Still a very good civ with some bad counters, and the transitions are trickier than they look.",
+      "Ayyubids": "Feels either unbeatable or terrible. The manjaniq push is nasty if you can get there.",
+      "Ottomans": "Lots of pros are picking it up lately, but not fully sold. This might be the wrong call."
     },
     "tiers": [
       {
@@ -4573,6 +5691,30 @@
       "Knights Templar": 803,
       "Abbasid Dynasty": 275
     },
+    "notes": {
+      "English": "The deer buff gets 2TC fast castle up much sooner. Better, though still not really meta.",
+      "French": "The pro scout nerf hurts enough to knock it off the top, probably for good.",
+      "Holy Roman Empire": "The pro scout change pushed it from okay to pretty bad on land.",
+      "Abbasid Dynasty": "Still really bad. It's not a 2TC meta, and going 2TC here will probably get you killed.",
+      "Mongols": "Barely touched and pretty mediocre, but weaker deer might actually help its Mangudai harass.",
+      "Chinese": "Pro scout nerf or not, the start is still insane, you just need some villagers on gold now.",
+      "Rus": "Worst hit by the patch: food runs out fast, cabins got nerfed and horse archers too.",
+      "Delhi Sultanate": "Barely felt the changes. Pretty good depending on the map, just not one of the best.",
+      "Malians": "Nothing changed for it, but it gained a lot just from everyone else's pro scouts getting nerfed.",
+      "Ottomans": "Was already climbing, and the pro scout nerf makes it look even better.",
+      "Byzantines": "Doesn't play pro scouts, so it's even better than before by comparison.",
+      "Japanese": "Never needed pro scouts, so the nerf to everyone else helps it a bit.",
+      "Ayyubids": "Pretty much the same: nice on water and hybrid, pretty mediocre on land.",
+      "Jeanne d'Arc": "Lost out on pro scouts like French did, but going for boar gives Jeanne experience too.",
+      "Order of the Dragon": "Was already bad and now can't even pro scout. Only decent on water.",
+      "Zhu Xi's Legacy": "God of hybrid and maybe best on water now, only a bit worse on land.",
+      "House of Lancaster": "The manor rework is a bit slower at first, but it gets really good quickly.",
+      "Knights Templar": "The dock nerf wrecked it on hybrid maps, and now it's one of the worst.",
+      "Golden Horde": "Unbelievably bad. Late to everything, and even holding a simple spear rush is painful.",
+      "Macedonian Dynasty": "Great Castle knights, but it's so slow with a weak early eco in a very fast meta.",
+      "Sengoku Daimyo": "Best of the new ones thanks to yatai food, but openings with spears are a real problem.",
+      "Tughlaq Dynasty": "Super slow and weak early, though the new elephant monk play is completely busted."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -4650,6 +5792,29 @@
       "Knights Templar": 805,
       "English": 77,
       "Tughlaq Dynasty": 990
+    },
+    "notes": {
+      "English": "Put the second TC on deer and they hit your gold, and the other way round. Sorry, fans.",
+      "French": "Hit hard by the pro scouts nerf, deer run out right when knight production matters most.",
+      "Holy Roman Empire": "Just really, really bad on land, with barely a single good matchup.",
+      "Abbasid Dynasty": "Pretty bad on land, though the military wing build with horsemen pressure isn't terrible.",
+      "Mongols": "Great tournament results lately, helped by the pro scouts nerf and small maps like Cliffside.",
+      "Chinese": "Still up there but slipping fast, with more and more matchups starting to hurt.",
+      "Rus": "People act like it's the worst now, but it's still pretty good with the right build.",
+      "Delhi Sultanate": "Kept its pro scouts while others got nerfed, and the meta shifting to Feudal units suits it.",
+      "Ottomans": "Getting wrecked by pure sipahi in fights that looked won a month ago. Maybe it's bugged.",
+      "Byzantines": "Turns out lots of civs can just skip pro scouts and pressure it hard. Still pretty good.",
+      "Japanese": "Gotten a lot worse on land, since rivals pressure now and starve the rush to Castle.",
+      "Ayyubids": "Same matchups as always, but win rates are great and a quick Castle build is showing up.",
+      "Jeanne d'Arc": "French but a bit worse, and super boring having to babysit her the whole game.",
+      "Order of the Dragon": "Never liked it, but people are beating really good players with it on ladder. Something's there.",
+      "Zhu Xi's Legacy": "Not a fan on land. The pro scouts nerf hurt and Feudal palace guards don't do much.",
+      "House of Lancaster": "Best in the game by far. The one-manor fast castle build is just broken right now.",
+      "Knights Templar": "Very bad on land, its only real option is 2TC and that's not the meta.",
+      "Golden Horde": "Judged without the bugged kipchak splash. Torguud are crazy from Castle, not much else though.",
+      "Macedonian Dynasty": "Great from Castle, but the Feudal eco is so bad that nearly everyone eats it alive.",
+      "Sengoku Daimyo": "Hard to play, but totally convinced it's broken at the top level, mainly thanks to shinobi.",
+      "Tughlaq Dynasty": "Worst civ on land by miles. Healer elephants are pricey and too slow to leave the base."
     },
     "tiers": [
       {
@@ -4733,6 +5898,30 @@
       "Abbasid Dynasty": 84,
       "Order of the Dragon": 143,
       "Knights Templar": 583
+    },
+    "notes": {
+      "Chinese": "Still really good. Very strong timings, tons of units super fast, and it keeps getting banned.",
+      "Abbasid Dynasty": "Just sucks. The age up is so slow that the fast dives everyone does now wreck you.",
+      "Order of the Dragon": "You basically have to two TC, and under any pressure the food runs out really, really quickly.",
+      "Japanese": "They just never run out of food thanks to that storehouse landmark. Nearly permabanned in tournaments.",
+      "Delhi Sultanate": "Really good, and they gained from the pro scouting nerf, just not quite top tier next to the others.",
+      "House of Lancaster": "The manor nerf barely did anything, you still get loads of income from them.",
+      "Sengoku Daimyo": "Absolutely ridiculous. Shinobi are completely broken, and the early yatai put you workers ahead.",
+      "Malians": "Does fine into nearly everyone, and the pro scouting nerf helped since they never leaned on it.",
+      "Knights Templar": "Got some buffs but still not good. Two TC is the only way, and surviving that is rough.",
+      "Jeanne d'Arc": "Too slow, and it feels like an off-brand French, so you might as well play French.",
+      "French": "Still pretty good with some nice matchups, but the pro scout nerf definitely took away some power.",
+      "English": "Bit better with the campfire buff, but still too slow to reach the point where farms go crazy.",
+      "Zhu Xi's Legacy": "Fell off hard. Without fast pro scouting you run out of food really quickly.",
+      "Mongols": "Better than English or JD on land, but getting to Imperial for the free units is the problem.",
+      "Byzantines": "Just insane once they're set up, and slower games since the pro scout nerf help loads.",
+      "Rus": "Not dead like everyone says. Still decent passive gold and horse archers, people just need to figure it out.",
+      "Ottomans": "Insufferable and picked instantly. With pro scouting nerfed the game's slower, so they get time to produce.",
+      "Holy Roman Empire": "Fell off a building. Nerfs to both Aachen Chapel and pro scouting, and it just feels meh now.",
+      "Macedonian Dynasty": "Not as bad as people say, but the silver edge takes ages and others do everything a bit better.",
+      "Ayyubids": "Really strong right now. Slower games give them time for camel lancers and that nasty manjaniq timing.",
+      "Golden Horde": "Broken if they ever reach late game, but it's so slow that top players just kill you first.",
+      "Tughlaq Dynasty": "Broken on hybrid maps, but on land it's one elephant push that takes forever to get going."
     },
     "tiers": [
       {
@@ -4822,6 +6011,30 @@
       "Golden Horde": 1579,
       "Abbasid Dynasty": 1679
     },
+    "notes": {
+      "House of Lancaster": "Manor changes barely matter, and it doesn't rely on pro scouts, so it counters lots of good civs.",
+      "Malians": "Pros keep first-picking it. The pro scout changes skipped it and loads of people can't counter it.",
+      "Chinese": "Farm transition comes sooner now, which hurts, but it's still doing very well late.",
+      "Japanese": "Cheap, fast Yumi, free food from farms and no pro scout trouble. It can just do it all.",
+      "Sengoku Daimyo": "You get absurd numbers of fast Yumi, and the shinobi make everything hit way harder.",
+      "Ottomans": "Didn't expect this. Great on lots of maps and ages, and hurting them barely seems to matter.",
+      "Byzantines": "Still extremely good, just really predictable, and the top civs all deal with it well.",
+      "Delhi Sultanate": "A personal favourite with real bad matchups. Either you're way ahead or stuck in your base.",
+      "French": "Extremely strong Feudal on land, naturally great eco, and cheap knights off early keeps.",
+      "Macedonian Dynasty": "Really straightforward and noob friendly: get to Castle, upgrade your cav and spam units.",
+      "Ayyubids": "People keep finding new styles, and a pile of Castle manjaniks is pretty much unkillable.",
+      "Rus": "Took a double nerf but still gets good timings and has other options than horse archers.",
+      "Jeanne d'Arc": "Player pick thing. In good hands it's oppressive, because it's hard not to fight those knights.",
+      "Zhu Xi's Legacy": "Hit hard by the pro scout change, and no clue what it wants to do on land now.",
+      "Holy Roman Empire": "Great on hybrid, but a bit weird on land right now, especially without relics.",
+      "Mongols": "Always feels behind on land with tons of bad matchups, though it does great on hybrid.",
+      "Tughlaq Dynasty": "People figured out the early all-ins. Better on hybrid, and still not really figured out.",
+      "Order of the Dragon": "Does fine on hybrid and water thanks to chapel eco, but lots of civs counter it on land.",
+      "Knights Templar": "Used to be the broken water civ, now it's losing games it never did. Seems mid identity shift.",
+      "English": "Hasn't really tried it lately, but wants to mess around with a 1TC White Tower style.",
+      "Golden Horde": "Broken, bugged and hated by everyone right now, and probably getting changed soon.",
+      "Abbasid Dynasty": "Not sure with all the pro scout changes. 2TC might be good again, needs more testing."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -4894,6 +6107,30 @@
       "Abbasid Dynasty": 374,
       "Order of the Dragon": 82,
       "English": 321
+    },
+    "notes": {
+      "Order of the Dragon": "Units cost double and there aren't enough of them. Sees some water and hybrid play, never land.",
+      "Japanese": "Free farms, great samurai and archers, can fight early or fast castle. Keeps getting banned in the tournament.",
+      "House of Lancaster": "Way more units than anyone and a really good economy, even with the lord nerf. Too strong.",
+      "Byzantines": "Reach Castle unharmed and it's hard to lose with all those free units.",
+      "English": "Just too slow. If you ever get all the farms going you almost can't lose, but good luck.",
+      "Abbasid Dynasty": "Almost bottom, but at least it has some matchups where it works, mostly against slow starters.",
+      "Jeanne d'Arc": "Good into Delhi or Mongols, but the eco isn't good enough for top level. Here's hoping for that rework.",
+      "Malians": "Lost some cow income, but the cow boom's still very good and it's getting picked early.",
+      "Chinese": "Still very, very strong, using that deer momentum to hit Castle or bury you in Feudal.",
+      "Ayyubids": "Really hotly picked. The pro scout nerf helped, and the Castle timing is strong now.",
+      "Ottomans": "The pro scout nerf helped it loads, and sipahi are wild, maybe the best unit in the game.",
+      "Golden Horde": "Very slow to get going, but if you do reach Castle with the upgrades it pumps units like crazy.",
+      "Delhi Sultanate": "Very good civ, just with some really bad matchups, so be careful where you pick it.",
+      "French": "Some might go lower, but it's pretty strong and fun, and doesn't depend on pro scouts.",
+      "Mongols": "Not great on land, but Mangudai fast Imperial or trade can still work on some maps.",
+      "Holy Roman Empire": "Fell harder than anyone after the pro scout nerfs, and it's a bit of a mystery why.",
+      "Knights Templar": "Bad on land since the wood bonus barely works, but 2TC has been feeling pretty nice lately.",
+      "Sengoku Daimyo": "Still very good, but the shinobi nerfs mean it's not one of the best anymore.",
+      "Rus": "Fell off quite a bit, but faster age up from hunting cabins keeps it pretty good.",
+      "Zhu Xi's Legacy": "Still good on land for the same reasons as China, just with a much worse economy.",
+      "Tughlaq Dynasty": "Healer elephants got nerfed, so the one TC all-in is meh. Honestly a big question mark.",
+      "Macedonian Dynasty": "Nobody else was picking it in the tournament, but it's okay. Eco could use a little help."
     },
     "tiers": [
       {
@@ -4970,6 +6207,7 @@
     "creator": "Corvinus1",
     "video": "https://www.youtube.com/watch?v=ootuR5D81P0",
     "timestamps": {},
+    "notes": {},
     "tiers": [
       {
         "tier": "S",
@@ -5047,6 +6285,30 @@
       "Mongols": 398,
       "Macedonian Dynasty": 1274,
       "English": 43
+    },
+    "notes": {
+      "English": "Maybe the worst at top level. Everyone knows how to punish 2TC now, and 1TC has nothing.",
+      "French": "Super underrated at the top, and the no pro scout quick second knight is really working.",
+      "Holy Roman Empire": "Just keeps declining. Loses hard on land, and it isn't even fun to play anymore.",
+      "Abbasid Dynasty": "Was underrated. Mixing the 2TC and aggressive military wing builds makes lots of matchups playable.",
+      "Mongols": "Really bad on land, with maybe only English and OotD to beat. Water and hybrid are okay.",
+      "Chinese": "Still very good and flexible, just not as broken since the deer run out so fast.",
+      "Rus": "Far from dead. Four pro scouts puts a ridiculous amount of pressure on the other base.",
+      "Delhi Sultanate": "Turns out sacred sites aren't even needed. All those free techs win the game anyway.",
+      "Malians": "A former favourite that's gotten a lot worse on land, since others learned to adapt.",
+      "Ottomans": "Feudal sipahi are so absurd it honestly seems bugged. Nearly impossible to beat.",
+      "Byzantines": "Same story as always: amazing in some matchups, countered really hard in others.",
+      "Japanese": "Not broken, and not the best anywhere, but it's really good on every kind of map.",
+      "Ayyubids": "The new industry wing build is nuts, camels in Castle without even needing much gold.",
+      "Jeanne d'Arc": "Was underrated. Basically French but a bit slower, plus Jeanne.",
+      "Order of the Dragon": "Decent on pure water, horrible on land.",
+      "Zhu Xi's Legacy": "Very mediocre and way overrated. People draft it highly and then it loses.",
+      "House of Lancaster": "A bit worse on land with lots of counters, but it's crazy on water and hybrid.",
+      "Knights Templar": "Still really good where the water's worth a dock, but bad on land.",
+      "Golden Horde": "Had it super underrated. Leave it alone and the army scales like crazy, though water is bad.",
+      "Macedonian Dynasty": "Better on land than people think, but horrible on water and hybrid.",
+      "Sengoku Daimyo": "Really overrated. Not bad, but kept losing with it and beating it.",
+      "Tughlaq Dynasty": "Ridiculously good on water and hybrid, but by far the worst on land."
     },
     "tiers": [
       {
@@ -5126,6 +6388,30 @@
       "English": 69,
       "Tughlaq Dynasty": 95
     },
+    "notes": {
+      "English": "Really bad, and nobody's found a build that changes that.",
+      "Tughlaq Dynasty": "People know how to counter the elephants now, and the rest of the civ is pretty bad.",
+      "French": "Loving them more and more lately and playing them loads off stream.",
+      "Holy Roman Empire": "Pretty mediocre on land. The unique upgrades are the only real thing going for them.",
+      "Abbasid Dynasty": "No more ranking them so low. Really versatile, and the 2TC booms hard when allowed.",
+      "Mongols": "Only fast Imperial sort of works, and plain archers handle their Mangudai easily.",
+      "Chinese": "Nothing's changed. Lots of army and an economy that's just too good for most civs.",
+      "Rus": "Almost everyone counters them in this meta. Just not a fan anymore.",
+      "Delhi Sultanate": "Sacred sites are optional now. Survive to Castle with a few relics and they're great.",
+      "Malians": "Anyone can open spears against them now, and that hurts a lot.",
+      "Ottomans": "Really good, just not as good as that last list made them out to be.",
+      "Byzantines": "Everyone opens spears to cut off your berries now, though they've still got strong stuff.",
+      "Japanese": "One of the best fast castles by far, with scary mounted samurai.",
+      "Ayyubids": "People learned to stop that Dervish build by hitting your gold and food.",
+      "Jeanne d'Arc": "Basically French with a slightly worse eco, and way more annoying to micro.",
+      "Order of the Dragon": "Not as awful as thought, but it's easy to die in Feudal to aggression.",
+      "Zhu Xi's Legacy": "Normal pro scout civ, but it hard counters Delhi and Japanese, so it has a niche.",
+      "House of Lancaster": "One of the best on small maps, a bit worse on bigger ones but still very good.",
+      "Knights Templar": "A tournament loss was eye-opening. 2TC with spears can work on some maps.",
+      "Golden Horde": "Winning lots with them, but spear openings hard counter and nothing's really broken.",
+      "Macedonian Dynasty": "The most broken civ by far, now that everyone's figured out the right build.",
+      "Sengoku Daimyo": "Way too slow, and lose your Yatai to spears and you're behind the whole game."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -5204,6 +6490,30 @@
       "Abbasid Dynasty": 171,
       "English": 78
     },
+    "notes": {
+      "English": "Maybe the weakest right now. Way too slow on open maps and it's really hard to leave base.",
+      "Abbasid Dynasty": "Same problem as two TC English: you give up map control. Great late, if you get through the mid game.",
+      "French": "Really good and drafted early, but some of the very best civs are hard matchups.",
+      "Holy Roman Empire": "Wants a fast castle but does it worse than others, with average units and a much weaker economy.",
+      "Mongols": "Pretty weak on land at high level. A bit too slow, and the tower rush isn't scary anymore.",
+      "Chinese": "Still one of the best despite the nerfs. The army's only average, but the economy makes up for it.",
+      "Rus": "Took lots of nerfs, especially pro scouting and early Castle horse archers. Still decent, just not amazing.",
+      "Delhi Sultanate": "All about the matchup. Some are nice, others leave you stuck at home waiting for free upgrades.",
+      "Zhu Xi's Legacy": "Still strong after the pro scout nerf, just less special. The army isn't that powerful.",
+      "Ayyubids": "Dead simple fast castle with flexible economy, and desert raiders make a great mix with your knights.",
+      "House of Lancaster": "Still a bit silly and very strong, though the Feudal push runs out of steam faster now.",
+      "Ottomans": "Was fine before the pro scout nerf, sipahis never got touched, and the army wrecks the current meta.",
+      "Malians": "Huge economy, just sit back with your cows. Once it's rolling in early Castle it's totally busted.",
+      "Byzantines": "Really flexible, no disastrous matchup and loads of good ones.",
+      "Japanese": "Great economy, great army and the best knights around. Not broken, just really strong and complete.",
+      "Macedonian Dynasty": "Fantastic army and good early tempo, but the economy drops off once the deer run out.",
+      "Jeanne d'Arc": "French but worse. Weaker economy, and you're forced to find damage with timing pushes.",
+      "Order of the Dragon": "Always playing two TC and only doing it okay, though that second one's very hard to push.",
+      "Knights Templar": "Still a two TC civ, but gets to it sooner and has a bit more choice than the worst ones.",
+      "Golden Horde": "Better than first thought, especially with the cheaper ger. Fast rushes still hurt, though.",
+      "Sengoku Daimyo": "Good without being special, with rough matchups against the very best. The late game's amazing though.",
+      "Tughlaq Dynasty": "Can be nice on hybrid maps, but on land the economy and army are just weak."
+    },
     "tiers": [
       {
         "tier": "A",
@@ -5254,6 +6564,7 @@
     "creator": "GKS",
     "video": "https://www.youtube.com/watch?v=onBIndZ-U_Q",
     "timestamps": {},
+    "notes": {},
     "tiers": [
       {
         "tier": "S+",
@@ -5352,6 +6663,30 @@
       "English": 46,
       "Tughlaq Dynasty": 895
     },
+    "notes": {
+      "English": "Still forced into 2TC, and apart from some tournament maps this meta doesn't reward that.",
+      "French": "Skipping pro scouts for early deer means way more units at exactly the right moment.",
+      "Holy Roman Empire": "The chapel buff turned out to be a nerf thanks to a new inspiration bug. Incredibly bad now.",
+      "Abbasid Dynasty": "Not great but playable, with good 2TC on some tournament maps and the aggressive build back.",
+      "Mongols": "The Mangudai rework wrecked them, but Mongols are still really annoying to play against.",
+      "Chinese": "Stays up there, though not really feeling like one of the best right now.",
+      "Rus": "Pretty mediocre, only showing up in tournaments because maps like King of the Hill suit it.",
+      "Delhi Sultanate": "Decent but nothing amazing, especially now that countering it has clicked.",
+      "Malians": "Good but nothing crazy, and matchups like French aren't free anymore.",
+      "Ottomans": "Everyone's banning it, but people probably just forgot how to play against it.",
+      "Byzantines": "The new opening means spears don't shut it down anymore, so most matchups are pretty nice.",
+      "Japanese": "Nothing changed, people still fast castle with it, and it's really, really good.",
+      "Ayyubids": "A bit weaker since everyone knows how to jump the fast castle now.",
+      "Jeanne d'Arc": "Way worse than French because opening on deer is so much more awkward with her.",
+      "Order of the Dragon": "Pretty bad, honestly, even if it lands above English.",
+      "Zhu Xi's Legacy": "Liking it more and more. Fast castle with Shaolin Monastery is coming back.",
+      "House of Lancaster": "They killed it with the Lord nerf, which was the only really good thing it had.",
+      "Knights Templar": "Really good at 2TC, with wood eco and cheap heavy spears the moment you hit Castle.",
+      "Golden Horde": "Still unbeaten with it in tournaments, but honestly it's not as good as that record looks.",
+      "Macedonian Dynasty": "Champion nerfs really show, and the old fast castle spam is a lot worse now.",
+      "Sengoku Daimyo": "The fast castle is insane: up at minute six with a gold tower and yatai all over.",
+      "Tughlaq Dynasty": "God on water and hybrid, but slow and way too expensive to get going on land."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -5429,6 +6764,30 @@
       "Knights Templar": 578,
       "English": 922,
       "Tughlaq Dynasty": 973
+    },
+    "notes": {
+      "Ottomans": "Still ridiculous even after nerfs. Military schools, janissaries, siege, what can you say?",
+      "Order of the Dragon": "Loves playing it, but it has a lot of weaknesses and barely shows up outside hybrid maps.",
+      "Sengoku Daimyo": "Crazy economy and crazy cavalry, with super strong early yatai. That's all you need right now.",
+      "Mongols": "Mangudai got butchered, but keshik are tankier now. Wants to try trade builds with silver tree.",
+      "Malians": "Loves it, but it's not what it was. People found the pressure and 2TC answers.",
+      "Japanese": "Heavily banned. Early farming around the TC feels great and the barracks rush openings are really strong.",
+      "Abbasid Dynasty": "Has some nice matchups, but the pro scout nerf didn't lift it as much as expected.",
+      "Chinese": "Still godlike. Pro scouts into fast castle or Feudal pressure hurts almost anyone before food runs low.",
+      "Golden Horde": "Great food income and the triple production makes mid Castle hard to lose. Could be top tier someday.",
+      "Ayyubids": "Camels are great in a cavalry meta, but more civs can pressure it early and block its gold.",
+      "Knights Templar": "Only really does 2TC, and losing villagers to age up hurts. Would rather pick Abbasid.",
+      "Rus": "Fallen off a lot after the pro scout nerf, and it feels kind of slow now.",
+      "House of Lancaster": "Nerfed like a billion times. The lords used to carry the big push and now they can't.",
+      "French": "Don't lose knights or workers and you slowly pull ahead. People finally learned to transition instead of all-in.",
+      "Byzantines": "Take no Feudal damage and it's basically impossible to lose. Golden Horn Tower is disgusting.",
+      "English": "Just not good. Too slow, and Abbasid does the 2TC thing way better.",
+      "Tughlaq Dynasty": "Really slow on land and the fort plan is hard to pull off. Busted on water though.",
+      "Zhu Xi's Legacy": "Basically a worse China with a weaker economy, and not having archers is pretty meh.",
+      "Macedonian Dynasty": "Secret sauce. Those two landmarks are insanely good and the units are better, even if the economy isn't.",
+      "Delhi Sultanate": "Used to think it was so good, but lost a lot of faith after an awful win rate in practice.",
+      "Holy Roman Empire": "Loves it, but it's just outdated. Newer civs do the same things way better.",
+      "Jeanne d'Arc": "Almost French, but not quite. Still waiting on that rework."
     },
     "tiers": [
       {
@@ -5513,6 +6872,30 @@
       "House of Lancaster": 804,
       "Tughlaq Dynasty": 1005
     },
+    "notes": {
+      "English": "Hardly changed. Mostly two TC, fine into other boomers, but fast castle civs and better booms hurt.",
+      "French": "Great on water and hybrid, but slipping on land now people double tower and get to Castle safely.",
+      "Holy Roman Empire": "Starting to love it again. The new fast castle build gives a huge power window in Castle.",
+      "Abbasid Dynasty": "Playing them aggressive on land is getting really good, flipping matchups that used to look bad.",
+      "Mongols": "Really bad on land since the Mangudai nerf took away the early pressure. Still okay if you can trade.",
+      "Chinese": "Was already good and it's even better now that the heavy cavalry civs are fading.",
+      "Rus": "Keeps getting worse: horse archer nerf, slow in Feudal, bad in Castle. Would honestly rather play English.",
+      "Delhi Sultanate": "One of the best by far in this meta, since the heavy cavalry civs that bothered it dropped.",
+      "Malians": "Liking it less and less. People handle early knight pressure better and the maps don't suit it.",
+      "Ottomans": "Great tempo civ that can fast castle too, and the Janissaries wreck heavy cavalry.",
+      "Byzantines": "Climbing again, especially now everyone's learned to sit back and wall against heavy cavalry.",
+      "Japanese": "A good fast castle civ, but plenty of others just beat it head to head.",
+      "Ayyubids": "Nice fast castle, but against several of the Feudal aggressors you've got absolutely no chance.",
+      "Jeanne d'Arc": "Basically French but a bit slower and a bit worse, though it helps against Mali.",
+      "Order of the Dragon": "Decent for fast castle with great gilded units, but the Feudal is really bad and gets eaten alive.",
+      "Zhu Xi's Legacy": "Coming back fast. Fast castle without pro scouting is comfy on these maps, around minute 6:30.",
+      "House of Lancaster": "Maybe the worst civ in the game right now, with basically no good matchup.",
+      "Knights Templar": "Probably the best pure two TC civ, but that style's still pretty bad in this meta.",
+      "Golden Horde": "Still unbeaten with it in tournaments, but doesn't think it's that great in this meta.",
+      "Macedonian Dynasty": "Really good, though Riddari got toned down and people now wall and mass crossbows and spears.",
+      "Sengoku Daimyo": "Great fast castle and fine staying Feudal too. Only real trouble is early pressure before the power spike.",
+      "Tughlaq Dynasty": "Frustrating if you don't know it, but kill the archers and the healer elephants do nothing."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -5590,6 +6973,30 @@
       "Tughlaq Dynasty": 1024,
       "Jeanne d'Arc": 1364,
       "House of Lancaster": 1445
+    },
+    "notes": {
+      "Chinese": "Food for days early on and the tax system hands you tempo. Just keep scaling and cutting them up.",
+      "French": "Great in every age from Feudal on, but a couple of nasty matchups keep it just under China.",
+      "Byzantines": "Survive the strong Feudal civs and it's a powerhouse, but until then it can feel pretty weak.",
+      "Delhi Sultanate": "Great once the elephants and village fortresses are up, but getting there is rough when others have healing or better bonuses.",
+      "Mongols": "Without mangudai it's hard to stop pro scouts, and with no early lead it never reaches its big Imperial spike.",
+      "Abbasid Dynasty": "Get the second TC up and reach Castle and you usually win. Most people won't let you.",
+      "Ayyubids": "Barely needs gold once it has relics, and that Castle mangonel timing wrecks greedy players.",
+      "Knights Templar": "Had a lot of fun with it. Lots of room to play it well, but it takes some setting up.",
+      "Rus": "Always wants to pro scout, which got nerfed a lot, and it takes a while to set up.",
+      "Sengoku Daimyo": "Probably the best civ in the game. Power creep poster child with great knights, cheap yumi and no early raiding worries.",
+      "Japanese": "Still a top four draft pick. Feudal's kind of weak, but the units are great and there's no forced farm transition.",
+      "Macedonian Dynasty": "Easy to play, strong in Feudal and Castle, and its units are just better. You have to keep them fed though.",
+      "Zhu Xi's Legacy": "Huge late game, but food runs out fast and the early macro is really hard to get right.",
+      "English": "Easy and still good, but farms take ages to set up and fast sacred site pushes can kill you.",
+      "Holy Roman Empire": "Everyone else does its stuff better now, and poor knights really hurt in a cavalry meta.",
+      "Tughlaq Dynasty": "Not too sure about it. Forts can get quick wins, but raids are a pain with elephants as drop-offs.",
+      "Order of the Dragon": "Fine if you can get to Burgrave, especially with two TCs. Any other route is a lot harder.",
+      "Malians": "Cows mean it never runs out of food. Hard to learn, weak-ish Feudal, then a monster around minute 18.",
+      "Ottomans": "Basically wins by itself with all the free military school units. Just don't let your food get raided.",
+      "Jeanne d'Arc": "Has to fight to level up, and tons of civs can just sit at home and never let it.",
+      "House of Lancaster": "People figured out the manor all-in and the nerf hurt. Still nice for new players though.",
+      "Golden Horde": "Tanky units that fight forever and free batch production later, though early rushes hurt."
     },
     "tiers": [
       {
@@ -5674,6 +7081,30 @@
       "English": 28,
       "House of Lancaster": 903
     },
+    "notes": {
+      "English": "Not terrible, but the meta is all fast castle and cavalry pressure, not 2TC, so it's left out.",
+      "French": "Heavy feudal cavalry that bullies China and it's great on hybrid, but other top matchups on land aren't great.",
+      "Holy Roman Empire": "Pretty competitive, and you can pro scout in Feudal and still hit that knight power spike.",
+      "Abbasid Dynasty": "Way better than expected played aggressive, with lots of riders and archers. A 2TC meta would help even more.",
+      "Mongols": "Fine where trading is comfy, like Hill and Dale. Without trade the economy is just bad.",
+      "Chinese": "Pretty much everyone agrees it's a top civ, maybe not the very first for once.",
+      "Rus": "Passive gold feels nice, but the other guy always has the better army until yours finally comes together.",
+      "Delhi Sultanate": "Overrated it badly last time. It's decent on sacred site maps, nothing more.",
+      "Malians": "Huge. It has some counters, but none of them hit nearly as hard as people used to think.",
+      "Ottomans": "Right up there, though heavy cavalry like French and Jeanne make it suffer until the Janissaries pop.",
+      "Byzantines": "Really good against almost everyone, except civs with heavy cavalry in Feudal.",
+      "Japanese": "Same as ever. A bit of pressure, a quick castle, and a huge feudal eco if you need to stall.",
+      "Ayyubids": "Great into French and Jeanne and beats Japan, but China, Byzantines and Mali give it trouble.",
+      "Jeanne d'Arc": "Like French but a bit worse, and the matchups French loses, it loses even harder.",
+      "Order of the Dragon": "Way too slow in Feudal, you fall behind on eco and map. It does have a spot on water.",
+      "Zhu Xi's Legacy": "Coming back a bit, the Zhuge Nu pressure is nasty on small maps and it can still sneak to Castle.",
+      "House of Lancaster": "Horrible, probably the worst in the game. They killed the one good thing it had.",
+      "Knights Templar": "Great late and on closed maps where you can 2TC, but there's usually too much room to kill you first.",
+      "Golden Horde": "Fought it for ages but it's obviously really good on land now, and everyone's picking it early.",
+      "Macedonian Dynasty": "Annoying to face with those Rodari, but not as good on land as everyone makes it out to be.",
+      "Sengoku Daimyo": "Most broken civ in the game. Army and economy both, you're way behind from minute 3.",
+      "Tughlaq Dynasty": "Better than expected with that elephant pressure, though most top civs can counter it pretty comfortably."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -5752,6 +7183,31 @@
       "Tughlaq Dynasty": 693,
       "House of Lancaster": 565,
       "Jin Dynasty": 727
+    },
+    "notes": {
+      "English": "Better 2TC helped a bit, but it's not a 2TC meta yet, so not by much.",
+      "French": "Not much changed. Chamber of Commerce can work on trade maps, otherwise it plays the same.",
+      "Holy Roman Empire": "Practically nothing changed for it this patch.",
+      "Abbasid Dynasty": "Cheaper second TC really helps, the aggressive build still works, and it's growing on them.",
+      "Mongols": "Khaganate change helps a little, but it's still not very good.",
+      "Chinese": "The tax rework delays pro scouts badly, so it's no longer the best or second best.",
+      "Rus": "Cheaper Kremlin units and Trinity tech give it a lift after a few weak patches.",
+      "Delhi Sultanate": "Basically untouched, so it's right where it was.",
+      "Malians": "The nerfs really show, especially the pricier sofa armour upgrade.",
+      "Ottomans": "Practically unchanged apart from some vizier and sipahi tweaks, so still right up there.",
+      "Byzantines": "The longbow oil change is actually a buff, since you get to 12 archers really fast.",
+      "Japanese": "Deflective shield cooldown nearly doubled, and mounted samurai really feel it.",
+      "Ayyubids": "Nothing changed, it just feels this good now.",
+      "Jeanne d'Arc": "Basically French, just a little bit worse.",
+      "Order of the Dragon": "Sometimes got played 2TC, but practically nothing changed for it.",
+      "Zhu Xi's Legacy": "Gardens and taxes both got nerfed, so the early eco that made it good is gone.",
+      "House of Lancaster": "Cheaper manors and TC help the 2TC build, but it still feels really weak.",
+      "Knights Templar": "Got buffed a little, not a lot.",
+      "Golden Horde": "Staying put, one of the strongest civs around.",
+      "Sengoku Daimyo": "Strongest by far, and it'll stay that way until the yatai gets nerfed.",
+      "Macedonian Dynasty": "Liking it more and more, and the other top civs got nerfed harder.",
+      "Tughlaq Dynasty": "Got carried away over that fort boom build. It's actually pretty bad on land.",
+      "Jin Dynasty": "Pay to lose. Easily the worst civ the game has ever released, and it badly needs buffs."
     },
     "tiers": [
       {
@@ -5838,6 +7294,31 @@
       "Knights Templar": 975,
       "Tughlaq Dynasty": 855
     },
+    "notes": {
+      "Ottomans": "Banned almost all tournament. Sipahi are completely broken and the small nerf did nothing.",
+      "Mongols": "After the Mangudai nerf there's nothing left on land. Sadly just shite there.",
+      "Malians": "Got nerfed and it changed nothing. Banned or first picked all tournament.",
+      "English": "Less bad than Mongols after some buffs, which doesn't mean they're good.",
+      "Order of the Dragon": "Actually playable in some matchups and maps, maybe helped a bit by the two TC buff.",
+      "Macedonian Dynasty": "Ridiculous even after five nerfs. Banned or picked the whole tournament.",
+      "Ayyubids": "Good, but it's matchup stuff: some feel chill and easy, others really rough.",
+      "Rus": "Fast castle horse archers just gets you killed now, and nobody knows what else to do.",
+      "Holy Roman Empire": "Loves them, but they're terrible on land now and lose to most civs.",
+      "Golden Horde": "Got nerfed and still seemed to win every time, around 70% in the tournament.",
+      "Byzantines": "Amazing if played perfectly, but it's so hard not to take damage.",
+      "Chinese": "Spam loads of units, then fast castle and catch people off guard. Very hard to stop.",
+      "Japanese": "Went one and twelve in the tournament. People kept fast castling and dying.",
+      "French": "Really no bad matchups besides a few top civs, so you can just pick them and relax.",
+      "Delhi Sultanate": "Plenty of neutral matchups, but the bad ones are bad, bad.",
+      "Sengoku Daimyo": "Nerfs took the mass-and-kill style, but mounted samurai in Castle are still very strong.",
+      "Tughlaq Dynasty": "The elephant build didn't reinvent anything. They're mostly a water and hybrid thing.",
+      "Zhu Xi's Legacy": "Totally changed, now super aggressive Feudal infantry spam with a whole lot of units.",
+      "House of Lancaster": "Barely got played on land, and people probably haven't experimented enough since the buffs.",
+      "Knights Templar": "Super strong on hybrid and water, but it just sucks on land.",
+      "Abbasid Dynasty": "A bit better than Templar at two TC, though they've mostly turned into a hybrid pick.",
+      "Jeanne d'Arc": "Jeanne can transform and pressure right away, which makes some matchups really annoying.",
+      "Jin Dynasty": "Too new to figure out, even with fresh buffs. Could easily end up higher."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -5917,6 +7398,31 @@
       "Knights Templar": 1076,
       "Tughlaq Dynasty": 1958,
       "Jin Dynasty": 857
+    },
+    "notes": {
+      "English": "Great on defensive maps like Hill and Dale, but the civs with tempo and free units run it over.",
+      "Holy Roman Empire": "Just a decent civ, a notch over English thanks to hybrid maps and a scary sit-back late game.",
+      "Jeanne d'Arc": "Only really good in certain matchups, and you need crazy knight micro or you just fall behind.",
+      "Japanese": "One of the most disappointing right now. It mostly just fast castles, and that gets you nowhere against good economies.",
+      "Rus": "Kind of an identity crisis, knights or horse archers? Still has potential, especially with the monk landmark.",
+      "Ayyubids": "Shares some of Japan's struggles but has better matchups, and spamming desert raiders late is easy and works.",
+      "Byzantines": "Great early tournament pick since it counters the cav civs, though Malians are a rougher matchup.",
+      "Golden Horde": "Brutal feudal all-in and a monster late game. You're usually screwed against it if you haven't aged up by 12 minutes.",
+      "Order of the Dragon": "Go 2TC and you can play it into anything. Those crossbows are just cracked.",
+      "Jin Dynasty": "You can be super annoying and refuse to die, but it can't punish anyone in Feudal. Sucks.",
+      "Sengoku Daimyo": "Got nerfed hard from the top and needs relearning, but the cavalry and economy are still great.",
+      "Chinese": "Tremendously hard to play, but set it up into late game and you're unbeatable. It just gets less free stuff now.",
+      "Knights Templar": "Pros only draft it for hybrid maps. On land it's just too slow early, and yeah, the hate is coming.",
+      "French": "Never been bad. Healing knights are cracked, and you can get a free Imperial with Guild Hall.",
+      "Macedonian Dynasty": "Cracked units, scary archers, free armies when you lose one. Hates it and wants the civ deleted.",
+      "Mongols": "Keeps doing great on hybrid maps and the Kurultai spike is huge, but it takes a really good player.",
+      "Abbasid Dynasty": "Survive to about minute 12 on 2TC and that eco wins it, but it can't really compete with Macedonians or China.",
+      "Delhi Sultanate": "Free upgrades and free units make half its matchups a breeze. The other half are stupidly hard.",
+      "Malians": "Free elo even for a bad player. Never runs out of food and kills you as you move to farms.",
+      "Ottomans": "Best civ in the game. Free units, insane tempo spikes, and you can be way dumber than your opponent and still win.",
+      "Zhu Xi's Legacy": "Free units everywhere since the Zhuge Nu tower rework. Make palace guards and just all in.",
+      "House of Lancaster": "Slightly better eco than English, but weak cavalry and an all-in people have figured out how to stop.",
+      "Tughlaq Dynasty": "Great on water and for booming behind forts, but on land it's stuck defending and can't keep up."
     },
     "tiers": [
       {
@@ -6008,6 +7514,31 @@
       "Jin Dynasty": 1401,
       "Tughlaq Dynasty": 1332
     },
+    "notes": {
+      "English": "Liking them a lot more since the two TC buff, but still weak against most top civs.",
+      "French": "Not bad, just nothing special now that the spear trick is gone and tournament maps don't help.",
+      "Holy Roman Empire": "A new opening, chapel with six farms around it early, has given them a second life.",
+      "Abbasid Dynasty": "Really hard to punish their two TC now, probably the best at it.",
+      "Mongols": "Practically impossible to win with right now, and doesn't get why they've been bad so long.",
+      "Chinese": "Go pro scouts and you just roll half the civs, though they're not the very best anymore.",
+      "Rus": "A bit better and more flexible now, but still not very good.",
+      "Delhi Sultanate": "Better landmark now, but the same old hard counters still beat them.",
+      "Malians": "Nothing really changed, and they're still pretty strong.",
+      "Ottomans": "That sipahi nerf is laughable. Still incredibly broken, and the current maps favor them.",
+      "Byzantines": "Already good and somehow got buffed. A much faster start fixes their one real problem.",
+      "Japanese": "Really bad on land right now. Fast castle just gets punished by everyone.",
+      "Ayyubids": "Same problem as Japanese: weak in Feudal and stuck rushing to Castle.",
+      "Jeanne d'Arc": "Doesn't get why people rank them far below French. They're practically the same.",
+      "Order of the Dragon": "Nothing good in Feudal, so almost everyone punishes them on land.",
+      "Zhu Xi's Legacy": "That one landmark is insanely broken, spamming units that make even more units.",
+      "House of Lancaster": "They're back! Spear rush into two TCs under one manor keeps the economy even.",
+      "Knights Templar": "That quick pilgrim opening is really awkward to deny or scout, great for two TC.",
+      "Golden Horde": "The Torguud nerf really shows in some matchups, but they still win most of them.",
+      "Macedonian Dynasty": "Hurt them in Feudal or it's basically over. Hates playing against this one.",
+      "Sengoku Daimyo": "Totally forced to reach Castle, and everyone's punishing that really well now.",
+      "Tughlaq Dynasty": "Good units are way too expensive and booming is weak, so you just can't keep up.",
+      "Jin Dynasty": "Really, really bad. Expensive units that aren't even good, and everyone's figured it out."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -6087,6 +7618,31 @@
       "Tughlaq Dynasty": 629,
       "Mongols": 274,
       "Jin Dynasty": 57
+    },
+    "notes": {
+      "Jin Dynasty": "Expensive or missing archers and weak landmarks until Imperial. Basically nobody picked it in tournaments.",
+      "Malians": "Slower meta and better spears mean it just booms cows. Got banned like crazy.",
+      "Ottomans": "A bit slow, but the spear buff slowed everyone down, which is perfect. Most banned civ in the last tournament.",
+      "Mongols": "Bad on land, just not Jin bad. Hit a tight timing after a tower rush and it can work.",
+      "Chinese": "Can't really name a downside. Extra resources, great landmarks, tons of spears and archers.",
+      "French": "Still pretty good, but not what it was. Picking it early in drafts was probably a mistake.",
+      "Zhu Xi's Legacy": "Dead simple now. Drop Jiangnan Tower, build around it and drown them in units.",
+      "Rus": "Big comeback. Kept picking it earlier and earlier in practice, with two good Kremlin openings.",
+      "English": "Two TC is about its only plan, and it feels painfully slow until all those farms are up.",
+      "Tughlaq Dynasty": "Awkward early, but the Imperial raider elephants are totally busted and slow metas should help.",
+      "Japanese": "Fell off hard. Fast castle and Feudal massing just don't punish 2TC anymore.",
+      "Jeanne d'Arc": "Basically French with nastier early pressure, but French is just better long term.",
+      "House of Lancaster": "Going up a lot since 2TC got better, and it's probably one of the best civs for that.",
+      "Byzantines": "Easy call. Aggro got nerfed, it's great at defending, and that power spike is huge.",
+      "Sengoku Daimyo": "Cavalry and yatai nerfs hurt, and they're harder to protect, but keep map control and it's still good.",
+      "Macedonian Dynasty": "Units are strong but the economy's slow, so 2TC civs can just out-boom it. Plus all those nerfs.",
+      "Golden Horde": "Harassing got harder and stockyards cost more, though sitting back with a tower still fits the meta.",
+      "Delhi Sultanate": "Not bad, not great. Likes it for certain counter picks, but wouldn't take it into the top civs.",
+      "Ayyubids": "So many ways to play it, good counter into a few civs, and great for grabbing relics.",
+      "Abbasid Dynasty": "Meant to be the 2TC civ, but others do that way better and it has lots of bad matchups.",
+      "Order of the Dragon": "If you want to go 2TC, it scales well and the units are way stronger than Abbasid's.",
+      "Holy Roman Empire": "Has potential, some weird builds actually worked in practice, but it still feels very vulnerable.",
+      "Knights Templar": "Infantry meta suits it. Massing archers gets way more out of all that wood."
     },
     "tiers": [
       {
@@ -6178,6 +7734,31 @@
       "Tughlaq Dynasty": 1293,
       "Jin Dynasty": 1307
     },
+    "notes": {
+      "English": "A bit better now. 2TC holds up well against French, but pro scout civs still counter them.",
+      "French": "Falling way behind, with some 2TC matchups now feeling unplayable.",
+      "Holy Roman Empire": "The new build order helps a little, playable but nothing special.",
+      "Abbasid Dynasty": "Probably better than French on most maps now, especially the closed ones.",
+      "Mongols": "Really weak since trade got gutted, though early pressure works in some matchups.",
+      "Chinese": "Pro scouts, Feudal spam, then Castle knights to close it, with a great Imperial as backup.",
+      "Rus": "Massively better. Kremlin 2TC and dirt cheap militia make defending super easy.",
+      "Delhi Sultanate": "Good at punishing 2TC, but loses so hard to almost everyone else.",
+      "Malians": "Farimba's great now and punishes greedy 2TC, so there are only a few bad matchups.",
+      "Ottomans": "Sipahi are absurdly broken, and the whole army basically has no counter. Best in the game.",
+      "Byzantines": "Not much changed, plays exactly the same and it's just as strong.",
+      "Japanese": "Pure fast castle is way out of the meta, and their Feudal units are bad.",
+      "Ayyubids": "A fast castle civ that's also good in Feudal, so there are options.",
+      "Jeanne d'Arc": "French with a slightly worse eco. Good early pressure, then it fizzles out fast.",
+      "Order of the Dragon": "Starting to look a bit better, since going to Castle with them is really hard to punish.",
+      "Zhu Xi's Legacy": "Great eco, so much army and free units from the tower. Second only to Ottomans.",
+      "House of Lancaster": "2TC with one manor pays off ridiculously fast, though the army's weaker later on.",
+      "Knights Templar": "Keeps climbing. The 2TC with an early pilgrim is really, really good.",
+      "Golden Horde": "Getting a lot worse, with all these 2TC civs countering them hard.",
+      "Macedonian Dynasty": "Was probably overrating them. 2TC players just wall up and get way ahead.",
+      "Sengoku Daimyo": "Nothing good in Feudal, so they can't punish 2TC and get run over.",
+      "Tughlaq Dynasty": "Terrible Feudal army, and they rarely let you boom your forts.",
+      "Jin Dynasty": "The whole army is terrible in every age, even if the eco isn't that bad."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -6258,6 +7839,31 @@
       "Japanese": 598,
       "Mongols": 183
     },
+    "notes": {
+      "English": "Back for the first time in ages, since 2TC is great right now and people are playing it better.",
+      "French": "Slipping, because it can't really punish a second TC and isn't great at 2TC itself.",
+      "Holy Roman Empire": "Really bad right now, and honestly the least fun one to play.",
+      "Abbasid Dynasty": "Totally on the rise, one of the three best 2TC civs in a 2TC meta.",
+      "Mongols": "Easily the worst. Everyone stops the tower push now, and even the trade is awful.",
+      "Chinese": "You might keep losing with it, but played well at top level it's one of the very best.",
+      "Rus": "Really good with 2TC into Castle, backed up by those warrior monk area buffs.",
+      "Delhi Sultanate": "Getting a lot better with the Tower of Victory build, but loads of civs hard counter it.",
+      "Malians": "Still one of the best, same old cattle boom, just a few more counters than China.",
+      "Ottomans": "Still the best in the game. The sipahi is completely broken and badly needs a nerf.",
+      "Byzantines": "The cistern change made the eco way too good, so even bad matchups feel strong now.",
+      "Japanese": "Sounds crazy, but it's really bad now. Fast castle gets punished super easily.",
+      "Ayyubids": "Plays off Feudal desert raiders more than fast castle now, and it's been less fun lately.",
+      "Jeanne d'Arc": "The build feels slow, the knight always shows up 20 seconds too late.",
+      "Order of the Dragon": "No trolling, it's actually great now, with strong Feudal archers and a really easy build.",
+      "Zhu Xi's Legacy": "Insane Feudal spam, even if it runs out of steam a lot in Castle.",
+      "House of Lancaster": "Plenty of the top civs are favoured into it, especially the ones that punish 2TC.",
+      "Knights Templar": "Sits just under the top, since the best civs are favoured into it too.",
+      "Golden Horde": "Everyone's learned to just hold on and hit at the right time, so it's not that good anymore.",
+      "Macedonian Dynasty": "Fell off a lot. Fast castle is weak now and people know how to counter the Riddari spam.",
+      "Sengoku Daimyo": "Useless in Feudal, and if the yatai get denied there's not much eco left.",
+      "Tughlaq Dynasty": "A new fort boom build gives it food on land, so it's getting way more competitive.",
+      "Jin Dynasty": "Not as bad as it looked, after beating a top player's Malians with a new build."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -6337,6 +7943,31 @@
       "Sengoku Daimyo": 1069,
       "Japanese": 717,
       "Jin Dynasty": 1142
+    },
+    "notes": {
+      "English": "Pros badly underrated it. With 2TC back, it's really uncomfortable to play against, especially without fast castle.",
+      "French": "Nothing's changed, still deer then archer and knight pressure, and still likes it.",
+      "Holy Roman Empire": "Seeing Corel play it changed things a bit. Not that bad, though still worse than Order of the Dragon.",
+      "Abbasid Dynasty": "Not one of the best 2TC civs after all. Weak Feudal army and the other guy hits Castle first.",
+      "Mongols": "Admits being too harsh before. Some matchups are hopeless, but it's starting to grow again.",
+      "Chinese": "Been among the very best at top level for two years, even if it's hard to play lower down.",
+      "Rus": "2TC Kremlin is impossible to pressure, and then warrior monks give you basically the best army.",
+      "Delhi Sultanate": "Barely has good matchups left. Even 2TC civs are starting to beat it.",
+      "Malians": "Has quite a few counters, but when the matchup isn't bad it just steamrolls.",
+      "Ottomans": "Added a whole new tier for this one. It's a level above even China right now.",
+      "Byzantines": "A new build that goes to Feudal like any other civ fixes the old spearman openings problem.",
+      "Japanese": "Pretty bad, just not as bad as said last time. A shinobi pressure build helps its Feudal.",
+      "Ayyubids": "Growing again. Turns out it's really good into 2TC, grabbing relics fast while keeping up.",
+      "Jeanne d'Arc": "Adds basically nothing against 2TC since you can't fight under their town center.",
+      "Order of the Dragon": "Wasn't a meme, it has lots of great matchups. Calling it top tier before was a bit much though.",
+      "Zhu Xi's Legacy": "Stupidly broken alongside Ottomans. So much army from the tower that the pressure's impossible to handle.",
+      "House of Lancaster": "Probably the best 2TC civ. Can open spears and the manor economy is nuts.",
+      "Knights Templar": "Not as big a deal as thought. No good units until Castle, so Feudal pressure really hurts.",
+      "Golden Horde": "Had dropped it a lot, but after this weekend's tournament games it doesn't look so bad.",
+      "Macedonian Dynasty": "Still doesn't think it's anything special, pretty weak honestly.",
+      "Sengoku Daimyo": "Everyone knows to deny your yatai now, and then you're going fast castle with no income.",
+      "Tughlaq Dynasty": "Really starting to enjoy it on land, though it still has a lot of hard counters.",
+      "Jin Dynasty": "Its army can't compete with anyone's, the archers are awful. Only wins if they mess up."
     },
     "tiers": [
       {
@@ -6423,6 +8054,31 @@
       "Mongols": 1410,
       "Tughlaq Dynasty": 1505
     },
+    "notes": {
+      "Knights Templar": "Can do pretty much anything, plays every matchup, and is the most dominant civ late game.",
+      "Zhu Xi's Legacy": "That reworked landmark gives so much army that people pick it for easy elo. Will judge you.",
+      "Chinese": "Objectively one of the best, but brutally hard to play. You've got to be really good to see it.",
+      "Ottomans": "Stronger than it should be and a bit easier to play. Sipahis are still extremely powerful.",
+      "Malians": "Very powerful if you can pull it off, but reading the game while juggling cows is really hard.",
+      "Abbasid Dynasty": "Decent if it gets to boom, but aggressive civs like Delhi and China punish that hard.",
+      "Delhi Sultanate": "One of the better ones on Arabia. Get out of Feudal unscathed and free upgrades make it great.",
+      "English": "Super easy and gets you far at low levels, but the eco doesn't hold up against good players.",
+      "Japanese": "Still pressures with mounted samurai, but rushing to Castle skips stuff and you can fall behind.",
+      "Ayyubids": "Middle of the pack, not bad or great. Scales really well late and has timings.",
+      "Holy Roman Empire": "Likes it. Good eco early and late, and its men-at-arms can actually kill knights.",
+      "Order of the Dragon": "Would take it over English for the units and eco, but the early aggression doesn't really work.",
+      "House of Lancaster": "Great on hybrid maps, but on land it leans so much on that second TC that it's just fine.",
+      "French": "Feudal healing and knights make it great early, but you need real game sense to pilot it.",
+      "Sengoku Daimyo": "So much more effort than similar civs for less value. Only learn it if you think it's cool.",
+      "Golden Horde": "Absolutely busted once triple production kicks in, and the passive income makes it a no-brainer.",
+      "Rus": "The militia and Trinity timing hits like an Imperial army, even if it's too often played 2TC.",
+      "Jin Dynasty": "Huge effort for not much payoff. Insane in Imperial, but it really needs a buff.",
+      "Mongols": "A monster on water, but on land it feels like everything has a debuff.",
+      "Tughlaq Dynasty": "Elephants in a long game are insane, but being stuck booming at home isn't great on Arabia.",
+      "Byzantines": "Straightforward and really good once you can defend early. No excuse for a bad time with it.",
+      "Macedonian Dynasty": "Upgraded armies feel great, but it's a bit predictable and the eco's just not that great.",
+      "Jeanne d'Arc": "Like French with less boom. Nice aggression, but not the eco to keep up with the better civs."
+    },
     "tiers": [
       {
         "tier": "Broken",
@@ -6502,6 +8158,31 @@
       "Holy Roman Empire": 152,
       "Mongols": 232,
       "Jin Dynasty": 1160
+    },
+    "notes": {
+      "English": "Really liking two TC with them lately, even at top level. Not joking.",
+      "French": "Horrible right now, dead serious. Almost everything counters them, though they still crush lower ranks.",
+      "Holy Roman Empire": "Completely out of the game. Fast castle doesn't work anymore and there's nothing else there.",
+      "Abbasid Dynasty": "Good two TC civ, siege included, but nothing more than that.",
+      "Mongols": "Really bad and getting worse, since you basically need the opponent to mess up.",
+      "Chinese": "Nothing changed. Super easy to play, so stop trolling and start winning with them.",
+      "Rus": "Two TC with Kremlin is madness, barely countered with a good spawn.",
+      "Delhi Sultanate": "The Tower of Victory build is fixing old bad matchups. Becoming a favorite again.",
+      "Malians": "Nothing's changed: same cow boom, same good and bad matchups.",
+      "Ottomans": "Still very, very good, even if lots of people don't rate them as highly anymore.",
+      "Byzantines": "Lots of good matchups, but the bad ones are bad enough to hold them back.",
+      "Japanese": "Bad on standard land maps. The tournament picks are mostly for other kinds of maps.",
+      "Ayyubids": "Broken with safe gold in the back, but big trouble if it spawns up front.",
+      "Jeanne d'Arc": "Likes them more than French right now, since you can still find openings to hurt people.",
+      "Order of the Dragon": "Genuinely very good: straight to deer, up to Castle at six minutes, hard to punish.",
+      "Zhu Xi's Legacy": "Chinese but twice as strong, with the tower handing out free units. Maybe the best.",
+      "House of Lancaster": "Among the best, and if one manor covers everything, the game's basically over.",
+      "Knights Templar": "Still good, but not feeling them anymore. A bad spawn gets you pressured super easily.",
+      "Golden Horde": "Went from always winning to almost never. People know exactly when to hit you now.",
+      "Macedonian Dynasty": "Pretty competent, but really struggles to close against anyone who booms or spams hard.",
+      "Sengoku Daimyo": "Great if you reach your mounted samurai untouched, but you usually don't.",
+      "Jin Dynasty": "Booms well and is hard to punish, but the army is still really bad. Worst civ.",
+      "Tughlaq Dynasty": "Sounds crazy, but it's all Raider Elephants, easily the best unit in the game."
     },
     "tiers": [
       {
@@ -6587,6 +8268,31 @@
       "English": 691,
       "Japanese": 447,
       "Order of the Dragon": 778
+    },
+    "notes": {
+      "Zhu Xi's Legacy": "Easily the most overpowered right now. That Zhuge Nu tower landmark kills everything.",
+      "Chinese": "Getting more resources than everyone else is just broken, plus pro scouts are free.",
+      "Jin Dynasty": "Has potential and some neat timings, but nobody wants to learn something that weird for this.",
+      "House of Lancaster": "Probably the best 2TC right now. Basically a much better English that never has to leave base.",
+      "Ottomans": "Sipahi are giga strong. Just sit back, let military schools kick in and death push.",
+      "Rus": "The Kremlin makes it super hard to pressure, and it's one of the best at 2TC.",
+      "Delhi Sultanate": "Fell off. It can't really punish 2TC and loses to several popular picks.",
+      "French": "Basically Jeanne but better, with more villagers and no wood cost for eco buildings.",
+      "Jeanne d'Arc": "A bit slower than French since you chop for upgrades, but not bad and easy to pick up.",
+      "Mongols": "Can't 2TC or really fast castle on land, though it's amazing on hybrid and water.",
+      "Japanese": "Fast castle is super dead, and other civs just do Feudal or 2TC better.",
+      "Sengoku Daimyo": "Falling off. The yatai nerf butchered it, on top of the mounted samurai nerf.",
+      "Byzantines": "Super strong, loads of good matchups, and the longbow oil change didn't hurt at all.",
+      "Ayyubids": "All right, but deflated since castle rushes and manjaniks got much worse.",
+      "Abbasid Dynasty": "2TC is fine and camel riders are nuts in Imperial, but it struggles early.",
+      "English": "Just too slow. The enemy takes the whole map while you sit in base booming.",
+      "Holy Roman Empire": "Misses the glory days. Burgrave rushes and 2TC can work, but it's not great.",
+      "Order of the Dragon": "Same old thing. It just ain't great.",
+      "Macedonian Dynasty": "Very strong Feudal and pretty flexible, and sitting back for silver upgrades fits the meta.",
+      "Golden Horde": "The meta is almost made for it, with basically free cavalry, tanky towers and unstoppable Castle.",
+      "Malians": "Feudal is weaker so you can actually die to pushes now, but still very, very strong.",
+      "Tughlaq Dynasty": "People haven't figured it out on land yet, and those raider elephants are completely broken.",
+      "Knights Templar": "First time ever this high. Strong 2TC and hard counters Malians, but top civs kill it."
     },
     "tiers": [
       {
@@ -6675,6 +8381,33 @@
       "Japanese": 645,
       "Mongols": 305
     },
+    "notes": {
+      "English": "Decent, not amazing. The longbow looks good into Vikings and the archer range into Scots.",
+      "French": "Still not a great civ, but it went way too low last time. Some people get great results with it.",
+      "Holy Roman Empire": "Inspiration got better, but it's still pretty bad on land and the new civs eat it alive.",
+      "Abbasid Dynasty": "Booms hard and has great archers, which is exactly what hurts Vikings and Scots.",
+      "Mongols": "Didn't get touched, probably because of team games, and it's awful into both new civs.",
+      "Chinese": "Unchanged, and that feudal pressure after pro scouts is too much for either new civ.",
+      "Rus": "Barely changed. Not as broken as it used to look, but clearly still up there.",
+      "Delhi Sultanate": "Nearly went lower, but Vikings and Scots may not be ready in time for those sacred site fights.",
+      "Malians": "The cow nerf barely matters and both new matchups look good, especially Scots.",
+      "Ottomans": "Got nerfed the most, and it was already feeling a lot worse in tournaments.",
+      "Byzantines": "Nerfs hardly changed it, and it's incredibly good into both new civs.",
+      "Japanese": "Pretty much unchanged, and doesn't look very good into the new civs.",
+      "Ayyubids": "Byzantines and Ottomans got nerfed, which helps, but both new civs are bad news for it.",
+      "Jeanne d'Arc": "Basically French again, a touch worse in 1v1, with some annoying early knight pressure.",
+      "Order of the Dragon": "Not trolling. A safe, great fast castle, and French and Jeanne basically can't beat it.",
+      "Zhu Xi's Legacy": "The nerf was laughable, it's still amazing. Even better than China.",
+      "House of Lancaster": "Good 2TC boom, and the Yeoman makes Scots an extremely good matchup.",
+      "Knights Templar": "Got nerfed a lot on paper, but it plays pretty much the same and still booms well.",
+      "Golden Horde": "Already pretty bad with barely any good matchups, and then they nerfed it. Why?",
+      "Macedonian Dynasty": "Got nerfed a little, so it stays about where it was.",
+      "Sengoku Daimyo": "The yatai buff is nice, but it's still mediocre and really bad into Vikings.",
+      "Tughlaq Dynasty": "The war elephant didn't get touched, so it's still really, really good.",
+      "Jin Dynasty": "Iron pagoda buff is very noticeable, but it still can't pump an army in Feudal.",
+      "Scots": "Not pay to win. Everything that looked broken has a pretty clear counter.",
+      "Vikings": "Gets better with a refined build order, it's a good opening. Nothing that screams nerf though."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -6759,6 +8492,33 @@
       "English": 1095,
       "Mongols": 1149
     },
+    "notes": {
+      "Zhu Xi's Legacy": "The recent tower nerf took it from totally broken to just broken. Still totally OP.",
+      "Chinese": "Economy's just too strong, and they never get nerfed since low ranks lose with them.",
+      "Rus": "The Kremlin buff plus Warrior Monks is nasty, and it works however you want to open.",
+      "Malians": "Took small nerfs, with Sofa upgrades pricier and slower to get, but still right up there.",
+      "Ottomans": "A couple of small nerfs to sipahi range and building discounts, nothing major.",
+      "Byzantines": "Exceptional economy and big armies. The nerfs are piling up, but still deserves it for now.",
+      "French": "Strong economy and amazing knights. The very top civs are tough, everything below is fine.",
+      "Macedonian Dynasty": "That cistern buff is huge, so people will probably start playing it a lot.",
+      "House of Lancaster": "Nothing exceptional, just does the job with good economy, good units and nice defensive options.",
+      "Knights Templar": "Got nerfed, but secure a sacred site, add castles and the pilgrims can win it for you.",
+      "Holy Roman Empire": "Those unique upgrades make really tanky knights, and Meinwerk gets used way more now.",
+      "Golden Horde": "Sliding down slowly since some matchups are hard once people know them, but still pretty good.",
+      "Delhi Sultanate": "Very aggressive in Feudal now, going for the sacred sites. Might even be underrated.",
+      "Ayyubids": "Really strong if you can't punish the fast castle, but heavy Feudal pressure hurts.",
+      "Tughlaq Dynasty": "Huge late game, but so spawn dependent. You want gold and stone right next to each other.",
+      "Abbasid Dynasty": "Exceptional mid and late game, but getting there is always a battle.",
+      "Jeanne d'Arc": "Has to find fights to level up, and good players don't hand them over.",
+      "Japanese": "Got nerfed, and the only good plan left, fast castle, doesn't work against everyone.",
+      "Order of the Dragon": "Lots of bad matchups, but a few different openings make them worth pulling out sometimes.",
+      "Sengoku Daimyo": "Gets smashed by early pressure, though it can surprise slower civs like Byzantines.",
+      "English": "Only works going two TC. Fine against slower stuff, rough when pressured.",
+      "Mongols": "If you can't pressure, you can't win. Great on hybrid maps, weaker on land.",
+      "Jin Dynasty": "Practiced them a lot lately and they're really not that bad. Probably just underrated.",
+      "Vikings": "Easy to play, but the economy is weak unless you play slow. Still not sure about them.",
+      "Scots": "Definitely weaker than Vikings, not bad but not strong, and archer pressure can stop the plan."
+    },
     "tiers": [
       {
         "tier": "S+",
@@ -6817,6 +8577,7 @@
     "creator": "Jeando",
     "video": "https://www.youtube.com/watch?v=cLkM_LH61Dg",
     "timestamps": {},
+    "notes": {},
     "tiers": [
       {
         "tier": "S",
@@ -6905,6 +8666,32 @@
       "Abbasid Dynasty": 1022,
       "Order of the Dragon": 97,
       "Mongols": 70
+    },
+    "notes": {
+      "Chinese": "Haven't been touched in ages and they're still just very, very good.",
+      "Zhu Xi's Legacy": "Really hard to hold off, and even if you do there's always another transition coming.",
+      "Mongols": "Pretty bad on land outside a few matchups at the very top. Sad, but that's how it is.",
+      "Order of the Dragon": "Maybe a bit better than Mongols, but you have so few units it's hard to cover everything.",
+      "Malians": "Those two recent nerfs barely did anything. Cow boom and Feudal are still super strong.",
+      "House of Lancaster": "Just spam Earl's Guards off 2TC. Super OP and pretty hard to punish.",
+      "Rus": "Kremlin into 2TC is really hard to punish and pretty easy to pull off.",
+      "French": "Not worse, but other civs got better, and French can't really pressure them.",
+      "Vikings": "Free-food villagers make their 2TC ridiculous, even with a pretty slow start.",
+      "Byzantines": "Nerfs are barely noticeable. Every unit is good, just don't take damage early.",
+      "Tughlaq Dynasty": "2TC is really hard to punish and the raider elephants just murder everything.",
+      "Jeanne d'Arc": "Basically a slightly worse French, so on land just pick French.",
+      "Sengoku Daimyo": "Fell off hard after the Yatai and cavalry nerfs. Nobody at the top picks them now.",
+      "Knights Templar": "Pretty good on land, just a bit harder to defend with 2TC than the civs above.",
+      "Golden Horde": "Tower nerfs hurt early on and all the 2TC around doesn't help, but still quite strong.",
+      "Delhi Sultanate": "Something's missing. All-ins barely fall short, though one buff could make them broken.",
+      "Ayyubids": "Used to be a popular counter pick, but with all the 2TC around they've really fallen off.",
+      "English": "You're just sitting in your base all the time. Playable, but it feels so bad.",
+      "Macedonian Dynasty": "Simple but really unique to play. Might deserve higher, just hasn't practiced them enough.",
+      "Holy Roman Empire": "Prelate buff helped a bit, and they're a nice snipe into Byzantines.",
+      "Ottomans": "Not bad, but Sipahis and Janissaries got nerfed and that was their whole strength.",
+      "Abbasid Dynasty": "Boom without damage and you take over, but aging up is so slow you often die first.",
+      "Jin Dynasty": "Seeing real potential now that Iron Pagodas hit properly, and top players aren't used to them.",
+      "Scots": "Nobody picks them in tournaments, but those bonuses, especially the cows, say they should do better."
     },
     "tiers": [
       {
@@ -7000,6 +8787,33 @@
       "Jeanne d'Arc": 1948,
       "Mongols": 709
     },
+    "notes": {
+      "Chinese": "Hard to play, but if your micro's good it's by far the best at high level.",
+      "Zhu Xi's Legacy": "Brain-dead unit spam that wins in Feudal. Has been begging for a nerf for ages.",
+      "Byzantines": "Very predictable, but great on land or hybrid, and it really rewards good defending. Too strong, honestly.",
+      "Ottomans": "A late game monster, but the nerfs left it a bit too weak and getting there is rough.",
+      "Delhi Sultanate": "A personal favourite, but it's so slow to get going and all those men-at-arms civs eat it.",
+      "Abbasid Dynasty": "Still super strong on closed maps like Hill and Dale, way worse on open ones.",
+      "Holy Roman Empire": "Wild early economy, but it can struggle later if you took damage. Feels balanced.",
+      "Knights Templar": "Shaky early if you camp its woodlines, but all that free gold makes a monster late game.",
+      "Mongols": "Hurts to say, but the economy's too weak on land. You do damage and still aren't ahead.",
+      "Golden Horde": "Weak early and mid, then late game it just makes twice as many upgraded units.",
+      "Vikings": "Probably the best at lower levels and it breaks all the rules. Honestly ruined the game.",
+      "Rus": "The Kremlin buff timing with warrior monks is insanely strong and should probably be changed.",
+      "Macedonian Dynasty": "Great into slower 1TC civs, less so into the fast ones. Play more archers with it.",
+      "French": "Pretty much unchanged. The knights are so good and the knight archer play rewards skill.",
+      "House of Lancaster": "Way too easy. A keep landmark every age, then mass Earl's Guard. Needs a nerf.",
+      "Malians": "Nerfed enough and balanced now. Good to have around, with lots of options.",
+      "Scots": "Too gimmicky and cow heavy, and weak in Feudal. Still under explored, so a reluctant placement.",
+      "Ayyubids": "Fine, but too weak on economy and units since the mamelukes got nerfed to oblivion.",
+      "Sengoku Daimyo": "Too slow and complicated, the unique units aren't that good, though it's hardly been tested.",
+      "Jin Dynasty": "No archers and the bed crossbows keep missing. Give it archers and it'd shoot right up.",
+      "English": "Nothing's changed, the buffs weren't enough. Deny its wood and it's just dead.",
+      "Jeanne d'Arc": "Just a discounted French. Nobody fights her, so she never gets the experience.",
+      "Japanese": "Has potential and the monks are fun, but it's too slow, mostly getting archers out.",
+      "Order of the Dragon": "Probably underpowered. Great men-at-arms and good late, but not much fun before that.",
+      "Tughlaq Dynasty": "Weak early, but once the forts are up and elephants roll it's like fighting two players."
+    },
     "tiers": [
       {
         "tier": "S",
@@ -7094,6 +8908,33 @@
       "Japanese": 513,
       "Ottomans": 429
     },
+    "notes": {
+      "English": "2TC is falling off, since Scots, Vikings and the buffed Jin punish it so hard.",
+      "French": "Back on the way up because it's great into the new threats, and Ottomans got weaker.",
+      "Holy Roman Empire": "Huge jump. Archer and spear spam wrecks Jin and Scots, and the Ottoman matchup stopped hurting.",
+      "Abbasid Dynasty": "Falling a lot with 2TC. Only the aggressive military wing still appeals.",
+      "Mongols": "Coming back for real, countering Vikings and other rising civs. Old bad matchups are still bad.",
+      "Chinese": "Barely changed and still very strong, even if Vikings give it a bit of trouble.",
+      "Rus": "Scots and Vikings hard counter it, and 2TC going out of style really hurts.",
+      "Delhi Sultanate": "Pretty good into Scots and Vikings, but all its old bad matchups are still there.",
+      "Malians": "Still great at what it beat before, plus really good into Scots and Jin.",
+      "Ottomans": "The big letdown. Nerf after nerf left it painfully slow and always starved for wood.",
+      "Byzantines": "Nerfs weren't big and it's still pretty good, just not great into Jin and Vikings.",
+      "Japanese": "Totally out of the meta. Too slow to Castle and bad against almost everything.",
+      "Ayyubids": "Way on the rise. People forgot the dervish fast castle into army spam, and it's still great.",
+      "Jeanne d'Arc": "Basically French but a bit slower, which really hurts against Scots, Vikings and Jin.",
+      "Order of the Dragon": "Still a believer, but it hardly gets played on land maps in tournaments.",
+      "Zhu Xi's Legacy": "The tower nerf delays the first units, but it's still really good, just not miles ahead.",
+      "House of Lancaster": "Best civ in the game by far. You can't pressure it, and now its late game is broken too.",
+      "Knights Templar": "Dropping on land maps like other 2TC civs, and it's really bad into Vikings.",
+      "Golden Horde": "On the rise again, mostly because it's so good into the three new threats everyone's playing.",
+      "Macedonian Dynasty": "Liking it again: same Feudal pressure into Castle, and it holds up well into the newcomers.",
+      "Sengoku Daimyo": "A much improved Japanese. Gets to Castle way sooner, with early daimyo pressure.",
+      "Tughlaq Dynasty": "Can't believe others sleep on it. The fort stops pressure and elephants rule mid game.",
+      "Jin Dynasty": "Buffed into a better version of old French: earlier pressure, better economy, better heavy cavalry.",
+      "Scots": "The knight and gunner styles work, but it's really bad with anything else and easy to counter.",
+      "Vikings": "Can 2TC in any situation, but top players punish openings, so it's not broken up there."
+    },
     "tiers": [
       {
         "tier": "S+",
@@ -7157,6 +8998,7 @@
     "creator": "HunterHaydut",
     "video": "https://www.youtube.com/watch?v=PbPj1cwJu18",
     "timestamps": {},
+    "notes": {},
     "tiers": [
       {
         "tier": "S+",
