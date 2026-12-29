@@ -31,6 +31,6 @@ const lists = await fetch("https://wilkinsondarolt.github.io/aoe4-tierlists/data
 }
 ```
 
-Dates are upload dates. Only general 1v1 lists are included. The site shows Beastyqt, VortiX, Valdy, Marinelord and Aussie_Drongo; the data also has Corvinus1, GKS, HunterHaydut and Jeando. `data.js` holds the same data in the compact form the page loads.
+Dates are upload dates. Only general 1v1 lists are included. The site shows Beastyqt, VortiX, Valdy and Marinelord; the data also has Aussie_Drongo, Corvinus1, GKS, HunterHaydut and Jeando. `data.js` holds the same data in the compact form the page loads.
 
 Unofficial fan project. Age of Empires IV and its flags are © Microsoft.

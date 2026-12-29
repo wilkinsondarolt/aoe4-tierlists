@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#dedede,#3a3a3a);--soft:light-dark(#f4f3f1,#242424);
---c0:light-dark(#257de0,#338ced);--c1:light-dark(#f47230,#e76624);--c2:light-dark(#00b894,#00a888);--c3:light-dark(#f2a600,#d28e05);--c4:light-dark(#ee7fac,#e24d8b)}
+--c0:light-dark(#257de0,#338ced);--c1:light-dark(#f47230,#e76624);--c2:light-dark(#00b894,#00a888);--c3:light-dark(#f2a600,#d28e05)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
@@ -61,8 +61,8 @@ const {civs,patches,added}=DATA,dlc=DATA.dlc.map(x=>[x.d,x.l,x.u]);
 const short={HRE:'HRE',Del:'Delhi',Abb:'Abbasid',JD:'JD',OD:'OOTD',ZX:'Zhu Xi',KT:'Templar',Lan:'Lancaster',GH:'Golden Horde',Mac:'Macedonian',Sen:'Sengoku',Tug:'Tughlaq',Jin:'Jin'};
 const col={Eng:'#a81f24',Fr:'#1668b0',HRE:'#e9bd32',Rus:'#b8372c',Chi:'#b2401c',Del:'#0d6b3c',Abb:'#1c1c1c',Mon:'#0c6fa6',Ott:'#1d6336',Mal:'#a8174f',Byz:'#4b2280',Jap:'#e8d9a0',Ayy:'#ecc51c',JD:'#ead9a4',OD:'#f0cd10',ZX:'#0c6f6b',KT:'#262626',Lan:'#1f4f96',GH:'#a32a33',Mac:'#a93030',Sen:'#b53a42',Tug:'#5d5865',Jin:'#17702a',Vik:'#201616',Sco:'#2c57a8'};
 const dark=new Set(['HRE','Jap','Ayy','JD','OD']);
-const main=['Beastyqt','VortiX','Valdy','Marinelord','Aussie_Drongo'],lists=DATA.lists.filter(l=>main.includes(l.creator));
-const shape=[r=>`M${-r},0a${r},${r} 0 1,0 ${2*r},0a${r},${r} 0 1,0 ${-2*r},0`,r=>`M${-r},${-r}h${2*r}v${2*r}h${-2*r}z`,r=>`M0,${-r*1.25}L${r*1.2},${r*.9}H${-r*1.2}z`,r=>`M0,${-r*1.35}L${r*1.35},0L0,${r*1.35}L${-r*1.35},0z`,r=>`M${-r*1.2},${-r*.9}H${r*1.2}L0,${r*1.25}z`];
+const main=['Beastyqt','VortiX','Valdy','Marinelord'],lists=DATA.lists.filter(l=>main.includes(l.creator));
+const shape=[r=>`M${-r},0a${r},${r} 0 1,0 ${2*r},0a${r},${r} 0 1,0 ${-2*r},0`,r=>`M${-r},${-r}h${2*r}v${2*r}h${-2*r}z`,r=>`M0,${-r*1.25}L${r*1.2},${r*.9}H${-r*1.2}z`,r=>`M0,${-r*1.35}L${r*1.35},0L0,${r*1.35}L${-r*1.35},0z`];
 const odd={'Lancaster':-.38,'TRUÑAM':4.5,'KT TIER':.5,'Needs a change':.5,'B-/C+':2.5};
 const pos=t=>t in odd?odd[t]:'SABCDEF'.indexOf(t[0])+(t[1]=='+'?-.38:t[1]=='-'?.38:0);
 const fmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00').toLocaleDateString('en-GB',o),my=d=>fmt(d,{month:'long',year:'numeric'});
@@ -94,7 +94,7 @@ function chart(){
  patches.forEach((p,i)=>{if(p.d<from||p.d>=to)return;const n=p.m[civ]?.[0]||0,h=n?6+32*Math.sqrt(n/mx):3,X=x(p.d);
   s+=`<g class="pt" data-p="${i}" tabindex="0" role="img" aria-label="${esc(p.l)}, ${fmt(p.d)}, ${n} listed changes"><rect x="${X-6}" y="${sy-10}" width="12" height="46" fill="transparent"/><rect x="${X-2}" y="${sy+34-h}" width="4" height="${h}" rx="1.5" fill="${n?'var(--ink)':'var(--mute)'}"/></g>`;
   if(p.s&&X-last>24){s+=`<text x="${X}" y="${sy+50}" text-anchor="middle">S${p.s}</text>`;last=X}});
- const P=r=>[x(r.date),y(r.p)+(slot(r.creator)-2)*4];
+ const P=r=>[x(r.date),y(r.p)+(slot(r.creator)-1.5)*4];
  main.forEach((c,i)=>{const q=rs.filter(r=>r.creator==c),k=q.filter((r,j)=>(r.date>=from||q[j+1]?.date>=from)&&(r.date<to||q[j-1]?.date<to));if(k.length>1)s+=`<path clip-path="url(#cp)" d="M${k.map(r=>P(r).join()).join('L')}" fill="none" stroke="var(--c${i})" stroke-width="2" stroke-linejoin="round"/>`});
  rs.sort((a,b)=>slot(a.creator)-slot(b.creator)).forEach(r=>{if(r.date<from||r.date>=to)return;const i=slot(r.creator);const [X,Y]=P(r);
   s+=`<g class="pt" data-n="${r.n}" tabindex="0" role="img" aria-label="${esc(r.creator)}: ${esc(r.t)}, ${fmt(r.date)}" transform="translate(${X},${Y})"><circle r="13" fill="transparent"/><path d="${shape[i](5.5)}" fill="var(--c${i})" stroke="var(--bg)" stroke-width="2" paint-order="stroke"/></g>`});
