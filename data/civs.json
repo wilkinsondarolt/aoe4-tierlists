@@ -2,126 +2,151 @@
   {
     "name": "English",
     "released": "2021-10-28",
-    "flag": "flags/Eng.jpg"
+    "flag": "flags/Eng.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/english/"
   },
   {
     "name": "French",
     "released": "2021-10-28",
-    "flag": "flags/Fr.jpg"
+    "flag": "flags/Fr.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/french/"
   },
   {
     "name": "Holy Roman Empire",
     "released": "2021-10-28",
-    "flag": "flags/HRE.jpg"
+    "flag": "flags/HRE.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/holy-roman-empire/"
   },
   {
     "name": "Rus",
     "released": "2021-10-28",
-    "flag": "flags/Rus.jpg"
+    "flag": "flags/Rus.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/rus/"
   },
   {
     "name": "Chinese",
     "released": "2021-10-28",
-    "flag": "flags/Chi.jpg"
+    "flag": "flags/Chi.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/chinese/"
   },
   {
     "name": "Delhi Sultanate",
     "released": "2021-10-28",
-    "flag": "flags/Del.jpg"
+    "flag": "flags/Del.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/delhi-sultanate/"
   },
   {
     "name": "Abbasid Dynasty",
     "released": "2021-10-28",
-    "flag": "flags/Abb.jpg"
+    "flag": "flags/Abb.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/abbasid-dynasty/"
   },
   {
     "name": "Mongols",
     "released": "2021-10-28",
-    "flag": "flags/Mon.jpg"
+    "flag": "flags/Mon.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/mongols/"
   },
   {
     "name": "Ottomans",
     "released": "2022-10-25",
-    "flag": "flags/Ott.jpg"
+    "flag": "flags/Ott.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/ottomans/"
   },
   {
     "name": "Malians",
     "released": "2022-10-25",
-    "flag": "flags/Mal.jpg"
+    "flag": "flags/Mal.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/malians/"
   },
   {
     "name": "Byzantines",
     "released": "2023-11-14",
-    "flag": "flags/Byz.jpg"
+    "flag": "flags/Byz.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/byzantines/"
   },
   {
     "name": "Japanese",
     "released": "2023-11-14",
-    "flag": "flags/Jap.jpg"
+    "flag": "flags/Jap.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/japanese/"
   },
   {
     "name": "Ayyubids",
     "released": "2023-11-14",
-    "flag": "flags/Ayy.jpg"
+    "flag": "flags/Ayy.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/ayyubids/"
   },
   {
     "name": "Jeanne d'Arc",
     "released": "2023-11-14",
-    "flag": "flags/JD.jpg"
+    "flag": "flags/JD.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/jeanne-darc/"
   },
   {
     "name": "Order of the Dragon",
     "released": "2023-11-14",
-    "flag": "flags/OD.jpg"
+    "flag": "flags/OD.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/order-of-the-dragon/"
   },
   {
     "name": "Zhu Xi's Legacy",
     "released": "2023-11-14",
-    "flag": "flags/ZX.jpg"
+    "flag": "flags/ZX.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/zhu-xis-legacy/"
   },
   {
     "name": "Knights Templar",
     "released": "2025-04-08",
-    "flag": "flags/KT.jpg"
+    "flag": "flags/KT.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/knights-templar/"
   },
   {
     "name": "House of Lancaster",
     "released": "2025-04-08",
-    "flag": "flags/Lan.jpg"
+    "flag": "flags/Lan.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/house-of-lancaster/"
   },
   {
     "name": "Golden Horde",
     "released": "2025-11-04",
-    "flag": "flags/GH.jpg"
+    "flag": "flags/GH.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/golden-horde/"
   },
   {
     "name": "Macedonian Dynasty",
     "released": "2025-11-04",
-    "flag": "flags/Mac.jpg"
+    "flag": "flags/Mac.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/macedonian-dynasty/"
   },
   {
     "name": "Sengoku Daimyo",
     "released": "2025-11-04",
-    "flag": "flags/Sen.jpg"
+    "flag": "flags/Sen.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/sengoku-daimyo/"
   },
   {
     "name": "Tughlaq Dynasty",
     "released": "2025-11-04",
-    "flag": "flags/Tug.jpg"
+    "flag": "flags/Tug.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/tughlaq-dynasty/"
   },
   {
     "name": "Jin Dynasty",
     "released": "2026-05-07",
-    "flag": "flags/Jin.jpg"
+    "flag": "flags/Jin.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/jin-dynasty/"
   },
   {
     "name": "Vikings",
     "released": "2026-10-29",
-    "flag": "flags/Vik.jpg"
+    "flag": "flags/Vik.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/vikings/"
   },
   {
     "name": "Scots",
     "released": "2026-10-29",
-    "flag": "flags/Sco.jpg"
+    "flag": "flags/Sco.jpg",
+    "url": "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/scots/"
   }
 ]

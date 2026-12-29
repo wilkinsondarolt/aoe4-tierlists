@@ -9,7 +9,7 @@ How well-known creators have rated each Age of Empires IV civ over time, with pa
 | File | Contents |
 |---|---|
 | [data/tier-lists.json](data/tier-lists.json) | Every tier list: date, creator, video link, and tiers from best to worst |
-| [data/civs.json](data/civs.json) | Civs with release date and flag image |
+| [data/civs.json](data/civs.json) | Civs with release date, flag image and official page |
 | [data/patches.json](data/patches.json) | Patches with date, official notes link, and per civ a link to its section, the number of listed changes and the first three |
 | [data/releases.json](data/releases.json) | Launch and expansion dates with links |
 
