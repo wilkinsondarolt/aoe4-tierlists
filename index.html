@@ -54,7 +54,7 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 <section class="s"><div class="w"><h2>Every patch and DLC</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Release</th><th>Type</th><th>Entries</th></tr></thead><tbody id="pl"></tbody></table></div></div></section>
 <footer class="w note" style="padding-block:20px">Flags © Microsoft</footer>
 </main><div id="tip" role="status"></div>
-<script src="data.js"></script>
+<script src="data.js?v=368ed03184"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const {civs,patches,added}=DATA,dlc=DATA.dlc.map(x=>[x.d,x.l,x.u]);
@@ -71,7 +71,7 @@ const T=d=>+new Date(d+'T12:00');
 const zooms=[['All','all'],['Since addition','add'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
 let civ='Eng',zoom='all',all=false;const off=new Set();
 const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
-const at=p=>p.u+(p.a[civ]||'');
+const at=p=>p.u+(p.a?.[civ]||'');
 const slot=c=>main.indexOf(c);
 const icon=i=>`<svg viewBox="-8 -8 16 16" aria-hidden="true"><path d="${shape[i](5)}" fill="var(--c${i})"/></svg>`;
 let pin=false;
