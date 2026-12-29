@@ -1,0 +1,127 @@
+[
+  {
+    "name": "English",
+    "released": "2021-10-28",
+    "flag": "flags/Eng.jpg"
+  },
+  {
+    "name": "French",
+    "released": "2021-10-28",
+    "flag": "flags/Fr.jpg"
+  },
+  {
+    "name": "Holy Roman Empire",
+    "released": "2021-10-28",
+    "flag": "flags/HRE.jpg"
+  },
+  {
+    "name": "Rus",
+    "released": "2021-10-28",
+    "flag": "flags/Rus.jpg"
+  },
+  {
+    "name": "Chinese",
+    "released": "2021-10-28",
+    "flag": "flags/Chi.jpg"
+  },
+  {
+    "name": "Delhi Sultanate",
+    "released": "2021-10-28",
+    "flag": "flags/Del.jpg"
+  },
+  {
+    "name": "Abbasid Dynasty",
+    "released": "2021-10-28",
+    "flag": "flags/Abb.jpg"
+  },
+  {
+    "name": "Mongols",
+    "released": "2021-10-28",
+    "flag": "flags/Mon.jpg"
+  },
+  {
+    "name": "Ottomans",
+    "released": "2022-10-25",
+    "flag": "flags/Ott.jpg"
+  },
+  {
+    "name": "Malians",
+    "released": "2022-10-25",
+    "flag": "flags/Mal.jpg"
+  },
+  {
+    "name": "Byzantines",
+    "released": "2023-11-14",
+    "flag": "flags/Byz.jpg"
+  },
+  {
+    "name": "Japanese",
+    "released": "2023-11-14",
+    "flag": "flags/Jap.jpg"
+  },
+  {
+    "name": "Ayyubids",
+    "released": "2023-11-14",
+    "flag": "flags/Ayy.jpg"
+  },
+  {
+    "name": "Jeanne d'Arc",
+    "released": "2023-11-14",
+    "flag": "flags/JD.jpg"
+  },
+  {
+    "name": "Order of the Dragon",
+    "released": "2023-11-14",
+    "flag": "flags/OD.jpg"
+  },
+  {
+    "name": "Zhu Xi's Legacy",
+    "released": "2023-11-14",
+    "flag": "flags/ZX.jpg"
+  },
+  {
+    "name": "Knights Templar",
+    "released": "2025-04-08",
+    "flag": "flags/KT.jpg"
+  },
+  {
+    "name": "House of Lancaster",
+    "released": "2025-04-08",
+    "flag": "flags/Lan.jpg"
+  },
+  {
+    "name": "Golden Horde",
+    "released": "2025-11-04",
+    "flag": "flags/GH.jpg"
+  },
+  {
+    "name": "Macedonian Dynasty",
+    "released": "2025-11-04",
+    "flag": "flags/Mac.jpg"
+  },
+  {
+    "name": "Sengoku Daimyo",
+    "released": "2025-11-04",
+    "flag": "flags/Sen.jpg"
+  },
+  {
+    "name": "Tughlaq Dynasty",
+    "released": "2025-11-04",
+    "flag": "flags/Tug.jpg"
+  },
+  {
+    "name": "Jin Dynasty",
+    "released": "2026-05-07",
+    "flag": "flags/Jin.jpg"
+  },
+  {
+    "name": "Vikings",
+    "released": "2026-10-29",
+    "flag": "flags/Vik.jpg"
+  },
+  {
+    "name": "Scots",
+    "released": "2026-10-29",
+    "flag": "flags/Sco.jpg"
+  }
+]

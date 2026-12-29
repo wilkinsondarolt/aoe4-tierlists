@@ -1,0 +1,36 @@
+# AoE4 tier list timeline
+
+How well-known creators have rated each Age of Empires IV civ over time, with patch and DLC dates.
+
+**Site:** https://wilkinsondarolt.github.io/aoe4-tierlists/
+
+## Data
+
+| File | Contents |
+|---|---|
+| [data/tier-lists.json](data/tier-lists.json) | Every tier list: date, creator, video link, and tiers from best to worst |
+| [data/civs.json](data/civs.json) | Civs with release date and flag image |
+| [data/patches.json](data/patches.json) | Patches with date, official notes link, and per civ the number of listed changes and the first three |
+| [data/releases.json](data/releases.json) | Launch and expansion dates with links |
+
+Each file is also served from the site, for example:
+
+```js
+const lists = await fetch("https://wilkinsondarolt.github.io/aoe4-tierlists/data/tier-lists.json").then(r => r.json());
+```
+
+`tier-lists.json` entry:
+
+```json
+{
+  "date": "2021-12-03",
+  "creator": "Name",
+  "video": "https://www.youtube.com/watch?v=...",
+  "note": null,
+  "tiers": [{ "tier": "S", "civs": ["Mongols", "Rus"] }]
+}
+```
+
+Dates are upload dates. Only general 1v1 lists are included. `data.js` holds the same data in the compact form the page loads.
+
+Unofficial fan project. Age of Empires IV and its flags are © Microsoft.
