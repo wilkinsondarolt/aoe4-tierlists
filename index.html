@@ -50,7 +50,7 @@ table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:t
 #top{display:flex;flex-wrap:wrap;gap:6px 12px}#ctl{display:contents!important}#ctl>div{flex:1 1 auto;max-width:100%}#pick,#plot{flex:0 0 calc(100% + 32px)}#lines{order:1}
 h2{font-size:25px}section{padding-block:24px}
 #pick{margin-inline:-16px;padding:8px 16px;gap:2px;border-bottom:1px solid var(--line);scrollbar-width:none}#pick button{min-width:66px;padding-inline:4px}#pick img{max-width:54px}
-#ctl div{flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:none}#ctl button{flex:1 0 auto;justify-content:center;padding:4px 7px;font-size:15px;gap:5px}#ctl svg{width:12px;height:12px}
+#ctl div{flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:none}#ctl button{flex:1 0 auto;justify-content:center;padding:4px 7px;font-size:15px;gap:5px}#ctl #zoom{gap:3px}#ctl #zoom button{padding-inline:5px;font-size:14px}#ctl svg{width:12px;height:12px}
 #plot{margin-inline:-16px;overscroll-behavior-x:contain}
 #tip{left:8px!important;right:8px;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom));max-width:560px;margin-inline:auto;padding:12px 16px;font-size:16px;box-shadow:0 4px 20px #0006}#tip b{font-size:18px}#tip a{padding-block:10px 6px}#tip .end{display:flex;align-items:center;justify-content:space-between;margin:6px -6px -4px 0}#tip nav{display:flex;gap:8px}#tip nav button{width:48px;height:44px;border:1px solid;border-radius:22px;display:grid;place-items:center}#tip nav svg{width:18px}#tip nav :disabled{opacity:.3}
 #rt thead{display:none}#rt tr{display:grid;grid-template:"t c w" "t d w" "n n n"/44px 1fr auto;padding-block:10px;border-bottom:1px solid var(--line)}#rt td{border:0;padding:0}
@@ -86,8 +86,9 @@ const pos=t=>t in odd?odd[t]:'SABCDEF'.indexOf(t[0])+(t[1]=='+'?-.38:t[1]=='-'?.
 const fmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00').toLocaleDateString('en-GB',o),my=d=>fmt(d,{month:'long',year:'numeric'});
 const T=d=>+new Date(d+'T12:00');
 
-const zooms=[['All','all'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
-let civ='Eng',zoom='all',all=false;const off=new Set(),show={dlc:true,patch:true};
+const zooms=[['All','all'],['Since release','since'],...[2021,2022,2023,2024,2025,2026].map(y=>[y,y])],END='2027-01-05';
+const start=[added.Eng,...lists.map(l=>l.date)].sort()[0];
+let civ='Eng',zoom='since',all=false;const off=new Set(),show={dlc:true,patch:true};
 const yt=r=>`https://www.youtube.com/watch?v=${r.video}${r.at?.[civ]?`&t=${r.at[civ]}s`:''}`;
 const rated=c=>lists.flatMap(l=>{for(const t in l.tiers)if(t!='IDK'&&t!='unsure'&&l.tiers[t].includes(c))return[{...l,t,p:pos(t)}];return[]});
 const chg=v=>{let s='',cur=[];const shut=k=>{while(cur.length>k){s+='</ul></li>';cur.pop()}};for(const [up,t] of v){let k=0;while(k<cur.length&&cur[k]==up[k])k++;shut(k);for(const u of up.slice(k)){s+=`<li>${esc(u)}<ul>`;cur.push(u)}s+=`<li>${esc(t)}</li>`}shut(0);return s};
@@ -99,9 +100,9 @@ function tip(e,h){const b=$('tip');b.innerHTML=h;b.style.pointerEvents=pin?'auto
 const hide=()=>{pin=false;$('tip').style.visibility='hidden';$('tip').style.pointerEvents='none';document.querySelector('#plot .sel')?.remove()},soft=()=>{if(!pin)hide()};
 const go=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 function chart(){
- const first=added[civ].slice(0,4);if(zoom<first)zoom='all';
- for(const b of $('zoom').children){b.hidden=b.dataset.z<first;b.setAttribute('aria-pressed',b.dataset.z==zoom)}
- const from=zoom=='all'?[added[civ],...rated(civ).map(r=>r.date)].sort()[0]:zoom+'-01-01',to=zoom=='all'?END:(+zoom+1)+'-01-01',span=(T(to)-T(from))/2.63e9,cw=$('plot').clientWidth,W=cw>=700?cw:Math.max(cw,zoom=='all'?Math.round(span*18):0),ppm=(W-48)/span,step=cw>=700?(span<16?1:span<30?3:12):ppm>=26?1:ppm>=12?3:12;
+ const first=added[civ].slice(0,4);if(zoom<first)zoom='since';const old=added[civ]==added.Eng,full=zoom=='all'||zoom=='since',now=old&&full?'all':zoom;
+ for(const b of $('zoom').children){b.hidden=b.dataset.z<first||old&&b.dataset.z=='since';b.setAttribute('aria-pressed',b.dataset.z==now)}
+ const from=now=='all'?start:full?[added[civ],...rated(civ).map(r=>r.date)].sort()[0]:zoom+'-01-01',to=full?END:(+zoom+1)+'-01-01',span=(T(to)-T(from))/2.63e9,cw=$('plot').clientWidth,W=cw>=700?cw:Math.max(cw,full?Math.round(span*18):0),ppm=(W-48)/span,step=cw>=700?(span<16?1:span<30?3:12):ppm>=26?1:ppm>=12?3:12;
  const L=34,R=14,dl=[],pad=phone.matches?9:0,x=d=>L+pad+(T(d)-T(from))/(T(to)-T(from))*(W-L-R-pad),ends=[-1e9,-1e9,-1e9,-1e9];
  dlc.forEach(([d,n,u])=>{if(!show.dlc||d<from||d>=to)return;const X=x(d),w=n.length*6.6+10,right=X+w>W-R,a=right?X-w:X,k=[3,2,1,0].find(k=>ends[k]<a-4)??0;ends[k]=a+w;dl.push([d,n,u,X,right,k])});
  const top=phone.matches?98-17*Math.min(4,...dl.map(q=>q[5])):98,rh=phone.matches?Math.max(25,Math.min(40,(innerHeight-300)/7)):46,bot=top+rh*7,sy=bot+62,H=sy+58;
